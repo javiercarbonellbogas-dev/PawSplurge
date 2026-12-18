@@ -1,0 +1,38 @@
+name: CJ catalog search
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - data/cj_search.json
+      - scripts/cj_catalog.py
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cj-catalog
+  cancel-in-progress: false
+
+jobs:
+  search:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pillow
+      - name: Search CJ
+        env:
+          CJ_API_KEY: ${{ secrets.CJ_API_KEY }}
+        run: python scripts/cj_catalog.py
+      - name: Commit results
+        run: |
+          git config user.name "PawSplurge bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add data/cj_catalog.json data/cj_log.txt data/cj_debug assets 2>/dev/null || true
+          git commit -m "CJ catalog search results" || exit 0
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done

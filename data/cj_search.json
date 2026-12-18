@@ -1,0 +1,42 @@
+{
+  "want_per_cat": 15,
+  "eu_countries": ["DE", "FR", "ES", "IT", "PL", "CZ", "NL", "BE", "HU"],
+  "cats": {
+    "play": [
+      "flapping bird cat toy", "automatic moving ball dog toy", "interactive rolling ball cat",
+      "electric flopping fish cat toy", "automatic feather cat teaser", "automatic laser cat toy",
+      "automatic ball launcher dog", "snuffle mat dog", "dog puzzle feeder toy", "cat tunnel collapsible",
+      "cat track ball tower", "treat dispensing ball dog", "suction cup tug toy dog", "bubble machine dog",
+      "butterfly cat toy", "electric mouse cat toy", "hide and seek plush dog toy", "cat spring toy",
+      "dog chew toy natural wood", "cat kicker toy catnip"
+    ],
+    "home": [
+      "calming donut pet bed", "felt cat cave bed", "elevated cooling dog bed", "self heating pet mat",
+      "orthopedic dog bed memory foam", "dog sofa bed", "cat radiator hammock", "elevated ceramic pet bowl",
+      "slow feeder dog bowl", "spinning lick bowl dog", "lick mat dog", "cat sleeping bag",
+      "waterproof pet blanket", "pet water fountain stainless", "automatic pet feeder", "cat grass planter",
+      "dog cave bed hooded", "pet cooling mat gel", "self cleaning cat litter box", "cat bed semi enclosed"
+    ],
+    "furniture": [
+      "cat wall shelves set wood", "cat climbing wall shelf", "flower cat tree", "modern wooden cat tree",
+      "cat exercise wheel", "dog crate furniture end table", "litter box enclosure cabinet", "cat window perch",
+      "wooden pet stairs", "elevated dog feeder wooden stand", "cardboard cat scratcher lounge", "wooden cat house indoor",
+      "cactus cat tree", "indoor wooden dog house", "cat wall bridge", "rattan cat bed",
+      "large cat tower", "pet sofa", "wall mounted cat scratcher", "mushroom cat tree"
+    ],
+    "walk": [
+      "hands free dog leash", "retractable dog leash light", "no pull dog harness", "dog backpack carrier",
+      "cat backpack bubble window", "pet stroller", "dog car seat", "dog car seat cover",
+      "portable dog water bottle", "poop bag dispenser", "led dog collar", "dog raincoat",
+      "dog boots waterproof", "collapsible silicone pet bowl", "airtag dog collar holder", "pet bandana",
+      "dog life jacket", "dog cooling vest", "pet travel bag", "reflective dog leash"
+    ],
+    "gifts": [
+      "pet hair remover roller", "laundry pet hair catcher", "dog paw cleaner cup", "pet grooming glove",
+      "paw print clay keepsake kit", "cat mug ceramic", "electric pet nail grinder", "self cleaning slicker brush",
+      "pet grooming vacuum kit", "microfiber pet towel", "dog treat pouch", "pet hair remover brush sofa",
+      "cat paw socks", "dog lover tote bag", "pet deshedding brush", "cat shaped keychain",
+      "pet waterproof apron", "dog paw print ornament", "pet shower sprayer", "cat ear headband"
+    ]
+  }
+}
