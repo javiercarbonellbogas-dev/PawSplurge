@@ -1,32 +1,38 @@
 #!/usr/bin/env python3
-"""Try CJ search parameter variants and record result counts and first names (data/cj_probe.json)."""
-import json, os, sys, time
+"""Probe: freight destinations for EU-warehouse items, and candidate lists for keyword queries."""
+import json, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import cj_catalog as c
 
-tests = [
-    ("listV2", {"keyWord": "cat toy", "page": 1, "size": 10}),
-    ("listV2", {"keyWord": "flapping bird cat toy", "page": 1, "size": 10}),
-    ("listV2", {"keyWord": "cat toy", "page": 1, "size": 10, "countryCode": "DE"}),
-    ("listV2", {"keyWord": "cat tree", "page": 1, "size": 10, "warehouseCountryCode": "DE"}),
-    ("listV2", {"keyWord": "cat tree", "page": 1, "size": 10, "startWarehouseInventory": 1, "countryCode": "DE"}),
-    ("list", {"productNameEn": "cat tree", "pageNum": 1, "pageSize": 10}),
-    ("list", {"productNameEn": "cat tree", "pageNum": 1, "pageSize": 10, "countryCode": "DE"}),
-    ("list", {"productName": "cat tree", "pageNum": 1, "pageSize": 10, "countryCode": "DE"}),
-]
-out = []
+FREIGHT_PIDS = ["2067157172623015937", "2004764489420156929", "2067127531210465281", "1990691674766823426", "1990503393088167938"]
+DESTS = ["DE", "ES", "FR", "IT", "AT", "NL"]
+QUERIES = [
+ "cat tree", "modern cat tree wood", "cat wall shelf", "cat climbing wall", "cat exercise wheel", "cat window perch",
+ "litter box enclosure", "cat house wooden", "cat scratcher lounge", "cardboard cat house", "dog sofa bed", "pet stairs",
+ "elevated dog bowl stand", "cat hammock bed", "cat condo", "flower cat tree", "cactus cat tree", "cat bed furniture",
+ "calming donut pet bed", "lick mat dog", "spinning slow feeder", "cat sleeping bag", "pet blanket", "cat cave",
+ "ball launcher dog", "snuffle mat", "cat track toy", "bubble machine dog", "dog puzzle toy", "cat tunnel",
+ "hands free dog leash", "cat backpack", "dog water bottle", "dog car seat", "dog harness", "dog backpack carrier",
+ "pet stroller", "dog raincoat", "paw cleaner", "paw print kit", "cat mug", "pet hair remover", "nail grinder",
+ "slicker brush", "treat pouch", "grooming vacuum", "pet hair laundry", "pet keychain", "dog ornament"]
 key = os.environ["CJ_API_KEY"].strip()
 tok = c.call("POST", "/authentication/getAccessToken", body={"apiKey": key})["accessToken"]
-for ep, params in tests:
-    d = c.call("GET", "/product/" + ep, tok, params)
-    names = []
-    total = None
-    if d:
-        total = d.get("totalRecords") or d.get("total")
-        if ep == "listV2":
-            for b in d.get("content") or []:
-                names += [p.get("nameEn") for p in b.get("productList") or []]
-        else:
-            names = [p.get("productNameEn") for p in d.get("list") or []]
-    out.append({"ep": ep, "params": params, "total": total, "names": names[:8]})
-json.dump({"tests": out, "log": c.LOG}, open(os.path.join(c.ROOT, "data", "cj_probe.json"), "w"), indent=1)
+out = {"freight": {}, "queries": {}}
+for pid in FREIGHT_PIDS:
+    stock, per_vid = c.eu_stock(tok, pid, ["DE", "ES", "FR", "IT", "PL"])
+    vid = next(iter(per_vid), None)
+    res = {"stock": stock}
+    for dst in DESTS:
+        d = c.call("POST", "/logistic/freightCalculate", tok,
+                   body={"startCountryCode": "DE", "endCountryCode": dst, "products": [{"quantity": 1, "vid": vid}]})
+        res[dst] = [(o.get("logisticName"), o.get("logisticPrice")) for o in (d or [])][:3]
+    out["freight"][pid] = res
+for q in QUERIES:
+    d = c.call("GET", "/product/listV2", tok, {"keyWord": q, "page": 1, "size": 30})
+    hits = []
+    for b in (d or {}).get("content") or []:
+        for p in b.get("productList") or []:
+            hits.append([p.get("id"), p.get("nameEn", "")[:90], p.get("listedNum"), p.get("sellPrice") or p.get("nowPrice")])
+    out["queries"][q] = hits
+out["log"] = c.LOG
+json.dump(out, open(os.path.join(c.ROOT, "data", "cj_probe.json"), "w"), ensure_ascii=False, indent=0)
