@@ -1,12 +1,12 @@
-name: CJ catalog search
+name: CJ catalog build
 
 on:
   workflow_dispatch:
   push:
     branches: [main]
     paths:
-      - data/cj_search.json
-      - scripts/cj_catalog.py
+      - data/cj_picks.json
+      - scripts/cj_build.py
 
 permissions:
   contents: write
@@ -28,7 +28,7 @@ jobs:
       - name: Search CJ
         env:
           CJ_API_KEY: ${{ secrets.CJ_API_KEY }}
-        run: python scripts/cj_catalog.py
+        run: python scripts/cj_build.py
       - name: Commit results
         run: |
           git config user.name "PawSplurge bot"
