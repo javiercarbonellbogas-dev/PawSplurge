@@ -1,0 +1,30 @@
+name: CJ probe
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/cj_probe.py
+
+permissions:
+  contents: write
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - env:
+          CJ_API_KEY: ${{ secrets.CJ_API_KEY }}
+        run: python scripts/cj_probe.py || true
+      - run: |
+          git config user.name "PawSplurge bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add data/cj_probe.json || true
+          git commit -m "CJ probe results" || exit 0
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
