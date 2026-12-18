@@ -1,0 +1,150 @@
+/* PawSplurge storefront: header, footer, i18n, catalogue, search, product page and cart. */
+(function () {
+  var T = {
+    en: { announce: "14-day returns · Shipping to all of Europe", nav_all: "Shop all", search: "Search", cart: "Your bag",
+      empty_cart: "Your bag is empty.", subtotal: "Subtotal", ship_note: "Shipping €4.90 to any EU country. VAT included.",
+      checkout: "Checkout", multi_note: "For now, checkout works one product at a time. Remove the others or buy them separately.",
+      unavailable: "This product isn't available to buy yet.", add: "Add to bag", added: "Added ♡", new_: "New", sample: "Sample",
+      hero_eyebrow: "New season", hero_h: "Little luxuries for the ones who share your home", hero_p: "Thoughtfully designed things for cats and dogs, chosen one by one.", hero_cta: "Shop new arrivals",
+      cats_h: "Shop by category", cats_p: "Everything they love, beautifully made.", all_h: "All products", items: "items", none: "No products match your search.",
+      s1: "Ships from the EU", s1b: "Delivered in 3–8 business days", s2: "14-day returns", s2b: "Easy and free of hassle", s3: "Secure payment", s3b: "Card, Apple Pay, Google Pay", s4: "Picked with care", s4b: "Only things we'd give our own",
+      d_ship: "Shipping & returns", d_ship_t: "Ships from our EU warehouse in 3–8 business days for €4.90. You can return it within 14 days.", d_vat: "Price", d_vat_t: "VAT included. No surprises at checkout.",
+      f_about: "PawSplurge is a small online boutique of well-designed things for cats, dogs and the people who love them.", f_shop: "Shop", f_help: "Help", terms: "Terms of sale", returns: "Returns", privacy: "Privacy", contact: "Contact", qty: "Quantity", back: "Shop" },
+    es: { announce: "Devoluciones en 14 días · Envíos a toda Europa", nav_all: "Ver todo", search: "Buscar", cart: "Tu cesta",
+      empty_cart: "Tu cesta está vacía.", subtotal: "Subtotal", ship_note: "Envío 4,90 € a cualquier país de la UE. IVA incluido.",
+      checkout: "Finalizar compra", multi_note: "De momento, el pago se hace producto a producto. Quita los demás o cómpralos por separado.",
+      unavailable: "Este producto aún no se puede comprar.", add: "Añadir a la cesta", added: "Añadido ♡", new_: "Novedad", sample: "Ejemplo",
+      hero_eyebrow: "Nueva temporada", hero_h: "Pequeños lujos para quienes comparten tu casa", hero_p: "Cosas bonitas y bien pensadas para gatos y perros, elegidas una a una.", hero_cta: "Ver novedades",
+      cats_h: "Compra por categoría", cats_p: "Todo lo que les gusta, bien hecho.", all_h: "Todos los productos", items: "productos", none: "Ningún producto coincide con tu búsqueda.",
+      s1: "Envío desde la UE", s1b: "Llega en 3–8 días hábiles", s2: "Devolución en 14 días", s2b: "Fácil y sin complicaciones", s3: "Pago seguro", s3b: "Tarjeta, Apple Pay, Google Pay", s4: "Elegido con mimo", s4b: "Solo lo que regalaríamos a los nuestros",
+      d_ship: "Envío y devoluciones", d_ship_t: "Sale de nuestro almacén en la UE y llega en 3–8 días hábiles por 4,90 €. Puedes devolverlo en 14 días.", d_vat: "Precio", d_vat_t: "IVA incluido. Sin sorpresas al pagar.",
+      f_about: "PawSplurge es una pequeña boutique online de cosas bien diseñadas para gatos, perros y las personas que los quieren.", f_shop: "Tienda", f_help: "Ayuda", terms: "Condiciones de venta", returns: "Devoluciones", privacy: "Privacidad", contact: "Contacto", qty: "Cantidad", back: "Tienda" }
+  };
+  var ICON = {
+    play: '<svg viewBox="0 0 64 64"><path d="M14 50c10-4 18-14 22-28M36 22c2-8 8-12 14-12-1 8-6 14-14 12zM36 22c-6-3-12-1-15 4 6 3 12 1 15-4z"/></svg>',
+    home: '<svg viewBox="0 0 64 64"><path d="M10 40h44v8H10zM14 40c0-10 8-16 18-16s18 6 18 16M18 48v6M46 48v6"/></svg>',
+    walk: '<svg viewBox="0 0 64 64"><rect x="24" y="10" width="16" height="40" rx="6"/><path d="M24 50c0 4 16 4 16 0M28 18h8"/></svg>',
+    gifts: '<svg viewBox="0 0 64 64"><rect x="12" y="26" width="40" height="28"/><path d="M8 18h48v8H8zM32 18v36M32 18c-6-10-16-6-10 0M32 18c6-10 16-6 10 0"/></svg>'
+  };
+  var L = "en";
+  try { L = localStorage.getItem("ps_lang") || ((navigator.language || "en").slice(0, 2) === "es" ? "es" : "en"); } catch (e) {}
+  var t = function (k) { return (T[L] && T[L][k]) || T.en[k] || k; };
+  var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
+  var eur = function (n) { return new Intl.NumberFormat(L === "es" ? "es-ES" : "en-IE", { style: "currency", currency: "EUR" }).format(n); };
+  var byId = function (id) { return PS_PRODUCTS.filter(function (p) { return p.id === id; })[0]; };
+  var catName = function (id) { var c = PS_CATS.filter(function (c) { return c.id === id; })[0]; return c ? c[L] : ""; };
+  var pic = function (p, i) {
+    var src = p.images && p.images[i || 0];
+    return src ? '<img class="img" src="' + esc(src) + '" alt="' + esc(p[L].name) + '" loading="lazy">' : '<div class="ph">' + ICON[p.cat] + '</div>';
+  };
+
+  /* cart (per-browser, localStorage) */
+  var cart = [];
+  try { cart = JSON.parse(localStorage.getItem("ps_cart") || "[]"); } catch (e) {}
+  function saveCart() { try { localStorage.setItem("ps_cart", JSON.stringify(cart)); } catch (e) {} renderCart(); }
+  function addToCart(id, q) {
+    var line = cart.filter(function (l) { return l.id === id; })[0];
+    if (line) line.q += q; else cart.push({ id: id, q: q });
+    saveCart(); openCart(true);
+  }
+  function openCart(on) { document.body.classList.toggle("open", on); }
+
+  function header() {
+    var cats = PS_CATS.map(function (c) { return '<a href="index.html?cat=' + c.id + '#shop">' + esc(c[L]) + '</a>'; }).join("");
+    return '<div class="announce">' + t("announce") + '</div>' +
+      '<header class="hdr"><div class="wrap">' +
+      '<nav class="nav" aria-label="Categories"><a href="index.html#shop">' + t("nav_all") + '</a>' + cats + '</nav>' +
+      '<a class="brand" href="index.html">Paw<em>Splurge</em></a>' +
+      '<div class="tools"><form class="search" action="index.html" role="search"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="#1e1c1c" stroke-width="1.5"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input name="q" placeholder="' + t("search") + '" aria-label="' + t("search") + '"></form>' +
+      '<button class="lang" id="lang" type="button">' + (L === "en" ? "<b>EN</b> / ES" : "EN / <b>ES</b>") + '</button>' +
+      '<button class="icon" id="bag" type="button" aria-label="' + t("cart") + '"><svg viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6z"/><path d="M9 8a3 3 0 0 1 6 0"/></svg><span class="count" id="count" hidden></span></button></div>' +
+      '</div></header>';
+  }
+  function footer() {
+    return '<footer class="site-foot"><div class="wrap"><div class="cols">' +
+      '<div><div class="brand" style="font-size:24px">Paw<em>Splurge</em></div><p style="max-width:360px">' + t("f_about") + '</p></div>' +
+      '<div><h5>' + t("f_shop") + '</h5>' + PS_CATS.map(function (c) { return '<a href="index.html?cat=' + c.id + '#shop">' + esc(c[L]) + '</a>'; }).join("") + '</div>' +
+      '<div><h5>' + t("f_help") + '</h5><a href="legal.html#terms">' + t("terms") + '</a><a href="legal.html#returns">' + t("returns") + '</a><a href="legal.html#privacy">' + t("privacy") + '</a><a href="mailto:hello@pawsplurge.com">' + t("contact") + '</a></div>' +
+      '</div>© ' + new Date().getFullYear() + ' PawSplurge</div></footer>' +
+      '<div class="veil" id="veil"></div><aside class="drawer" aria-label="' + t("cart") + '"><header><h2>' + t("cart") + '</h2><button class="icon" id="close" type="button" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></header><div class="lines" id="lines"></div><footer id="cartfoot"></footer></aside>';
+  }
+  function renderCart() {
+    var n = cart.reduce(function (a, l) { return a + l.q; }, 0), c = document.getElementById("count");
+    if (c) { c.textContent = n; c.hidden = !n; }
+    var lines = document.getElementById("lines"), foot = document.getElementById("cartfoot");
+    if (!lines) return;
+    cart = cart.filter(function (l) { return byId(l.id); });
+    if (!cart.length) { lines.innerHTML = '<p class="empty">' + t("empty_cart") + '</p>'; foot.innerHTML = ""; return; }
+    var sub = 0;
+    lines.innerHTML = cart.map(function (l, i) {
+      var p = byId(l.id); sub += p.price * l.q;
+      return '<div class="line"><div class="box">' + pic(p) + '</div><div><h4>' + esc(p[L].name) + '</h4><small>' + t("qty") + ': ' + l.q + '</small><br><button class="rm" data-i="' + i + '">✕</button></div><div>' + eur(p.price * l.q) + '</div></div>';
+    }).join("");
+    var single = cart.length === 1, p0 = byId(cart[0].id);
+    var canPay = single && p0.link;
+    foot.innerHTML = '<div class="total"><span>' + t("subtotal") + '</span><span>' + eur(sub) + '</span></div><p class="note">' + t("ship_note") + '</p>' +
+      (!single ? '<p class="note">' + t("multi_note") + '</p>' : (!p0.link ? '<p class="note">' + t("unavailable") + '</p>' : '')) +
+      (canPay ? '<a class="btn" href="' + esc(p0.link) + '">' + t("checkout") + '</a>' : '<span class="btn" style="opacity:.35">' + t("checkout") + '</span>');
+    lines.querySelectorAll(".rm").forEach(function (b) { b.onclick = function () { cart.splice(+b.dataset.i, 1); saveCart(); }; });
+  }
+
+  function card(p) {
+    return '<a class="prod" href="product.html?id=' + p.id + '"><div class="box">' + pic(p) + (p.isNew ? '<span class="badge">' + t("new_") + '</span>' : '') + '</div>' +
+      '<h3>' + esc(p[L].name) + '</h3><div class="meta">' + esc(p[L].short) + (p.sample ? ' · ' + t("sample") : '') + '</div><div class="price">' + eur(p.price) + '</div></a>';
+  }
+
+  function homePage(root) {
+    var qs = new URLSearchParams(location.search), q = (qs.get("q") || "").toLowerCase().trim(), cat = qs.get("cat") || "";
+    var list = PS_PRODUCTS.filter(function (p) {
+      var hay = (p.en.name + " " + p.es.name + " " + p.en.short + " " + p.es.short).toLowerCase();
+      return (!cat || p.cat === cat) && (!q || hay.indexOf(q) > -1);
+    });
+    var hero = PS_PRODUCTS.filter(function (p) { return p.isNew; })[0] || PS_PRODUCTS[0];
+    root.innerHTML =
+      '<section class="hero"><div class="txt"><div class="eyebrow">' + t("hero_eyebrow") + '</div><h1>' + t("hero_h") + '</h1><p>' + t("hero_p") + '</p><div><a class="btn" href="#shop">' + t("hero_cta") + '</a></div></div><div class="pic">' + pic(hero) + '</div></section>' +
+      '<div class="strip"><div><b>' + t("s1") + '</b>' + t("s1b") + '</div><div><b>' + t("s2") + '</b>' + t("s2b") + '</div><div><b>' + t("s3") + '</b>' + t("s3b") + '</div><div><b>' + t("s4") + '</b>' + t("s4b") + '</div></div>' +
+      '<section class="sec wrap"><h2>' + t("cats_h") + '</h2><p class="sub">' + t("cats_p") + '</p><div class="cats">' +
+      PS_CATS.map(function (c) { var p = PS_PRODUCTS.filter(function (x) { return x.cat === c.id; })[0]; return '<a class="cat" href="index.html?cat=' + c.id + '#shop"><div class="box">' + (p ? pic(p) : '<div class="ph"></div>') + '</div><span>' + esc(c[L]) + '</span></a>'; }).join("") +
+      '</div></section>' +
+      '<section class="sec wrap" id="shop" style="padding-top:10px"><h2>' + (cat ? esc(catName(cat)) : t("all_h")) + '</h2><p class="sub">' + list.length + ' ' + t("items") + '</p>' +
+      '<div class="bar"><div class="chips"><a class="chip' + (!cat ? ' on' : '') + '" href="index.html' + (q ? '?q=' + encodeURIComponent(q) : '') + '#shop">' + t("nav_all") + '</a>' +
+      PS_CATS.map(function (c) { return '<a class="chip' + (cat === c.id ? ' on' : '') + '" href="index.html?cat=' + c.id + '#shop">' + esc(c[L]) + '</a>'; }).join("") + '</div><span>' + (q ? '“' + esc(q) + '”' : '') + '</span></div>' +
+      (list.length ? '<div class="grid">' + list.map(card).join("") + '</div>' : '<p class="empty">' + t("none") + '</p>') + '</section>';
+    var input = document.querySelector(".search input"); if (input && q) input.value = qs.get("q");
+  }
+
+  function productPage(root) {
+    var p = byId(new URLSearchParams(location.search).get("id")) || PS_PRODUCTS[0], d = p[L];
+    document.title = d.name + " · PawSplurge";
+    var imgs = p.images && p.images.length ? p.images : [null, null, null];
+    root.innerHTML = '<div class="wrap"><div class="pdp"><div class="gallery"><div class="thumbs">' +
+      imgs.map(function (_, i) { return '<button type="button" class="' + (i ? '' : 'on') + '" data-i="' + i + '">' + pic(p, i) + '</button>'; }).join("") +
+      '</div><div class="main" id="main">' + pic(p, 0) + '</div></div>' +
+      '<div><div class="crumbs"><a href="index.html#shop">' + t("back") + '</a> / <a href="index.html?cat=' + p.cat + '#shop">' + esc(catName(p.cat)) + '</a></div>' +
+      '<h1>' + esc(d.name) + '</h1><div class="price">' + eur(p.price) + '</div><p class="desc">' + esc(d.desc) + '</p>' +
+      (p.sample ? '<p class="note" style="color:#b5838d">' + t("sample") + '</p>' : '') +
+      '<div><span class="qty"><button type="button" id="minus">−</button><input id="q" value="1" inputmode="numeric" aria-label="' + t("qty") + '"><button type="button" id="plus">+</button></span><button class="btn add" id="add" type="button">' + t("add") + '</button></div>' +
+      '<div class="details"><details open><summary>' + t("d_ship") + '</summary><p>' + t("d_ship_t") + '</p></details><details><summary>' + t("d_vat") + '</summary><p>' + t("d_vat_t") + '</p></details></div>' +
+      '</div></div></div>';
+    var qi = document.getElementById("q");
+    document.getElementById("minus").onclick = function () { qi.value = Math.max(1, (+qi.value || 1) - 1); };
+    document.getElementById("plus").onclick = function () { qi.value = Math.min(10, (+qi.value || 1) + 1); };
+    document.getElementById("add").onclick = function () { addToCart(p.id, Math.max(1, Math.min(10, +qi.value || 1))); this.textContent = t("added"); };
+    root.querySelectorAll(".thumbs button").forEach(function (b) { b.onclick = function () {
+      root.querySelectorAll(".thumbs button").forEach(function (x) { x.classList.remove("on"); }); b.classList.add("on");
+      document.getElementById("main").innerHTML = pic(p, +b.dataset.i); }; });
+  }
+
+  function boot() {
+    document.documentElement.lang = L;
+    document.getElementById("top").innerHTML = header();
+    document.getElementById("bottom").innerHTML = footer();
+    var root = document.getElementById("page");
+    if (root.dataset.page === "product") productPage(root); else homePage(root);
+    document.getElementById("lang").onclick = function () { L = L === "en" ? "es" : "en"; try { localStorage.setItem("ps_lang", L); } catch (e) {} boot(); };
+    document.getElementById("bag").onclick = function () { openCart(true); };
+    document.getElementById("close").onclick = document.getElementById("veil").onclick = function () { openCart(false); };
+    renderCart();
+  }
+  boot();
+})();
