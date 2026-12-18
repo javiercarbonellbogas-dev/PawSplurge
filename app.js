@@ -27,7 +27,7 @@
     gifts: '<svg viewBox="0 0 64 64"><rect x="12" y="26" width="40" height="28"/><path d="M8 18h48v8H8zM32 18v36M32 18c-6-10-16-6-10 0M32 18c6-10 16-6 10 0"/></svg>'
   };
   var L = "en";
-  try { L = localStorage.getItem("ps_lang") || ((navigator.language || "en").slice(0, 2) === "es" ? "es" : "en"); } catch (e) {}
+  try { L = localStorage.getItem("ps_lang") === "es" ? "es" : "en"; } catch (e) {}
   var t = function (k) { return (T[L] && T[L][k]) || T.en[k] || k; };
   var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
   var eur = function (n) { return new Intl.NumberFormat(L === "es" ? "es-ES" : "en-IE", { style: "currency", currency: "EUR" }).format(n); };
