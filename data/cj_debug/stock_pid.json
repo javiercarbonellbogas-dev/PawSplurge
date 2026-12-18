@@ -1,17 +1,17 @@
 {
  "inventories": [
   {
-   "areaEn": "Germany Warehouse",
-   "areaId": 4,
-   "countryCode": "DE",
-   "totalInventoryNum": 57,
-   "cjInventoryNum": 57,
+   "areaEn": "US Warehouse",
+   "areaId": 2,
+   "countryCode": "US",
+   "totalInventoryNum": 80,
+   "cjInventoryNum": 80,
    "factoryInventoryNum": 0,
-   "countryNameEn": "Germany Warehouse",
+   "countryNameEn": "US Warehouse",
    "stock": [
     {
-     "stockId": "23493",
-     "inventory": 57,
+     "stockId": "23665",
+     "inventory": 80,
      "factoryInventory": 0
     }
    ]
@@ -19,18 +19,18 @@
  ],
  "variantInventories": [
   {
-   "vid": "2067157172736262146",
+   "vid": "1903377953091354626",
    "inventory": [
     {
-     "countryCode": "DE",
-     "totalInventory": 57,
-     "cjInventory": 57,
+     "countryCode": "US",
+     "totalInventory": 80,
+     "cjInventory": 80,
      "factoryInventory": 0,
      "verifiedWarehouse": 1,
      "stock": [
       {
-       "stockId": "23493",
-       "inventory": 57,
+       "stockId": "23665",
+       "inventory": 80,
        "factoryInventory": 0
       }
      ]
