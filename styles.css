@@ -45,7 +45,7 @@ button{font:inherit;cursor:pointer}
 .sec{padding:70px 0}
 .sec h2{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;font-size:38px;margin:0 0 6px;text-align:center}
 .sec .sub{text-align:center;color:var(--mut);margin:0 0 40px}
-.cats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.cats{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
 .cat{display:block}
 .cat .box{aspect-ratio:3/4;overflow:hidden;background:var(--soft)}
 .cat span{display:block;margin-top:12px;font-size:13.5px;letter-spacing:.04em;text-align:center}

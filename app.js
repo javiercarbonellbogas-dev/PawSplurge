@@ -23,6 +23,7 @@
   var ICON = {
     play: '<svg viewBox="0 0 64 64"><path d="M14 50c10-4 18-14 22-28M36 22c2-8 8-12 14-12-1 8-6 14-14 12zM36 22c-6-3-12-1-15 4 6 3 12 1 15-4z"/></svg>',
     home: '<svg viewBox="0 0 64 64"><path d="M10 40h44v8H10zM14 40c0-10 8-16 18-16s18 6 18 16M18 48v6M46 48v6"/></svg>',
+    furniture: '<svg viewBox="0 0 64 64"><path d="M14 14h36M14 30h36M14 46h36M18 14v40M46 14v40"/></svg>',
     walk: '<svg viewBox="0 0 64 64"><rect x="24" y="10" width="16" height="40" rx="6"/><path d="M24 50c0 4 16 4 16 0M28 18h8"/></svg>',
     gifts: '<svg viewBox="0 0 64 64"><rect x="12" y="26" width="40" height="28"/><path d="M8 18h48v8H8zM32 18v36M32 18c-6-10-16-6-10 0M32 18c6-10 16-6 10 0"/></svg>'
   };

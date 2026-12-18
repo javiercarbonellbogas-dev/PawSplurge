@@ -5,6 +5,7 @@
 window.PS_CATS = [
   { id: "play",   en: "Play",             es: "Juego" },
   { id: "home",   en: "Home & Rest",      es: "Casa y descanso" },
+  { id: "furniture", en: "Furniture",     es: "Mobiliario" },
   { id: "walk",   en: "Walk & Travel",    es: "Paseo y viaje" },
   { id: "gifts",  en: "For Their Humans", es: "Para sus humanos" }
 ];
@@ -17,6 +18,10 @@ window.PS_PRODUCTS = [
   { id: "window-hammock", cat: "home", price: 32.90, isNew: true, images: [],
     en: { name: "Window hammock", short: "Sunny perch for cats", desc: "A sunny lookout that attaches to the window with strong suction cups. Supports up to 15 kg." },
     es: { name: "Hamaca de ventana", short: "Mirador al sol para gatos", desc: "Un mirador al sol que se fija al cristal con ventosas resistentes. Aguanta hasta 15 kg." },
+    link: "", sample: true },
+  { id: "wall-shelves", cat: "furniture", price: 59.90, isNew: true, images: [],
+    en: { name: "Wall shelf set for cats", short: "Solid wood, 3 pieces", desc: "Three solid-wood wall shelves to build a climbing route at home. Includes fixings; each shelf holds up to 10 kg." },
+    es: { name: "Set de estantes de pared para gatos", short: "Madera maciza, 3 piezas", desc: "Tres estantes de madera maciza para crear un recorrido de escalada en casa. Incluye herrajes; cada estante aguanta hasta 10 kg." },
     link: "", sample: true },
   { id: "travel-bottle", cat: "walk", price: 19.90, images: [],
     en: { name: "One-touch travel bottle", short: "Water bottle for dogs", desc: "Press to fill the little bowl, release and the water flows back. No drips in your bag." },
