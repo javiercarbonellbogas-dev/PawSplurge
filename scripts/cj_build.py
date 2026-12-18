@@ -73,6 +73,13 @@ def main():
         c.log("no token")
         return out
     used = set()
+    prev = {}
+    try:
+        for lst in json.load(open(os.path.join(c.ROOT, "data", "cj_catalog.json")))["cats"].values():
+            for r in lst:
+                prev[r["pid"]] = r
+    except Exception:
+        pass
     for cat, items in picks.items():
         res = []
         c.log(f"== {cat}")
@@ -89,7 +96,7 @@ def main():
                 for pid in cands:
                     if pid in used:
                         continue
-                    r = build(token, pid, it.get("query"), used)
+                    r = prev.get(pid) or build(token, pid, it.get("query"), used)
                     if r:
                         used.add(pid)
                         res.append(r)
