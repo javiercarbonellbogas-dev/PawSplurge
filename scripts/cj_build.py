@@ -13,7 +13,7 @@ EU = ["DE", "FR", "ES", "IT", "PL", "CZ", "NL", "BE", "HU"]
 WANT = 15
 
 
-def build(token, pid, query, used):
+def build(token, pid, query, used, want_variant=None):
     stock, per_vid = c.eu_stock(token, pid, EU)
     d = c.detail(token, pid)
     if not d:
@@ -34,6 +34,8 @@ def build(token, pid, query, used):
         c.log(f"    {pid}: no variants")
         return None
     variants.sort(key=lambda v: -sum(v["eu_stock"].values()))
+    if want_variant:
+        variants.sort(key=lambda v: 0 if want_variant.lower() in (v["key"] or v["name"] or "").lower() else 1)
     v0 = variants[0]
     fr, start = [], None
     for cc in sorted(v0["eu_stock"], key=lambda k: -v0["eu_stock"][k]) + ["CN"]:
@@ -96,7 +98,9 @@ def main():
                 for pid in cands:
                     if pid in used:
                         continue
-                    r = prev.get(pid) or build(token, pid, it.get("query"), used)
+                    r = (None if it.get("variant") and not (prev.get(pid) or {}).get("variant_pick") else prev.get(pid)) or build(token, pid, it.get("query"), used, it.get("variant"))
+                    if r and it.get("variant"):
+                        r["variant_pick"] = it["variant"]
                     if r:
                         used.add(pid)
                         res.append(r)
