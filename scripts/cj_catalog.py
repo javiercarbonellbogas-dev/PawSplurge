@@ -82,69 +82,63 @@ def num(x):
         return 0.0
 
 
-def search(token, query, country):
-    """Return list of dicts {pid,name,image,price,listed}."""
+STOP = {"pet", "pets", "for", "and", "with", "the", "a", "of", "set", "large", "small", "indoor", "toy", "toys"}
+
+
+def words(t):
+    return {w[:-1] if w.endswith("s") and len(w) > 3 else w for w in re.findall(r"[a-z]+", (t or "").lower())}
+
+
+def relevant(query, name):
+    q = words(query) - STOP
+    if not q:
+        return True
+    n = words(name)
+    hit = len(q & n)
+    return hit >= max(1, (len(q) + 1) // 2)
+
+
+def search(token, query):
+    """Keyword search (CJ ignores keywords when a country filter is added). Returns relevant hits in CJ order."""
     out = []
-    data = call("GET", "/product/listV2", token, {"keyWord": query, "page": 1, "size": 20, "countryCode": country})
+    data = call("GET", "/product/listV2", token, {"keyWord": query, "page": 1, "size": 40})
     if data is not None:
         save_debug("listV2", data)
-        blocks = data.get("content") or []
-        for b in blocks:
+        for b in data.get("content") or []:
             for p in (b.get("productList") or []):
                 out.append({
                     "pid": p.get("id") or p.get("pid"),
-                    "name": p.get("nameEn") or p.get("productNameEn") or "",
-                    "image": p.get("bigImage") or p.get("productImage") or "",
+                    "name": p.get("nameEn") or "",
                     "price": num(p.get("nowPrice") or p.get("sellPrice")),
                     "listed": int(num(p.get("listedNum") or 0)),
-                    "inv": int(num(p.get("warehouseInventoryNum") or 0)),
                 })
-    if not out:
-        data = call("GET", "/product/list", token, {"productNameEn": query, "pageNum": 1, "pageSize": 20, "countryCode": country})
-        if data is not None:
-            save_debug("list", data)
-            for p in (data.get("list") or []):
-                out.append({
-                    "pid": p.get("pid"),
-                    "name": p.get("productNameEn") or "",
-                    "image": p.get("productImage") or "",
-                    "price": num(p.get("sellPrice")),
-                    "listed": int(num(p.get("listedNum") or 0)),
-                    "inv": 0,
-                })
-    return [p for p in out if p["pid"]]
+    seen, res = set(), []
+    for p in out:
+        key = re.sub(r"\W+", "", p["name"].lower())[:40]
+        if p["pid"] and key not in seen and relevant(query, p["name"]):
+            seen.add(key)
+            res.append(p)
+    return res
 
 
 def eu_stock(token, pid, eu):
+    """Return ({country: qty}, {vid: {country: qty}}) for EU warehouses."""
     data = call("GET", "/product/stock/getInventoryByPid", token, {"pid": pid})
-    if data is None:
-        return {}
+    if not isinstance(data, dict):
+        return {}, {}
     save_debug("stock_pid", data)
-    rows = []
-    if isinstance(data, dict):
-        rows = data.get("inventories") or data.get("variantInventories") or []
-        if not rows:
-            for v in data.values():
-                if isinstance(v, list):
-                    rows += v
-    elif isinstance(data, list):
-        rows = data
-    stock = {}
-
-    def walk(r):
-        if isinstance(r, dict):
-            cc = r.get("countryCode") or r.get("country")
-            n = r.get("totalInventoryNum") or r.get("totalInventory") or r.get("storageNum") or r.get("inventoryNum")
-            if cc in eu and n is not None:
-                stock[cc] = stock.get(cc, 0) + int(num(n))
-            for v in r.values():
-                if isinstance(v, (list, dict)):
-                    walk(v)
-        elif isinstance(r, list):
-            for x in r:
-                walk(x)
-    walk(rows if rows else data)
-    return {k: v for k, v in stock.items() if v > 0}
+    total = {}
+    for r in data.get("inventories") or []:
+        cc, n = r.get("countryCode"), int(num(r.get("totalInventoryNum")))
+        if cc in eu and n > 0:
+            total[cc] = total.get(cc, 0) + n
+    per_vid = {}
+    for v in data.get("variantInventories") or []:
+        for r in v.get("inventory") or []:
+            cc, n = r.get("countryCode"), int(num(r.get("totalInventory")))
+            if cc in eu and n > 0:
+                per_vid.setdefault(v.get("vid"), {})[cc] = n
+    return total, per_vid
 
 
 def detail(token, pid):
@@ -226,21 +220,12 @@ def main():
         for q in queries:
             if len(picks) >= want:
                 break
-            cands = {}
-            for cc in eu[:3]:
-                for p in search(token, q, cc):
-                    c = cands.setdefault(p["pid"], dict(p, countries=[]))
-                    c["countries"].append(cc)
-                if len(cands) >= 8:
-                    break
-            ranked = sorted((c for c in cands.values() if c["pid"] not in used),
-                            key=lambda c: (c["listed"], c["inv"]), reverse=True)
-            log(f"  '{q}': {len(cands)} candidates")
+            cands = [c for c in search(token, q) if c["pid"] not in used]
+            log(f"  '{q}': {len(cands)} relevant")
             chosen = None
-            for c in ranked[:4]:
-                stock = eu_stock(token, c["pid"], eu)
+            for c in cands[:10]:
+                stock, per_vid = eu_stock(token, c["pid"], eu)
                 if not stock:
-                    log(f"    skip {c['pid']} (no EU stock)")
                     continue
                 d = detail(token, c["pid"])
                 if not d:
@@ -251,16 +236,21 @@ def main():
                     continue
                 variants = []
                 for v in d.get("variants") or []:
-                    variants.append({"vid": v.get("vid"), "name": v.get("variantNameEn") or v.get("variantKey"),
-                                     "sku": v.get("variantSku"), "price": num(v.get("variantSellPrice")),
-                                     "image": v.get("variantImage")})
-                if not variants or not variants[0]["vid"]:
-                    log(f"    skip {c['pid']} (no variants)")
+                    if v.get("vid") in per_vid:
+                        variants.append({"vid": v.get("vid"), "name": v.get("variantNameEn") or v.get("variantKey"),
+                                         "sku": v.get("variantSku"), "price": num(v.get("variantSellPrice")),
+                                         "image": v.get("variantImage"), "eu_stock": per_vid[v.get("vid")]})
+                if not variants:
+                    log(f"    skip {c['pid']} (no variant with EU stock)")
                     continue
-                start = max(stock, key=stock.get)
-                fr = freight(token, variants[0]["vid"], start)
+                fr, start = [], None
+                for cc in sorted(variants[0]["eu_stock"], key=lambda k: -variants[0]["eu_stock"][k]):
+                    fr = freight(token, variants[0]["vid"], cc)
+                    if fr:
+                        start = cc
+                        break
                 if not fr:
-                    log(f"    skip {c['pid']} (no freight from {start})")
+                    log(f"    skip {c['pid']} (no freight to ES)")
                     continue
                 folder = os.path.join(ROOT, "assets", "p", c["pid"])
                 os.makedirs(folder, exist_ok=True)
@@ -285,7 +275,7 @@ def main():
             if chosen:
                 used.add(chosen["pid"])
                 picks.append(chosen)
-                log(f"    PICK {chosen['pid']} {chosen['name_cj'][:60]} ${chosen['price_usd']} from {chosen['from']}")
+                log(f"    PICK {chosen['pid']} {chosen['name_cj'][:70]} ${chosen['price_usd']} from {chosen['from']}")
         out["cats"][cat] = picks
         log(f"   {cat}: {len(picks)} picks")
         json.dump(out, open(os.path.join(ROOT, "data", "cj_catalog.json"), "w"), ensure_ascii=False, indent=1)
