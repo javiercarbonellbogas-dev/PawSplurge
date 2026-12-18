@@ -2,10 +2,10 @@
 // and the Stripe Payment Link. Products without a link show "Coming soon".
 // TEST MODE: only the first product has a (test) Stripe link for now.
 window.PS_LINES = [
-  { id: "self-moving", en: "Toys that move on their own", es: "Juguetes que se mueven solos", icon: "✦" },
-  { id: "home", en: "Pet furniture that matches your home", es: "Muebles que combinan con tu casa", icon: "◐" },
-  { id: "owners", en: "Little treats for their humans", es: "Detalles para sus humanos", icon: "♥" },
-  { id: "walk", en: "Walks & travel, with style", es: "Paseo y viaje, con estilo", icon: "➶" }
+  { id: "self-moving", en: "Toys that move on their own", es: "Juguetes que se mueven solos", icon: "🪶" },
+  { id: "home", en: "Pet furniture that matches your home", es: "Muebles que combinan con tu casa", icon: "🛋️" },
+  { id: "owners", en: "Little treats for their humans", es: "Detalles para sus humanos", icon: "🎀" },
+  { id: "walk", en: "Walks & travel, with style", es: "Paseo y viaje, con estilo", icon: "🌿" }
 ];
 
 window.PS_PRODUCTS = [
