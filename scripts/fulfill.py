@@ -151,9 +151,14 @@ def build_order(session, items):
 def main():
     skey = os.environ.get("STRIPE_API_KEY") or die("STRIPE_API_KEY secret missing")
     ckey = os.environ.get("CJ_API_KEY") or die("CJ_API_KEY secret missing")
+    if not skey.startswith(("rk_", "sk_")):
+        print("::warning::STRIPE_API_KEY does not look like a Stripe key (it should start with rk_test_ "
+              "or rk_live_). Nothing was done. Replace the secret in GitHub > Settings > Secrets.")
+        return 0
     test_mode = skey.startswith(("rk_test_", "sk_test_"))
     live_orders = os.environ.get("CJ_LIVE_ORDERS", "").lower() == "true"
-    dry_run = test_mode and not live_orders
+    # Real CJ orders (which spend CJ balance) only when the repo variable CJ_LIVE_ORDERS is "true".
+    dry_run = not live_orders
     print(f"Stripe mode: {'TEST' if test_mode else 'LIVE'}; CJ orders: {'DRY RUN' if dry_run else 'REAL'}")
 
     state = load_state()
