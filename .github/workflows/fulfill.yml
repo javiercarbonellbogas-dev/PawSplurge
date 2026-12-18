@@ -1,0 +1,39 @@
+name: Send paid orders to CJ
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fulfill
+  cancel-in-progress: false
+
+jobs:
+  fulfill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Send new paid orders to CJ
+        env:
+          STRIPE_API_KEY: ${{ secrets.STRIPE_API_KEY }}
+          CJ_API_KEY: ${{ secrets.CJ_API_KEY }}
+          CJ_LIVE_ORDERS: ${{ vars.CJ_LIVE_ORDERS }}
+        run: python scripts/fulfill.py
+      - name: Save processed orders
+        if: always()
+        run: |
+          if [ -n "$(git status --porcelain data)" ]; then
+            git config user.name "PawSplurge bot"
+            git config user.email "noreply@anthropic.com"
+            git add data/processed.json
+            git commit -m "Record processed orders"
+            git push
+          fi

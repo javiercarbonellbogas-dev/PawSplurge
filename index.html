@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PawSplurge · Little luxuries for pets</title>
+<meta name="description" content="Unusual, well-designed things for cats and dogs, shipped from EU warehouses. Because spoiling them never hurts.">
+<meta name="theme-color" content="#1f2a44">
+<style>
+:root{--ink:#1f2a44;--paper:#fff8f0;--card:#ffffff;--accent:#ff7a59;--accent2:#2bb3a3;--mut:#6b7180;--line:#efe4d6}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 "Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
+.logo{font:800 26px/1 Georgia,"Times New Roman",serif;letter-spacing:-.02em;text-decoration:none}
+.logo span{color:var(--accent)}
+.lang{display:flex;gap:4px;background:#fff;border:1px solid var(--line);border-radius:99px;padding:3px}
+.lang button{border:0;background:none;padding:6px 12px;border-radius:99px;font:600 13px inherit;cursor:pointer;color:var(--mut)}
+.lang button[aria-pressed=true]{background:var(--ink);color:#fff}
+.hero{padding:48px 0 36px;display:grid;grid-template-columns:1.2fr .8fr;gap:32px;align-items:center}
+.hero h1{font:800 clamp(38px,6vw,64px)/1.05 Georgia,serif;letter-spacing:-.025em;margin:0 0 16px}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p{font-size:19px;color:var(--mut);margin:0 0 24px;max-width:520px}
+.cta{display:inline-block;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;padding:14px 24px;border-radius:12px}
+.badge{display:flex;flex-direction:column;gap:12px}
+.badge div{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 18px;font-weight:600}
+.badge small{display:block;color:var(--mut);font-weight:400}
+.lines{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:8px 0 36px}
+.lines a{display:block;text-decoration:none;background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px}
+.lines b{display:block;font-size:22px;color:var(--accent2)}
+h2{font:800 30px Georgia,serif;margin:0 0 18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:18px;margin-bottom:48px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.ph{aspect-ratio:4/3;background:linear-gradient(135deg,#ffe3d6,#d9f3ef);display:grid;place-items:center;font-size:54px;color:var(--ink)}
+.body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.tag{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--accent2)}
+.card h3{margin:0;font-size:18px}
+.card p{margin:0;color:var(--mut);font-size:15px;flex:1}
+.row{display:flex;justify-content:space-between;align-items:center;margin-top:6px}
+.price{font-weight:800;font-size:20px}
+.buy{white-space:nowrap;background:var(--accent);color:#fff;text-decoration:none;font-weight:700;padding:10px 16px;border-radius:10px}
+.buy.off{background:#e9e2d8;color:var(--mut);pointer-events:none}
+.sample{font-size:11px;color:var(--mut)}
+.how{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:48px}
+.how div{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px}
+.how b{display:block;margin-bottom:4px}
+footer{border-top:1px solid var(--line);padding:24px 0 40px;color:var(--mut);font-size:14px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+footer nav{display:flex;gap:16px;flex-wrap:wrap}
+@media (max-width:760px){.hero{grid-template-columns:1fr}.lines,.how{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="logo" href="./">Paw<span>Splurge</span></a>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-l="en" aria-pressed="true">EN</button>
+      <button type="button" data-l="es" aria-pressed="false">ES</button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div>
+      <h1 data-t="h1"></h1>
+      <p data-t="lead"></p>
+      <a class="cta" href="#shop" data-t="cta"></a>
+    </div>
+    <div class="badge">
+      <div data-t="b1"></div>
+      <div data-t="b2"></div>
+      <div data-t="b3"></div>
+    </div>
+  </section>
+
+  <nav class="lines" id="lines" aria-label="Collections"></nav>
+
+  <section id="shop">
+    <h2 data-t="shop"></h2>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <section class="how">
+    <div data-t="h1b"></div>
+    <div data-t="h2b"></div>
+    <div data-t="h3b"></div>
+  </section>
+
+  <footer>
+    <span>© <span id="y"></span> PawSplurge</span>
+    <nav>
+      <a href="legal.html#terms" data-t="terms"></a>
+      <a href="legal.html#returns" data-t="returns"></a>
+      <a href="legal.html#privacy" data-t="privacy"></a>
+    </nav>
+  </footer>
+</div>
+<script src="products.js"></script>
+<script>
+var T={
+ en:{h1:"Little luxuries for the ones who <em>run the house</em>.",lead:"Unusual, well-designed things for cats and dogs. Because spoiling them never hurts.",cta:"Shop the collection",
+   b1:"Ships from EU warehouses<small>Delivered in about 3–8 business days</small>",b2:"14-day returns<small>Changed your mind? Send it back.</small>",b3:"Secure checkout<small>Card, Apple Pay & Google Pay with Stripe</small>",
+   shop:"The collection",buy:"Buy",soon:"Coming soon",sample:"Sample product",
+   h1b:"<b>Picked, not piled</b>A short list of things you won't find in every pet shop.",h2b:"<b>VAT included</b>The price you see is the price you pay, plus €4.90 shipping.",h3b:"<b>Real support</b>Questions about an order? Write to hello@pawsplurge.com.",
+   terms:"Terms of sale",returns:"Returns",privacy:"Privacy"},
+ es:{h1:"Pequeños caprichos para quienes <em>mandan en casa</em>.",lead:"Cosas para gatos y perros que no se ven en todas partes, y bien diseñadas. Porque mimarlos nunca duele.",cta:"Ver la colección",
+   b1:"Enviado desde almacenes de la UE<small>Llega en unos 3–8 días hábiles</small>",b2:"Devoluciones en 14 días<small>¿Has cambiado de idea? Lo devuelves.</small>",b3:"Pago seguro<small>Tarjeta, Apple Pay y Google Pay con Stripe</small>",
+   shop:"La colección",buy:"Comprar",soon:"Próximamente",sample:"Producto de ejemplo",
+   h1b:"<b>Elegido, no amontonado</b>Pocas cosas, y que no encuentras en cualquier tienda de animales.",h2b:"<b>IVA incluido</b>El precio que ves es el que pagas, más 4,90 € de envío.",h3b:"<b>Atención de verdad</b>¿Dudas con un pedido? Escribe a hello@pawsplurge.com.",
+   terms:"Condiciones de venta",returns:"Devoluciones",privacy:"Privacidad"}
+};
+var L="en";try{L=localStorage.getItem("ps_lang")||(navigator.language||"en").slice(0,2)}catch(e){}
+if(!T[L])L="en";
+function eur(n){return new Intl.NumberFormat(L==="es"?"es-ES":"en-IE",{style:"currency",currency:"EUR"}).format(n)}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function render(){
+ document.documentElement.lang=L;
+ document.querySelectorAll("[data-t]").forEach(function(el){el.innerHTML=T[L][el.dataset.t]});
+ document.querySelectorAll(".lang button").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.l===L)});
+ var icons={};document.getElementById("lines").innerHTML=PS_LINES.map(function(l){icons[l.id]=l.icon;return '<a href="#shop"><b>'+l.icon+'</b>'+esc(l[L])+'</a>'}).join("");
+ var lineName={};PS_LINES.forEach(function(l){lineName[l.id]=l[L]});
+ document.getElementById("grid").innerHTML=PS_PRODUCTS.map(function(p){
+  var t=p[L],btn=p.link?'<a class="buy" href="'+esc(p.link)+'" rel="noopener">'+T[L].buy+'</a>':'<span class="buy off">'+T[L].soon+'</span>';
+  return '<article class="card"><div class="ph" aria-hidden="true">'+icons[p.line]+'</div><div class="body"><span class="tag">'+esc(lineName[p.line])+'</span><h3>'+esc(t.name)+'</h3><p>'+esc(t.desc)+'</p>'+(p.sample?'<span class="sample">'+T[L].sample+'</span>':'')+'<div class="row"><span class="price">'+eur(p.price)+'</span>'+btn+'</div></div></article>'}).join("");
+}
+document.querySelectorAll(".lang button").forEach(function(b){b.onclick=function(){L=b.dataset.l;try{localStorage.setItem("ps_lang",L)}catch(e){}render()}});
+document.getElementById("y").textContent=new Date().getFullYear();
+render();
+</script>
+</body>
+</html>
