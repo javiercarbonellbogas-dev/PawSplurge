@@ -1,0 +1,41 @@
+{
+ "inventories": [
+  {
+   "areaEn": "Germany Warehouse",
+   "areaId": 4,
+   "countryCode": "DE",
+   "totalInventoryNum": 57,
+   "cjInventoryNum": 57,
+   "factoryInventoryNum": 0,
+   "countryNameEn": "Germany Warehouse",
+   "stock": [
+    {
+     "stockId": "23493",
+     "inventory": 57,
+     "factoryInventory": 0
+    }
+   ]
+  }
+ ],
+ "variantInventories": [
+  {
+   "vid": "2067157172736262146",
+   "inventory": [
+    {
+     "countryCode": "DE",
+     "totalInventory": 57,
+     "cjInventory": 57,
+     "factoryInventory": 0,
+     "verifiedWarehouse": 1,
+     "stock": [
+      {
+       "stockId": "23493",
+       "inventory": 57,
+       "factoryInventory": 0
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
