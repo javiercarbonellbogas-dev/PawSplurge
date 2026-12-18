@@ -111,3 +111,7 @@ button{font:inherit;cursor:pointer}
 .site-foot h5{color:var(--ink);font-size:12px;letter-spacing:.12em;text-transform:uppercase;margin:0 0 12px;font-weight:600}
 .site-foot a{display:block;margin-bottom:6px}
 @media (max-width:900px){.hdr .top{grid-template-columns:auto 1fr;height:62px}.hdr .left{display:none}.nav{justify-content:flex-start;gap:22px}.brand{justify-self:start}.search input{width:90px}.hero,.pdp{grid-template-columns:1fr}.hero .pic{min-height:320px}.cats,.grid{grid-template-columns:1fr 1fr}.strip{grid-template-columns:1fr 1fr}.site-foot .cols{grid-template-columns:1fr}}
+.opts{margin:18px 0 6px;display:flex;flex-direction:column;gap:6px;max-width:340px}
+.opts label{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#7a6f6f}
+.opts select{font:inherit;padding:11px 12px;border:1px solid #ddd3cc;background:#fff;border-radius:2px;color:#1e1c1c}
+.eta{font-size:13px;color:#7a6f6f;margin:10px 0 16px}
