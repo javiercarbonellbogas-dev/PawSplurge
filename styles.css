@@ -10,8 +10,12 @@ button{font:inherit;cursor:pointer}
 .announce{background:var(--rosebg);color:#6f4f56;text-align:center;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;padding:9px 12px}
 /* header */
 .hdr{border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(255,255,255,.96);backdrop-filter:blur(6px);z-index:20}
-.hdr .wrap{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:72px}
-.nav{display:flex;gap:20px;font-size:13px;letter-spacing:.04em;white-space:nowrap}
+.hdr .top{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:70px}
+.hdr .navrow{border-top:1px solid var(--line)}
+.hdr .navrow .wrap{display:flex;justify-content:center}
+.nav{display:flex;justify-content:center;gap:34px;font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap;overflow-x:auto;scrollbar-width:none;padding:12px 0}
+.nav::-webkit-scrollbar{display:none}
+.hdr .left{display:flex;align-items:center}
 .nav a{padding:6px 0;border-bottom:1px solid transparent}
 .nav a:hover,.nav a.on{border-color:var(--ink)}
 .brand{font-family:"Cormorant Garamond",Georgia,serif;font-size:30px;font-weight:600;letter-spacing:.02em}
@@ -106,4 +110,4 @@ button{font:inherit;cursor:pointer}
 .site-foot .cols{display:grid;grid-template-columns:2fr 1fr 1fr;gap:30px;margin-bottom:30px}
 .site-foot h5{color:var(--ink);font-size:12px;letter-spacing:.12em;text-transform:uppercase;margin:0 0 12px;font-weight:600}
 .site-foot a{display:block;margin-bottom:6px}
-@media (max-width:900px){.hdr .wrap{grid-template-columns:auto 1fr;height:auto;padding:12px 20px;gap:10px}.nav{grid-column:1/-1;order:3;overflow:auto;gap:18px}.brand{justify-self:start}.search input{width:90px}.hero,.pdp{grid-template-columns:1fr}.hero .pic{min-height:320px}.cats,.grid{grid-template-columns:1fr 1fr}.strip{grid-template-columns:1fr 1fr}.site-foot .cols{grid-template-columns:1fr}}
+@media (max-width:900px){.hdr .top{grid-template-columns:auto 1fr;height:62px}.hdr .left{display:none}.nav{justify-content:flex-start;gap:22px}.brand{justify-self:start}.search input{width:90px}.hero,.pdp{grid-template-columns:1fr}.hero .pic{min-height:320px}.cats,.grid{grid-template-columns:1fr 1fr}.strip{grid-template-columns:1fr 1fr}.site-foot .cols{grid-template-columns:1fr}}

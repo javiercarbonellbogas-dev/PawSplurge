@@ -5,20 +5,20 @@
       empty_cart: "Your bag is empty.", subtotal: "Subtotal", ship_note: "Shipping €4.90 to any EU country. VAT included.",
       checkout: "Checkout", multi_note: "For now, checkout works one product at a time. Remove the others or buy them separately.",
       unavailable: "This product isn't available to buy yet.", add: "Add to bag", added: "Added ♡", new_: "New", sample: "Sample",
-      hero_eyebrow: "New season", hero_h: "Little luxuries for the ones who share your home", hero_p: "Thoughtfully designed things for cats and dogs, chosen one by one.", hero_cta: "Shop new arrivals",
+      hero_eyebrow: "New season", hero_h: "Little luxuries for the ones who share your home", hero_p: "Thoughtfully designed things for every animal in the family, chosen one by one.", hero_cta: "Shop new arrivals",
       cats_h: "Shop by category", cats_p: "Everything they love, beautifully made.", all_h: "All products", items: "items", none: "No products match your search.",
       s1: "Ships from the EU", s1b: "Delivered in 3–8 business days", s2: "14-day returns", s2b: "Easy and free of hassle", s3: "Secure payment", s3b: "Card, Apple Pay, Google Pay", s4: "Picked with care", s4b: "Only things we'd give our own",
       d_ship: "Shipping & returns", d_ship_t: "Ships from our EU warehouse in 3–8 business days for €4.90. You can return it within 14 days.", d_vat: "Price", d_vat_t: "VAT included. No surprises at checkout.",
-      f_about: "PawSplurge is a small online boutique of well-designed things for cats, dogs and the people who love them.", f_shop: "Shop", f_help: "Help", terms: "Terms of sale", returns: "Returns", privacy: "Privacy", contact: "Contact", qty: "Quantity", back: "Shop" },
+      f_about: "PawSplurge is a small online boutique of well-designed things for every animal in the family, and the people who love them.", f_shop: "Shop", f_help: "Help", terms: "Terms of sale", returns: "Returns", privacy: "Privacy", contact: "Contact", qty: "Quantity", back: "Shop" },
     es: { announce: "Devoluciones en 14 días · Envíos a toda Europa", nav_all: "Ver todo", search: "Buscar", cart: "Tu cesta",
       empty_cart: "Tu cesta está vacía.", subtotal: "Subtotal", ship_note: "Envío 4,90 € a cualquier país de la UE. IVA incluido.",
       checkout: "Finalizar compra", multi_note: "De momento, el pago se hace producto a producto. Quita los demás o cómpralos por separado.",
       unavailable: "Este producto aún no se puede comprar.", add: "Añadir a la cesta", added: "Añadido ♡", new_: "Novedad", sample: "Ejemplo",
-      hero_eyebrow: "Nueva temporada", hero_h: "Pequeños lujos para quienes comparten tu casa", hero_p: "Cosas bonitas y bien pensadas para gatos y perros, elegidas una a una.", hero_cta: "Ver novedades",
+      hero_eyebrow: "Nueva temporada", hero_h: "Pequeños lujos para quienes comparten tu casa", hero_p: "Cosas bonitas y bien pensadas para cualquier animal de la familia, elegidas una a una.", hero_cta: "Ver novedades",
       cats_h: "Compra por categoría", cats_p: "Todo lo que les gusta, bien hecho.", all_h: "Todos los productos", items: "productos", none: "Ningún producto coincide con tu búsqueda.",
       s1: "Envío desde la UE", s1b: "Llega en 3–8 días hábiles", s2: "Devolución en 14 días", s2b: "Fácil y sin complicaciones", s3: "Pago seguro", s3b: "Tarjeta, Apple Pay, Google Pay", s4: "Elegido con mimo", s4b: "Solo lo que regalaríamos a los nuestros",
       d_ship: "Envío y devoluciones", d_ship_t: "Sale de nuestro almacén en la UE y llega en 3–8 días hábiles por 4,90 €. Puedes devolverlo en 14 días.", d_vat: "Precio", d_vat_t: "IVA incluido. Sin sorpresas al pagar.",
-      f_about: "PawSplurge es una pequeña boutique online de cosas bien diseñadas para gatos, perros y las personas que los quieren.", f_shop: "Tienda", f_help: "Ayuda", terms: "Condiciones de venta", returns: "Devoluciones", privacy: "Privacidad", contact: "Contacto", qty: "Cantidad", back: "Tienda" }
+      f_about: "PawSplurge es una pequeña boutique online de cosas bien diseñadas para todos los animales de la casa y las personas que los quieren.", f_shop: "Tienda", f_help: "Ayuda", terms: "Condiciones de venta", returns: "Devoluciones", privacy: "Privacidad", contact: "Contacto", qty: "Cantidad", back: "Tienda" }
   };
   var ICON = {
     play: '<svg viewBox="0 0 64 64"><path d="M14 50c10-4 18-14 22-28M36 22c2-8 8-12 14-12-1 8-6 14-14 12zM36 22c-6-3-12-1-15 4 6 3 12 1 15-4z"/></svg>',
@@ -52,13 +52,12 @@
   function header() {
     var cats = PS_CATS.map(function (c) { return '<a href="index.html?cat=' + c.id + '#shop">' + esc(c[L]) + '</a>'; }).join("");
     return '<div class="announce">' + t("announce") + '</div>' +
-      '<header class="hdr"><div class="wrap">' +
-      '<nav class="nav" aria-label="Categories"><a href="index.html#shop">' + t("nav_all") + '</a>' + cats + '</nav>' +
+      '<header class="hdr"><div class="wrap top">' +
+      '<div class="left"><form class="search" action="index.html" role="search"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="#1e1c1c" stroke-width="1.5"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input name="q" placeholder="' + t("search") + '" aria-label="' + t("search") + '"></form></div>' +
       '<a class="brand" href="index.html">Paw<em>Splurge</em></a>' +
-      '<div class="tools"><form class="search" action="index.html" role="search"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="#1e1c1c" stroke-width="1.5"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input name="q" placeholder="' + t("search") + '" aria-label="' + t("search") + '"></form>' +
-      '<button class="lang" id="lang" type="button">' + (L === "en" ? "<b>EN</b> / ES" : "EN / <b>ES</b>") + '</button>' +
+      '<div class="tools"><button class="lang" id="lang" type="button">' + (L === "en" ? "<b>EN</b> / ES" : "EN / <b>ES</b>") + '</button>' +
       '<button class="icon" id="bag" type="button" aria-label="' + t("cart") + '"><svg viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6z"/><path d="M9 8a3 3 0 0 1 6 0"/></svg><span class="count" id="count" hidden></span></button></div>' +
-      '</div></header>';
+      '</div><div class="navrow"><div class="wrap"><nav class="nav" aria-label="Categories"><a href="index.html#shop">' + t("nav_all") + '</a>' + cats + '</nav></div></div></header>';
   }
   function footer() {
     return '<footer class="site-foot"><div class="wrap"><div class="cols">' +
