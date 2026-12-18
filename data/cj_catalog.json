@@ -2565,9 +2565,18 @@
     "sku": "CJMY1228721",
     "eu_stock": {},
     "from": "CN",
-    "price_usd": 0.39,
+    "price_usd": 2.31,
     "weight_g": 60.0,
     "variants": [
+     {
+      "vid": "1419871246346227712",
+      "name": "Cat Elevated Feeder Stand With Transparent Bowl Single white and box",
+      "key": "Single white and box",
+      "sku": "CJMY122872106FU",
+      "price": 2.31,
+      "image": "https://cf.cjdropshipping.com/1d2cd9c1-84a1-4f1e-985d-d54ede23f8fb.jpg",
+      "eu_stock": {}
+     },
      {
       "vid": "1419871245301846016",
       "name": "Cat Elevated Feeder Stand With Transparent Bowl Double bowl box",
@@ -2611,15 +2620,6 @@
       "sku": "CJMY122872105EV",
       "price": 3.12,
       "image": "https://cf.cjdropshipping.com/8807fb7c-5e17-4ced-8af0-4b11e66b5ac0.jpg",
-      "eu_stock": {}
-     },
-     {
-      "vid": "1419871246346227712",
-      "name": "Cat Elevated Feeder Stand With Transparent Bowl Single white and box",
-      "key": "Single white and box",
-      "sku": "CJMY122872106FU",
-      "price": 2.31,
-      "image": "https://cf.cjdropshipping.com/1d2cd9c1-84a1-4f1e-985d-d54ede23f8fb.jpg",
       "eu_stock": {}
      },
      {
@@ -2706,19 +2706,19 @@
     ],
     "freight_to_es": [
      {
-      "name": "CJPacket Eub",
-      "price": 5.67,
-      "aging": "4-9"
-     },
-     {
-      "name": "PostNL",
-      "price": 8.76,
-      "aging": "15-45"
-     },
-     {
       "name": "CJPacket Ordinary E",
-      "price": 9.71,
+      "price": 6.21,
       "aging": "7-15"
+     },
+     {
+      "name": "CJPacket Ordinary",
+      "price": 6.36,
+      "aging": "4-8"
+     },
+     {
+      "name": "YunExpress Ordinary",
+      "price": 6.74,
+      "aging": "8-15"
      }
     ],
     "images": [
@@ -2729,7 +2729,8 @@
      "assets/p/1419871243087253504/5.webp"
     ],
     "category_cj": "Pet Supplies > Pet Drinking & Feeding > Pet Bowls",
-    "description": "**SHIPPING &amp; DELIVERY INFO:*** **Fast US Shipping:** Proudly shipped from our USA local warehouse!* **Delivery Time:** 3 to 7 Business Days (For USA orders).* **Worldwide Shipping:** 10 to 18 Business Days.* **Tracking:** Free tracking number provided with every single order\n Overview: \nUnique 15° Tilted elevated design so as to reduce the pet's neck burden\nMade of ABS+PC+Plastic, Safe,eco-friendly, environmental.\nDurable/washable/portable/practical,Light and easy to clean.\nBowl and base stand an be take apart.Perfect for your pets food &amp; water.not easy to overturn.\nSuitable for dogs, cats, puppies and other small animal.\n Specification: \nMaterial: Plastic\nComplete automatic feeding: Yes\nProduct No.: Cat head transparent double bowl\nColor: Transparent cat head bowl\nEasy to clean transparent bowl: For dogs and cats\nTransparent bowl of cat's head and ears: Environmentally friendly food-grade material\nOblique opening 15 ° neck protection design: Adjustable transparent double bowl\n Package Content : \n1 Piece Pet Bowl or 2\n1 Piece Base Stand"
+    "description": "**SHIPPING &amp; DELIVERY INFO:*** **Fast US Shipping:** Proudly shipped from our USA local warehouse!* **Delivery Time:** 3 to 7 Business Days (For USA orders).* **Worldwide Shipping:** 10 to 18 Business Days.* **Tracking:** Free tracking number provided with every single order\n Overview: \nUnique 15° Tilted elevated design so as to reduce the pet's neck burden\nMade of ABS+PC+Plastic, Safe,eco-friendly, environmental.\nDurable/washable/portable/practical,Light and easy to clean.\nBowl and base stand an be take apart.Perfect for your pets food &amp; water.not easy to overturn.\nSuitable for dogs, cats, puppies and other small animal.\n Specification: \nMaterial: Plastic\nComplete automatic feeding: Yes\nProduct No.: Cat head transparent double bowl\nColor: Transparent cat head bowl\nEasy to clean transparent bowl: For dogs and cats\nTransparent bowl of cat's head and ears: Environmentally friendly food-grade material\nOblique opening 15 ° neck protection design: Adjustable transparent double bowl\n Package Content : \n1 Piece Pet Bowl or 2\n1 Piece Base Stand",
+    "variant_pick": "Single white and box"
    },
    {
     "query": null,
@@ -2741,6 +2742,15 @@
     "price_usd": 10.22,
     "weight_g": 75.0,
     "variants": [
+     {
+      "vid": "1651788215172472832",
+      "name": "Pet Cat Dog Stainless Steel Automatic Circulation Water Dispenser Intelligent Fountain Pets Accessories Basic payment EU",
+      "key": "Basic payment-EU",
+      "sku": "CJMY174605303CX",
+      "price": 10.22,
+      "image": "https://cf.cjdropshipping.com/b496a496-ed1a-47e4-b209-17ba105ed332.jpg",
+      "eu_stock": {}
+     },
      {
       "vid": "1651788215046643712",
       "name": "Pet Cat Dog Stainless Steel Automatic Circulation Water Dispenser Intelligent Fountain Pets Accessories Basic payment 220V US",
@@ -2755,15 +2765,6 @@
       "name": "Pet Cat Dog Stainless Steel Automatic Circulation Water Dispenser Intelligent Fountain Pets Accessories Basic payment US",
       "key": "Basic payment-US",
       "sku": "CJMY174605302BY",
-      "price": 10.22,
-      "image": "https://cf.cjdropshipping.com/b496a496-ed1a-47e4-b209-17ba105ed332.jpg",
-      "eu_stock": {}
-     },
-     {
-      "vid": "1651788215172472832",
-      "name": "Pet Cat Dog Stainless Steel Automatic Circulation Water Dispenser Intelligent Fountain Pets Accessories Basic payment EU",
-      "key": "Basic payment-EU",
-      "sku": "CJMY174605303CX",
       "price": 10.22,
       "image": "https://cf.cjdropshipping.com/b496a496-ed1a-47e4-b209-17ba105ed332.jpg",
       "eu_stock": {}
@@ -2902,7 +2903,8 @@
      "assets/p/1651788214971146240/5.webp"
     ],
     "category_cj": "Pet Supplies > Pet Drinking & Feeding > Pet Drinking Tools",
-    "description": "Overview: \n 1. Large capacity and drinking surface - It's perfect for multi-cat households and multi-dog households. \n2. High-quality and safe materials - This stainless steel cat water fountain is made of Premium 304 stainless steel which is non-toxic and odorless. \n3. Ultra-quiet water pump - This stainless steel dog water fountain uses an ultra-quiet water pump. \n Product information: \n Applicable to: dogs and cats\nProduct weight: 0.75\nColor: 304 stainless steel transparent basic model, 304 stainless steel transparent sensing model, filter cotton set\nSpecifications: National standard adapter, American standard adapter, European standard adapter, British standard adapter, Australian standard adapter\nWater storage capacity: 2L\nColor box size: 170 * 181 * 135mm\n Packing list: \n Host * 1 filter element * 1 adapter * 1 nozzle * 1 water pump * 1 filter cotton * 2 filter tank * 1/ Filter cotton set * 1"
+    "description": "Overview: \n 1. Large capacity and drinking surface - It's perfect for multi-cat households and multi-dog households. \n2. High-quality and safe materials - This stainless steel cat water fountain is made of Premium 304 stainless steel which is non-toxic and odorless. \n3. Ultra-quiet water pump - This stainless steel dog water fountain uses an ultra-quiet water pump. \n Product information: \n Applicable to: dogs and cats\nProduct weight: 0.75\nColor: 304 stainless steel transparent basic model, 304 stainless steel transparent sensing model, filter cotton set\nSpecifications: National standard adapter, American standard adapter, European standard adapter, British standard adapter, Australian standard adapter\nWater storage capacity: 2L\nColor box size: 170 * 181 * 135mm\n Packing list: \n Host * 1 filter element * 1 adapter * 1 nozzle * 1 water pump * 1 filter cotton * 2 filter tank * 1/ Filter cotton set * 1",
+    "variant_pick": "Basic payment-EU"
    },
    {
     "query": null,
@@ -5756,179 +5758,6 @@
    },
    {
     "query": null,
-    "pid": "FEA700D2-3974-4878-8F44-327B9943457C",
-    "name_cj": "New Instant Cooling Pet Bandana Dog Scarf Summer Cooling Towel Wrap Dog Collar",
-    "sku": "CJJJCWGY00567",
-    "eu_stock": {},
-    "from": "CN",
-    "price_usd": 3.06,
-    "weight_g": 15.0,
-    "variants": [
-     {
-      "vid": "1544337345921691648",
-      "name": "New Instant Cooling Pet Bandana Dog Scarf Summer Cooling Towel Wrap Dog Collar S 2pcs blue",
-      "key": "S-2pcs blue",
-      "sku": "CJJJCWGY00567-S-2pcs blue",
-      "price": 3.06,
-      "image": "https://cf.cjdropshipping.com/1b675001-87df-4344-a040-b5f34976bc4a.jpg",
-      "eu_stock": {}
-     },
-     {
-      "vid": "1544337345976217600",
-      "name": "New Instant Cooling Pet Bandana Dog Scarf Summer Cooling Towel Wrap Dog Collar M 2pcs blue",
-      "key": "M-2pcs blue",
-      "sku": "CJJJCWGY00567-M-2pcs blue",
-      "price": 3.37,
-      "image": "https://cf.cjdropshipping.com/1b675001-87df-4344-a040-b5f34976bc4a.jpg",
-      "eu_stock": {}
-     },
-     {
-      "vid": "1544337345988800512",
-      "name": "New Instant Cooling Pet Bandana Dog Scarf Summer Cooling Towel Wrap Dog Collar L 2pcs blue",
-      "key": "L-2pcs blue",
-      "sku": "CJJJCWGY00567-L-2pcs blue",
-      "price": 3.82,
-      "image": "https://cf.cjdropshipping.com/1b675001-87df-4344-a040-b5f34976bc4a.jpg",
-      "eu_stock": {}
-     },
-     {
-      "vid": "1620B8FB-DC7F-409B-B33F-78CD97FEC53A",
-      "name": "New Instant Cooling Pet Bandana Dog Scarf Summer Cooling Towel Wrap Dog Collar M blue",
-      "key": "M-blue",
-      "sku": "CJJJCWGY00567-M-blue",
-      "price": 1.95,
-      "image": "https://cf.cjdropshipping.com/15596640/256621655308.jpg",
-      "eu_stock": {}
-     },
-     {
-      "vid": "2610250513311625800",
-      "name": "New Instant Cooling Pet Bandana Dog Scarf Summer Cooling Towel Wrap Dog Collar L Blue set1",
-      "key": "L-Blue set1",
-      "sku": "CJJJCWGY00567-L-Blue set1",
-      "price": 10.08,
-      "image": "https://oss-cf.cjdropshipping.com/product/2026/10/25/05/ad408885-371c-4476-8d7b-02f3ab6ce26f.jpg",
-      "eu_stock": {}
-     },
-     {
-      "vid": "2610250513311625801",
-      "name": "New Instant Cooling Pet Bandana Dog Scarf Summer Cooling Towel Wrap Dog Collar M Blue set2",
-      "key": "M-Blue set2",
-      "sku": "CJJJCWGY00567-M-Blue set2",
-      "price": 8.62,
-      "image": "https://oss-cf.cjdropshipping.com/product/2026/10/25/05/37396dfb-3067-4d08-98c8-6a98b60d7d11.jpg",
-      "eu_stock": {}
-     },
-     {
-      "vid": "2610250513311625802",
-      "name": "New Instant Cooling Pet Bandana Dog Scarf Summer Cooling Towel Wrap Dog Collar L Blue set2",
-      "key": "L-Blue set2",
-      "sku": "CJJJCWGY00567-L-Blue set2",
-      "price": 9.17,
-      "image": "https://oss-cf.cjdropshipping.com/product/2026/10/25/05/6ffe0b1c-4b6c-44a7-8c56-e88305caad27.jpg",
-      "eu_stock": {}
-     },
-     {
-      "vid": "2610250513311625803",
-      "name": "New Instant Cooling Pet Bandana Dog Scarf Summer Cooling Towel Wrap Dog Collar L Blue set3",
-      "key": "L-Blue set3",
-      "sku": "CJJJCWGY00567-L-Blue set3",
-      "price": 7.76,
-      "image": "https://oss-cf.cjdropshipping.com/product/2026/10/25/05/fc8c62c8-e34c-4d17-a7db-eaeecf6287c5.jpg",
-      "eu_stock": {}
-     },
-     {
-      "vid": "2610250513311625804",
-      "name": "New Instant Cooling Pet Bandana Dog Scarf Summer Cooling Towel Wrap Dog Collar M Blue set1",
-      "key": "M-Blue set1",
-      "sku": "CJJJCWGY00567-M-Blue set1",
-      "price": 10.03,
-      "image": "https://oss-cf.cjdropshipping.com/product/2026/10/25/05/4b8587a0-c1ac-4e28-90ea-37b84c21cd11.jpg",
-      "eu_stock": {}
-     },
-     {
-      "vid": "2610250513311625805",
-      "name": "New Instant Cooling Pet Bandana Dog Scarf Summer Cooling Towel Wrap Dog Collar M Blue set3",
-      "key": "M-Blue set3",
-      "sku": "CJJJCWGY00567-M-Blue set3",
-      "price": 9.12,
-      "image": "https://oss-cf.cjdropshipping.com/product/2026/10/25/05/e7c8bb7c-5036-42f2-81d9-fc6c296395b0.jpg",
-      "eu_stock": {}
-     },
-     {
-      "vid": "2610250521081619700",
-      "name": "New Instant Cooling Pet Bandana Dog Scarf Summer Cooling Towel Wrap Dog Collar L Blue set4",
-      "key": "L-Blue set4",
-      "sku": "CJJJCWGY00567-L-Blue set4",
-      "price": 8.67,
-      "image": "https://oss-cf.cjdropshipping.com/product/2026/10/25/05/68eaf77e-cddb-4c23-9855-28f5e4988a3f.jpg",
-      "eu_stock": {}
-     },
-     {
-      "vid": "2610250521081619701",
-      "name": "New Instant Cooling Pet Bandana Dog Scarf Summer Cooling Towel Wrap Dog Collar L Blue set5",
-      "key": "L-Blue set5",
-      "sku": "CJJJCWGY00567-L-Blue set5",
-      "price": 7.76,
-      "image": "https://oss-cf.cjdropshipping.com/product/2026/10/25/05/02014308-8e88-42bf-9e72-1e25b15004b2.jpg",
-      "eu_stock": {}
-     },
-     {
-      "vid": "2610250521081619702",
-      "name": "New Instant Cooling Pet Bandana Dog Scarf Summer Cooling Towel Wrap Dog Collar M Blue set6",
-      "key": "M-Blue set6",
-      "sku": "CJJJCWGY00567-M-Blue set6",
-      "price": 7.71,
-      "image": "https://oss-cf.cjdropshipping.com/product/2026/10/25/05/c24c1769-58d9-446e-9115-8cfafca4c3a2.jpg",
-      "eu_stock": {}
-     },
-     {
-      "vid": "56BE2817-6BB9-4373-8FB9-76CB3F50981A",
-      "name": "New Instant Cooling Pet Bandana Dog Scarf Summer Cooling Towel Wrap Dog Collar L blue",
-      "key": "L-blue",
-      "sku": "CJJJCWGY00567-L-blue",
-      "price": 2.0,
-      "image": "https://cf.cjdropshipping.com/15596640/256621655308.jpg",
-      "eu_stock": {}
-     },
-     {
-      "vid": "61016E70-0EB9-4D27-AE59-CE3DBBE4B38D",
-      "name": "New Instant Cooling Pet Bandana Dog Scarf Summer Cooling Towel Wrap Dog Collar S blue",
-      "key": "S-blue",
-      "sku": "CJJJCWGY00567-S-blue",
-      "price": 1.69,
-      "image": "https://cf.cjdropshipping.com/15596640/256621655308.jpg",
-      "eu_stock": {}
-     }
-    ],
-    "freight_to_es": [
-     {
-      "name": "CJPacket Ordinary",
-      "price": 3.98,
-      "aging": "4-8"
-     },
-     {
-      "name": "CJPacket Ordinary E",
-      "price": 4.07,
-      "aging": "7-15"
-     },
-     {
-      "name": "CJPacket Eub Special Line",
-      "price": 4.12,
-      "aging": "13-16"
-     }
-    ],
-    "images": [
-     "assets/p/FEA700D2-3974-4878-8F44-327B9943457C/1.webp",
-     "assets/p/FEA700D2-3974-4878-8F44-327B9943457C/2.webp",
-     "assets/p/FEA700D2-3974-4878-8F44-327B9943457C/3.webp",
-     "assets/p/FEA700D2-3974-4878-8F44-327B9943457C/4.webp",
-     "assets/p/FEA700D2-3974-4878-8F44-327B9943457C/5.webp"
-    ],
-    "category_cj": "Pet Supplies > Pet Apparels > Pet Scarves",
-    "description": "Overview: \n 1. The fabric is a cool technology fabric that resists heatstroke and cools down;\n2. Fabric principle: Cool fabrics adjust the temperature by absorbing heat, and the cool factor brings a cool comfort to pets.\n3. The fabric does not contain chemicals, polymer materials, glues, crystals or phase change materials. The fibers used are all safe and non-irritating fibers,\nCompared with ordinary moisture-proof fabrics, this kind of fabric is light, breathable and comfortable to wear.\n4. If you put it in water, after twisting it dry, put it in the freezer for 10 minutes and then take it out, the cooling effect is more obvious.\n5. Necessary items for taking the dog out for a walk, exercise, mountain climbing, etc.\n Specifications: \n Name: Cold summer dog neck scarf\nColor:Blue\nMaterial: Polyester\nSize:S,M,L\n Size after packaging:\nS:11*16*0.5\nM:11*16*0.8\nL:11*16*1.8\n Package Content: \n 1* Polyester dog neck scarf"
-   },
-   {
-    "query": null,
     "pid": "2406260344041603300",
     "name_cj": "Pet Stroller Dog Cat Trolley Out Small Pet Cart Portable Foldable Storage Car",
     "sku": "CJYD2069000",
@@ -6009,6 +5838,107 @@
     ],
     "category_cj": "Pet Supplies > Pet Outdoor Supplies > Pet Bags",
     "description": "Product information: \nPurpose: pet stroller\n Color: black, dark gray, pink, red pattern, green plaid\n Specification: 35*51*31\n Features: outdoor pet stroller\n Material: Oxford cloth metal\n Application object: Dog and Cat General\n Size: \n Packing list: \nPet cart x1pc\n Product Image:"
+   },
+   {
+    "query": null,
+    "pid": "1698602629309411328",
+    "name_cj": "Portable Silicone Double Dog Food Bowls Foldable Non-Slip Cat Bowl Pet Travel Anti-Choking Feeding Bowl Outdoor",
+    "sku": "CJMY1838641",
+    "eu_stock": {},
+    "from": "CN",
+    "price_usd": 4.53,
+    "weight_g": 219.0,
+    "variants": [
+     {
+      "vid": "1698602629342965760",
+      "name": "Portable Silicone Double Dog Food Bowls Foldable Non-Slip Cat Bowl Pet Travel Anti-Choking Feeding Bowl Outdoor Gray",
+      "key": "Gray",
+      "sku": "CJMY183864101AZ",
+      "price": 4.53,
+      "image": "https://cf.cjdropshipping.com/0b2ab61c-a09f-4c10-8e47-dc45cb56b3b4_trans.jpeg",
+      "eu_stock": {}
+     },
+     {
+      "vid": "1698602629372325888",
+      "name": "Portable Silicone Double Dog Food Bowls Foldable Non-Slip Cat Bowl Pet Travel Anti-Choking Feeding Bowl Outdoor Sky Blue",
+      "key": "Sky Blue",
+      "sku": "CJMY183864102BY",
+      "price": 4.53,
+      "image": "https://cf.cjdropshipping.com/b4b557d0-4335-4074-ac51-b1d454127289_trans.jpeg",
+      "eu_stock": {}
+     },
+     {
+      "vid": "1698602629397491712",
+      "name": "Portable Silicone Double Dog Food Bowls Foldable Non-Slip Cat Bowl Pet Travel Anti-Choking Feeding Bowl Outdoor Purple",
+      "key": "Purple",
+      "sku": "CJMY183864103CX",
+      "price": 4.53,
+      "image": "https://cf.cjdropshipping.com/a4757732-f044-432a-97c8-935c286a647c_trans.jpeg",
+      "eu_stock": {}
+     },
+     {
+      "vid": "1698602629418463232",
+      "name": "Portable Silicone Double Dog Food Bowls Foldable Non-Slip Cat Bowl Pet Travel Anti-Choking Feeding Bowl Outdoor Green",
+      "key": "Green",
+      "sku": "CJMY183864104DW",
+      "price": 4.53,
+      "image": "https://cf.cjdropshipping.com/bed95e52-1d2f-4b52-898a-a9835a411377_trans.jpeg",
+      "eu_stock": {}
+     },
+     {
+      "vid": "1698602629439434752",
+      "name": "Portable Silicone Double Dog Food Bowls Foldable Non-Slip Cat Bowl Pet Travel Anti-Choking Feeding Bowl Outdoor Pink",
+      "key": "Pink",
+      "sku": "CJMY183864105EV",
+      "price": 4.53,
+      "image": "https://cf.cjdropshipping.com/a89aace3-9136-41fc-89d5-f7fb7b56edca_trans.jpeg",
+      "eu_stock": {}
+     },
+     {
+      "vid": "1698602629456211968",
+      "name": "Portable Silicone Double Dog Food Bowls Foldable Non-Slip Cat Bowl Pet Travel Anti-Choking Feeding Bowl Outdoor Purplish Red",
+      "key": "Purplish Red",
+      "sku": "CJMY183864106FU",
+      "price": 4.53,
+      "image": "https://cf.cjdropshipping.com/33860ef0-4ba5-4fbf-ba66-e5c60d2c515d_trans.jpeg",
+      "eu_stock": {}
+     },
+     {
+      "vid": "1698602629477183488",
+      "name": "Portable Silicone Double Dog Food Bowls Foldable Non-Slip Cat Bowl Pet Travel Anti-Choking Feeding Bowl Outdoor Dark Blue",
+      "key": "Dark Blue",
+      "sku": "CJMY183864107GT",
+      "price": 4.53,
+      "image": "https://cf.cjdropshipping.com/745b3f1a-7e4e-467a-82f0-acdeccade1d7_trans.jpeg",
+      "eu_stock": {}
+     }
+    ],
+    "freight_to_es": [
+     {
+      "name": "CJPacket Ordinary E",
+      "price": 5.96,
+      "aging": "7-15"
+     },
+     {
+      "name": "CJPacket Ordinary",
+      "price": 6.09,
+      "aging": "4-8"
+     },
+     {
+      "name": "YunExpress Ordinary",
+      "price": 6.47,
+      "aging": "8-15"
+     }
+    ],
+    "images": [
+     "assets/p/1698602629309411328/1.webp",
+     "assets/p/1698602629309411328/2.webp",
+     "assets/p/1698602629309411328/3.webp",
+     "assets/p/1698602629309411328/4.webp",
+     "assets/p/1698602629309411328/5.webp"
+    ],
+    "category_cj": "Pet Supplies > Pet Drinking & Feeding > Pet Bowls",
+    "description": "Overview: \n 1. Foldable Dual Bowl: Collapsible dog bowls, that feed your pets with food &amp; water at the same time, Portable with compact size, save your space when traveling, walking\n2. High-Quality Material: Dog travel bowls are made of premium thickened food-grade silicone and PP, BPA-free, odorless, and eco-friendly, durable and tear-resistant, safe and friendly to your pets, Ideal for small to medium breeds\n3. Easy to Clean: Easy to clean and dishwasher safe, these compact puppy and cat food bowls can be rinsed or wiped after each use, Easy to store and also great for traveling, hiking, camping, and walking,\n4. Non-Skidding &amp; Anti-Flipping: These dog travel bowls are designed with non-skid and flipping-proof silicone mats, So large travel dog bowls can stay sturdy and won't trip over when feeding \n Product Information: \nMaterial: Silicone\nSpecifications: Grey 33*16.4*5.3CM, sky blue 33*16.4*5.3CM, purple 33*16.4*5.3CM, green 33*16.4*5.3CM, pink 33*16.4*5.3CM, date red 33*16.4*5.3CM, dark blue 33*16.4*5.3CM\n Packing List: \nFolding bowl X1PCS \n Product Image:"
    }
   ],
   "gifts": [
