@@ -7,7 +7,7 @@ window.PS_LEGAL = {
     address: "Calle Manuel Antón 21, 03004 Alicante (España)",
     email: "info@pawsplurge.com",
     registry: "",
-    returns_address: "[PENDIENTE: dirección para devoluciones]"
+    returns_address: "Calle Manuel Antón 21, 03004 Alicante (España)"
   },
   sections: [
     { id: "notice",
