@@ -6,6 +6,36 @@ I18N = {
   "de": ("Filz-Donut-Höhle", "Natürlicher Wollfilz", "Eine Höhle in Donutform aus Naturfilz (60 × 60 × 27 cm), Tunnel und Bett zugleich. Katzen verstecken sich darin, spähen hinaus und halten Mittagsschlaf."),
   "it": ("Cuccia donut in feltro", "Feltro di lana naturale", "Una cuccia a forma di ciambella in feltro naturale (60 × 60 × 27 cm), tunnel e letto insieme. I gatti adorano nascondersi, sbirciare e fare un pisolino dentro."),
 },
+"226816": {
+  "fr": ("Collier en cuir avec poche traceur", "Cuir pleine fleur, S–L", "Un collier en cuir pleine fleur souple avec une poche cousue et discrète pour un traceur de type AirTag, pour savoir toujours où il est. Boucle et anneau en métal massif."),
+  "de": ("Lederhalsband mit Tracker-Tasche", "Vollnarbenleder, S–L", "Ein Halsband aus weichem Vollnarbenleder mit einer dezent eingenähten Tasche für einen Tracker im AirTag-Format, damit Sie immer wissen, wo er ist. Schnalle und D-Ring aus massivem Metall."),
+  "it": ("Collare in pelle con tasca per localizzatore", "Pelle pieno fiore, S–L", "Un collare in morbida pelle pieno fiore con una tasca cucita e discreta per un localizzatore tipo AirTag, per sapere sempre dov'è. Fibbia e anello in metallo massiccio."),
+},
+"157824": {
+  "fr": ("Harnais en velours noir", "Velours et finitions dorées", "Un harnais à enfiler en velours noir avec boucles et anneau dorés. Rembourré, réglable et assez chic pour une sortie le soir."),
+  "de": ("Geschirr aus schwarzem Samt", "Samt mit goldfarbenen Beschlägen", "Ein Step-in-Geschirr aus schwarzem Samt mit goldfarbenen Schnallen und D-Ring. Gepolstert, verstellbar und elegant genug für den Abend."),
+  "it": ("Pettorina in velluto nero", "Velluto con finiture dorate", "Una pettorina in velluto nero con fibbie e anello dorati. Imbottita, regolabile e abbastanza elegante per una serata fuori."),
+},
+"604000": {
+  "fr": ("Pochette de promenade cuir et toile", "Cuir ciré et toile", "Une pochette de ceinture pour vous, en cuir ciré vieilli et toile épaisse, pour les friandises, les sacs et les clés de la promenade. Se fixe à la ceinture ou à la laisse et se patine avec le temps."),
+  "de": ("Gassi-Tasche aus Leder und Canvas", "Gewachstes Leder und Canvas", "Eine Gürteltasche für Sie, aus gealtertem gewachstem Leder und festem Canvas, für Leckerlis, Beutel und Schlüssel beim täglichen Spaziergang. Am Gürtel oder an der Leine zu befestigen, wird mit der Zeit schöner."),
+  "it": ("Borsello da passeggio in pelle e tela", "Pelle cerata e tela", "Un borsello da cintura per te, in pelle cerata invecchiata e tela robusta, per premi, sacchetti e chiavi durante la passeggiata. Si aggancia alla cintura o al guinzaglio e migliora con l'uso."),
+},
+"257089": {
+  "fr": ("Lit canapé bouclé", "Tissu effet bouclette, avec dossier", "Un lit bas façon canapé en tissu effet bouclette ivoire, avec un dossier en mousse ferme pour s'appuyer. Fait pour côtoyer vos meubles plutôt que se cacher dans un coin."),
+  "de": ("Bouclé-Sofabett", "Stoff in Bouclé-Optik, mit Rückenlehne", "Ein niedriges Bett im Sofastil aus elfenbeinfarbenem Stoff in Bouclé-Optik, mit stützender Schaumstoff-Rückenlehne. Gemacht, um neben Ihren Möbeln zu stehen, statt in einer Ecke zu verschwinden."),
+  "it": ("Letto divano bouclé", "Tessuto effetto bouclé, con schienale", "Un letto basso a forma di divano in tessuto effetto bouclé avorio, con uno schienale in schiuma per appoggiarsi. Fatto per stare accanto ai tuoi mobili, non nascosto in un angolo."),
+},
+"368960": {
+  "fr": ("Lit coussin minimaliste", "Housse déperlante, grande taille", "Un lit coussin rectangulaire aux lignes épurées, avec une housse déperlante et anti-poils dans des tons doux. Facile à essuyer et discret dans toute la pièce."),
+  "de": ("Minimalistisches Kissenbett", "Wasserabweisender Bezug, groß", "Ein schlichtes rechteckiges Kissenbett mit wasser- und haarabweisendem Bezug in gedeckten Tönen. Leicht abzuwischen und unauffällig in jedem Raum."),
+  "it": ("Cuscino letto minimal", "Fodera idrorepellente, taglia grande", "Un cuscino letto rettangolare dalle linee pulite, con fodera idrorepellente e antipelo in toni tenui. Facile da pulire e discreto in ogni stanza."),
+},
+"576896": {
+  "fr": ("Maisonnette en bois", "Bois massif, 52 × 47 × 50 cm", "Une petite maison en bois massif avec un toit en tissu doux et une fenêtre ronde, 52 × 47 × 50 cm. Un coin calme et à lui pour un chat ou un petit chien."),
+  "de": ("Holzhäuschen", "Massivholz, 52 × 47 × 50 cm", "Ein kleines Haus aus Massivholz mit weichem Stoffdach und rundem Fenster, 52 × 47 × 50 cm. Eine ruhige, eigene Ecke für Katze oder kleinen Hund."),
+  "it": ("Casetta in legno", "Legno massello, 52 × 47 × 50 cm", "Una casetta in legno massello con tetto in tessuto morbido e finestra rotonda, 52 × 47 × 50 cm. Un angolo tranquillo e tutto suo per un gatto o un cane piccolo."),
+},
 "613300": {
   "fr": ("Bol en céramique sur support en bois", "Céramique mate, 700 ml", "Un bol en céramique mate de 700 ml posé sur un support en bois massif qui le surélève à une hauteur plus confortable et l'empêche de basculer. Assez sobre pour rester en vue dans la cuisine."),
   "de": ("Keramiknapf im Holzständer", "Matte Keramik, 700 ml", "Ein Napf aus matter Keramik, 700 ml, in einem Ständer aus Massivholz, der ihn auf eine bequemere Höhe bringt und vor dem Umkippen schützt. Schlicht genug, um in der Küche stehen zu bleiben."),
@@ -152,7 +182,7 @@ VARIANT_WORDS = {
   "Ochre": ("Ocre", "Ocker", "Ocra"), "Cream": ("Crème", "Creme", "Crema"), "Rust": ("Rouille", "Rost", "Ruggine"),
   "Blue": ("Bleu", "Blau", "Blu"), "Honey": ("Miel", "Honig", "Miele"), "Beige": ("Beige", "Beige", "Beige"),
   "Brown": ("Marron", "Braun", "Marrone"), "Green": ("Vert", "Grün", "Verde"), "Tan": ("Fauve", "Hellbraun", "Cuoio"),
-  "Cognac": ("Cognac", "Cognac", "Cognac"), "Navy": ("Marine", "Marineblau", "Blu navy"), "Olive": ("Olive", "Oliv", "Oliva"),
+  "Cognac": ("Cognac", "Cognac", "Cognac"), "Navy": ("Marine", "Marineblau", "Blu navy"), "Olive": ("Olive", "Oliv", "Oliva"), "Ivory": ("Ivoire", "Elfenbein", "Avorio"), "Mustard": ("Moutarde", "Senf", "Senape"),
 }
 
 CATS = {

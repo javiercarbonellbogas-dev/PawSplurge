@@ -381,6 +381,121 @@ window.PS_PRODUCTS = [
   }
  },
  {
+  "id": "boucl-sofa-bed",
+  "cat": "home",
+  "hero": false,
+  "price": 103.9,
+  "isNew": false,
+  "images": [
+   "assets/p/1988908540311257089/1.webp",
+   "assets/p/1988908540311257089/3.webp",
+   "assets/p/1988908540311257089/4.webp",
+   "assets/p/1988908540311257089/2.webp",
+   "assets/p/1988908540311257089/5.webp"
+  ],
+  "en": {
+   "name": "Bouclé sofa bed",
+   "short": "Bouclé-effect fabric, with backrest",
+   "desc": "A low sofa-style bed in an ivory bouclé-effect fabric, with a supportive foam backrest to lean on. Made to sit next to your own furniture rather than hide in a corner."
+  },
+  "es": {
+   "name": "Cama sofá bouclé",
+   "short": "Tejido efecto bouclé, con respaldo",
+   "desc": "Una cama tipo sofá baja, en tejido efecto bouclé marfil, con un respaldo de espuma firme en el que apoyarse. Pensada para estar junto a tus muebles, no escondida en un rincón."
+  },
+  "variants": [],
+  "days": "10–20",
+  "link": "",
+  "cj": {
+   "pid": "1988908540311257089",
+   "vid": "1988908540453863426",
+   "from": "CN",
+   "logistic": "CJPacket Ordinary E"
+  },
+  "fr": {
+   "name": "Lit canapé bouclé",
+   "short": "Tissu effet bouclette, avec dossier",
+   "desc": "Un lit bas façon canapé en tissu effet bouclette ivoire, avec un dossier en mousse ferme pour s'appuyer. Fait pour côtoyer vos meubles plutôt que se cacher dans un coin."
+  },
+  "de": {
+   "name": "Bouclé-Sofabett",
+   "short": "Stoff in Bouclé-Optik, mit Rückenlehne",
+   "desc": "Ein niedriges Bett im Sofastil aus elfenbeinfarbenem Stoff in Bouclé-Optik, mit stützender Schaumstoff-Rückenlehne. Gemacht, um neben Ihren Möbeln zu stehen, statt in einer Ecke zu verschwinden."
+  },
+  "it": {
+   "name": "Letto divano bouclé",
+   "short": "Tessuto effetto bouclé, con schienale",
+   "desc": "Un letto basso a forma di divano in tessuto effetto bouclé avorio, con uno schienale in schiuma per appoggiarsi. Fatto per stare accanto ai tuoi mobili, non nascosto in un angolo."
+  }
+ },
+ {
+  "id": "minimal-cushion-bed",
+  "cat": "home",
+  "hero": false,
+  "price": 23.9,
+  "isNew": false,
+  "images": [
+   "assets/p/1699679785955368960/2.webp",
+   "assets/p/1699679785955368960/3.webp",
+   "assets/p/1699679785955368960/4.webp"
+  ],
+  "en": {
+   "name": "Minimal cushion bed",
+   "short": "Water-resistant cover, large",
+   "desc": "A clean-lined rectangular cushion bed with a water-resistant, hair-resistant cover in muted tones. Easy to wipe and quiet in any room."
+  },
+  "es": {
+   "name": "Cama cojín minimalista",
+   "short": "Funda repelente al agua, talla grande",
+   "desc": "Una cama cojín rectangular de líneas limpias, con funda repelente al agua y al pelo en tonos suaves. Fácil de limpiar y discreta en cualquier habitación."
+  },
+  "variants": [
+   {
+    "vid": "1699679788476145664",
+    "en": "Grey",
+    "es": "Gris",
+    "price": 23.9,
+    "image": "assets/p/1699679785955368960/2.webp",
+    "fr": "Gris",
+    "de": "Grau",
+    "it": "Grigio"
+   },
+   {
+    "vid": "1699679788723609600",
+    "en": "Sand",
+    "es": "Arena",
+    "price": 23.9,
+    "image": "assets/p/1699679785955368960/3.webp",
+    "fr": "Sable",
+    "de": "Sand",
+    "it": "Sabbia"
+   }
+  ],
+  "days": "10–20",
+  "link": "",
+  "cj": {
+   "pid": "1699679785955368960",
+   "vid": "1699679788476145664",
+   "from": "CN",
+   "logistic": "CJPacket Ordinary E"
+  },
+  "fr": {
+   "name": "Lit coussin minimaliste",
+   "short": "Housse déperlante, grande taille",
+   "desc": "Un lit coussin rectangulaire aux lignes épurées, avec une housse déperlante et anti-poils dans des tons doux. Facile à essuyer et discret dans toute la pièce."
+  },
+  "de": {
+   "name": "Minimalistisches Kissenbett",
+   "short": "Wasserabweisender Bezug, groß",
+   "desc": "Ein schlichtes rechteckiges Kissenbett mit wasser- und haarabweisendem Bezug in gedeckten Tönen. Leicht abzuwischen und unauffällig in jedem Raum."
+  },
+  "it": {
+   "name": "Cuscino letto minimal",
+   "short": "Fodera idrorepellente, taglia grande",
+   "desc": "Un cuscino letto rettangolare dalle linee pulite, con fodera idrorepellente e antipelo in toni tenui. Facile da pulire e discreto in ogni stanza."
+  }
+ },
+ {
   "id": "handwoven-rattan-dog-sofa",
   "cat": "furniture",
   "hero": true,
@@ -1460,6 +1575,84 @@ window.PS_PRODUCTS = [
   }
  },
  {
+  "id": "wooden-house",
+  "cat": "furniture",
+  "hero": false,
+  "price": 79.9,
+  "isNew": true,
+  "images": [
+   "assets/p/1723249618810576896/1.webp",
+   "assets/p/1723249618810576896/5.webp",
+   "assets/p/1723249618810576896/2.webp",
+   "assets/p/1723249618810576896/3.webp"
+  ],
+  "en": {
+   "name": "Wooden house",
+   "short": "Solid wood, 52 × 47 × 50 cm",
+   "desc": "A little house in solid wood with a soft fabric roof and a round window, 52 × 47 × 50 cm. A calm, private corner for a cat or small dog."
+  },
+  "es": {
+   "name": "Casita de madera",
+   "short": "Madera maciza, 52 × 47 × 50 cm",
+   "desc": "Una casita de madera maciza con tejado de tela suave y ventana redonda, de 52 × 47 × 50 cm. Un rincón tranquilo y propio para un gato o un perro pequeño."
+  },
+  "variants": [
+   {
+    "vid": "1723249619058040832",
+    "en": "Cream",
+    "es": "Crema",
+    "price": 79.9,
+    "image": "assets/p/1723249618810576896/1.webp",
+    "fr": "Crème",
+    "de": "Creme",
+    "it": "Crema"
+   },
+   {
+    "vid": "1723249619129344000",
+    "en": "Grey",
+    "es": "Gris",
+    "price": 79.9,
+    "image": "assets/p/1723249618810576896/5.webp",
+    "fr": "Gris",
+    "de": "Grau",
+    "it": "Grigio"
+   },
+   {
+    "vid": "1723249618919628800",
+    "en": "Mustard",
+    "es": "Mostaza",
+    "price": 79.9,
+    "image": "assets/p/1723249618810576896/2.webp",
+    "fr": "Moutarde",
+    "de": "Senf",
+    "it": "Senape"
+   }
+  ],
+  "days": "10–20",
+  "link": "",
+  "cj": {
+   "pid": "1723249618810576896",
+   "vid": "1723249619058040832",
+   "from": "CN",
+   "logistic": "CJPacket Ordinary E"
+  },
+  "fr": {
+   "name": "Maisonnette en bois",
+   "short": "Bois massif, 52 × 47 × 50 cm",
+   "desc": "Une petite maison en bois massif avec un toit en tissu doux et une fenêtre ronde, 52 × 47 × 50 cm. Un coin calme et à lui pour un chat ou un petit chien."
+  },
+  "de": {
+   "name": "Holzhäuschen",
+   "short": "Massivholz, 52 × 47 × 50 cm",
+   "desc": "Ein kleines Haus aus Massivholz mit weichem Stoffdach und rundem Fenster, 52 × 47 × 50 cm. Eine ruhige, eigene Ecke für Katze oder kleinen Hund."
+  },
+  "it": {
+   "name": "Casetta in legno",
+   "short": "Legno massello, 52 × 47 × 50 cm",
+   "desc": "Una casetta in legno massello con tetto in tessuto morbido e finestra rotonda, 52 × 47 × 50 cm. Un angolo tranquillo e tutto suo per un gatto o un cane piccolo."
+  }
+ },
+ {
   "id": "quilted-pet-backpack",
   "cat": "walk",
   "hero": false,
@@ -1615,6 +1808,307 @@ window.PS_PRODUCTS = [
    "name": "Guinzaglio avvolgibile, 3 m",
    "short": "Ergonomico, blocco con un tasto",
    "desc": "Un guinzaglio avvolgibile con impugnatura ergonomica e blocco antiscivolo, che lascia libertà al cane mantenendo il pieno controllo."
+  }
+ },
+ {
+  "id": "leather-collar-with-tracker-pocket",
+  "cat": "walk",
+  "hero": false,
+  "price": 23.9,
+  "isNew": true,
+  "images": [
+   "assets/p/1506862833064226816/2.webp",
+   "assets/p/1506862833064226816/1.webp",
+   "assets/p/1506862833064226816/3.webp"
+  ],
+  "en": {
+   "name": "Leather collar with tracker pocket",
+   "short": "Top-grain leather, S–L",
+   "desc": "A collar in soft top-grain leather with a discreet stitched pocket that holds an AirTag-size tracker, so you always know where they are. Solid metal buckle and D-ring."
+  },
+  "es": {
+   "name": "Collar de cuero con bolsillo para localizador",
+   "short": "Cuero plena flor, tallas S–L",
+   "desc": "Un collar de cuero plena flor, suave, con un bolsillo cosido y discreto para un localizador tipo AirTag, para saber siempre dónde está. Hebilla y anilla de metal macizo."
+  },
+  "variants": [
+   {
+    "vid": "1506862833160695808",
+    "en": "Black · S",
+    "es": "Negro · S",
+    "price": 23.9,
+    "image": "assets/p/1506862833064226816/3.webp",
+    "fr": "Noir · S",
+    "de": "Schwarz · S",
+    "it": "Nero · S"
+   },
+   {
+    "vid": "1608664155739926529",
+    "en": "Black · M",
+    "es": "Negro · M",
+    "price": 24.9,
+    "image": "assets/p/1506862833064226816/3.webp",
+    "fr": "Noir · M",
+    "de": "Schwarz · M",
+    "it": "Nero · M"
+   },
+   {
+    "vid": "1512681667553669120",
+    "en": "Black · L",
+    "es": "Negro · L",
+    "price": 25.9,
+    "image": "assets/p/1506862833064226816/3.webp",
+    "fr": "Noir · L",
+    "de": "Schwarz · L",
+    "it": "Nero · L"
+   },
+   {
+    "vid": "1506862833169084416",
+    "en": "Cognac · S",
+    "es": "Coñac · S",
+    "price": 23.9,
+    "image": "assets/p/1506862833064226816/2.webp",
+    "fr": "Cognac · S",
+    "de": "Cognac · S",
+    "it": "Cognac · S"
+   },
+   {
+    "vid": "1608664155739926530",
+    "en": "Cognac · M",
+    "es": "Coñac · M",
+    "price": 24.9,
+    "image": "assets/p/1506862833064226816/2.webp",
+    "fr": "Cognac · M",
+    "de": "Cognac · M",
+    "it": "Cognac · M"
+   },
+   {
+    "vid": "1512681667557863424",
+    "en": "Cognac · L",
+    "es": "Coñac · L",
+    "price": 25.9,
+    "image": "assets/p/1506862833064226816/2.webp",
+    "fr": "Cognac · L",
+    "de": "Cognac · L",
+    "it": "Cognac · L"
+   },
+   {
+    "vid": "1506862833164890112",
+    "en": "Olive · S",
+    "es": "Oliva · S",
+    "price": 23.9,
+    "image": "assets/p/1506862833064226816/1.webp",
+    "fr": "Olive · S",
+    "de": "Oliv · S",
+    "it": "Oliva · S"
+   },
+   {
+    "vid": "1608664155739926528",
+    "en": "Olive · M",
+    "es": "Oliva · M",
+    "price": 24.9,
+    "image": "assets/p/1506862833064226816/1.webp",
+    "fr": "Olive · M",
+    "de": "Oliv · M",
+    "it": "Oliva · M"
+   },
+   {
+    "vid": "1512681667549474816",
+    "en": "Olive · L",
+    "es": "Oliva · L",
+    "price": 25.9,
+    "image": "assets/p/1506862833064226816/1.webp",
+    "fr": "Olive · L",
+    "de": "Oliv · L",
+    "it": "Oliva · L"
+   }
+  ],
+  "days": "7–13",
+  "link": "",
+  "cj": {
+   "pid": "1506862833064226816",
+   "vid": "1506862833160695808",
+   "from": "CN",
+   "logistic": "CJPacket Ordinary"
+  },
+  "fr": {
+   "name": "Collier en cuir avec poche traceur",
+   "short": "Cuir pleine fleur, S–L",
+   "desc": "Un collier en cuir pleine fleur souple avec une poche cousue et discrète pour un traceur de type AirTag, pour savoir toujours où il est. Boucle et anneau en métal massif."
+  },
+  "de": {
+   "name": "Lederhalsband mit Tracker-Tasche",
+   "short": "Vollnarbenleder, S–L",
+   "desc": "Ein Halsband aus weichem Vollnarbenleder mit einer dezent eingenähten Tasche für einen Tracker im AirTag-Format, damit Sie immer wissen, wo er ist. Schnalle und D-Ring aus massivem Metall."
+  },
+  "it": {
+   "name": "Collare in pelle con tasca per localizzatore",
+   "short": "Pelle pieno fiore, S–L",
+   "desc": "Un collare in morbida pelle pieno fiore con una tasca cucita e discreta per un localizzatore tipo AirTag, per sapere sempre dov'è. Fibbia e anello in metallo massiccio."
+  }
+ },
+ {
+  "id": "black-velvet-harness",
+  "cat": "walk",
+  "hero": false,
+  "price": 23.9,
+  "isNew": false,
+  "images": [
+   "assets/p/1516016862126157824/4.webp",
+   "assets/p/1516016862126157824/2.webp"
+  ],
+  "en": {
+   "name": "Black velvet harness",
+   "short": "Velvet with gold-tone hardware",
+   "desc": "A step-in harness in black velvet with gold-tone buckles and D-ring. Padded, adjustable and smart enough for an evening out."
+  },
+  "es": {
+   "name": "Arnés de terciopelo negro",
+   "short": "Terciopelo con herrajes dorados",
+   "desc": "Un arnés de terciopelo negro con hebillas y anilla en tono dorado. Acolchado, ajustable y lo bastante elegante para salir de noche."
+  },
+  "variants": [
+   {
+    "vid": "1516016862214238208",
+    "en": "S",
+    "es": "S",
+    "price": 23.9,
+    "image": "",
+    "fr": "S",
+    "de": "S",
+    "it": "S"
+   },
+   {
+    "vid": "1516016862218432512",
+    "en": "M",
+    "es": "M",
+    "price": 23.9,
+    "image": "",
+    "fr": "M",
+    "de": "M",
+    "it": "M"
+   },
+   {
+    "vid": "1516016862222626816",
+    "en": "L",
+    "es": "L",
+    "price": 23.9,
+    "image": "",
+    "fr": "L",
+    "de": "L",
+    "it": "L"
+   },
+   {
+    "vid": "1516016862222626817",
+    "en": "XL",
+    "es": "XL",
+    "price": 23.9,
+    "image": "",
+    "fr": "XL",
+    "de": "XL",
+    "it": "XL"
+   }
+  ],
+  "days": "10–20",
+  "link": "",
+  "cj": {
+   "pid": "1516016862126157824",
+   "vid": "1516016862214238208",
+   "from": "CN",
+   "logistic": "CJPacket Ordinary E"
+  },
+  "fr": {
+   "name": "Harnais en velours noir",
+   "short": "Velours et finitions dorées",
+   "desc": "Un harnais à enfiler en velours noir avec boucles et anneau dorés. Rembourré, réglable et assez chic pour une sortie le soir."
+  },
+  "de": {
+   "name": "Geschirr aus schwarzem Samt",
+   "short": "Samt mit goldfarbenen Beschlägen",
+   "desc": "Ein Step-in-Geschirr aus schwarzem Samt mit goldfarbenen Schnallen und D-Ring. Gepolstert, verstellbar und elegant genug für den Abend."
+  },
+  "it": {
+   "name": "Pettorina in velluto nero",
+   "short": "Velluto con finiture dorate",
+   "desc": "Una pettorina in velluto nero con fibbie e anello dorati. Imbottita, regolabile e abbastanza elegante per una serata fuori."
+  }
+ },
+ {
+  "id": "leather-and-canvas-walking-pouch",
+  "cat": "walk",
+  "hero": false,
+  "price": 22.9,
+  "isNew": false,
+  "images": [
+   "assets/p/2611261008351604000/3.webp",
+   "assets/p/2611261008351604000/2.webp",
+   "assets/p/2611261008351604000/4.webp",
+   "assets/p/2611261008351604000/5.webp"
+  ],
+  "en": {
+   "name": "Leather and canvas walking pouch",
+   "short": "Waxed leather and canvas",
+   "desc": "A belt pouch for you, in aged waxed leather and heavy canvas, sized for treats, bags and keys on the daily walk. Clips to a belt or a lead and softens with use."
+  },
+  "es": {
+   "name": "Bolsa de paseo de cuero y lona",
+   "short": "Cuero encerado y lona",
+   "desc": "Una bolsa de cinturón para ti, de cuero encerado envejecido y lona gruesa, con sitio para premios, bolsas y llaves en el paseo diario. Se engancha al cinturón o a la correa y mejora con el uso."
+  },
+  "variants": [
+   {
+    "vid": "2611261008351604900",
+    "en": "Brown",
+    "es": "Marrón",
+    "price": 22.9,
+    "image": "assets/p/2611261008351604000/3.webp",
+    "fr": "Marron",
+    "de": "Braun",
+    "it": "Marrone"
+   },
+   {
+    "vid": "2611261008351604901",
+    "en": "Olive",
+    "es": "Oliva",
+    "price": 22.9,
+    "image": "assets/p/2611261008351604000/4.webp",
+    "fr": "Olive",
+    "de": "Oliv",
+    "it": "Oliva"
+   },
+   {
+    "vid": "2611261008351604902",
+    "en": "Black",
+    "es": "Negro",
+    "price": 22.9,
+    "image": "assets/p/2611261008351604000/5.webp",
+    "fr": "Noir",
+    "de": "Schwarz",
+    "it": "Nero"
+   }
+  ],
+  "days": "10–20",
+  "link": "",
+  "cj": {
+   "pid": "2611261008351604000",
+   "vid": "2611261008351604900",
+   "from": "CN",
+   "logistic": "CJPacket Ordinary E"
+  },
+  "fr": {
+   "name": "Pochette de promenade cuir et toile",
+   "short": "Cuir ciré et toile",
+   "desc": "Une pochette de ceinture pour vous, en cuir ciré vieilli et toile épaisse, pour les friandises, les sacs et les clés de la promenade. Se fixe à la ceinture ou à la laisse et se patine avec le temps."
+  },
+  "de": {
+   "name": "Gassi-Tasche aus Leder und Canvas",
+   "short": "Gewachstes Leder und Canvas",
+   "desc": "Eine Gürteltasche für Sie, aus gealtertem gewachstem Leder und festem Canvas, für Leckerlis, Beutel und Schlüssel beim täglichen Spaziergang. Am Gürtel oder an der Leine zu befestigen, wird mit der Zeit schöner."
+  },
+  "it": {
+   "name": "Borsello da passeggio in pelle e tela",
+   "short": "Pelle cerata e tela",
+   "desc": "Un borsello da cintura per te, in pelle cerata invecchiata e tela robusta, per premi, sacchetti e chiavi durante la passeggiata. Si aggancia alla cintura o al guinzaglio e migliora con l'uso."
   }
  }
 ];

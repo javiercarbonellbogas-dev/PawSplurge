@@ -49,6 +49,12 @@ def price_of(cost_eur):
 # Per product (pid suffix): which CJ variants to offer and how to call them.
 # keep: substrings of the CJ variant key (others dropped); names: substring -> (en, es).
 VARIANTS = {
+    "226816": {"sort": ["Black-S", "Black-M", "Black-L", "Orange-S", "Orange-M", "Orange-L", "Army Green-S", "Army Green-M", "Army Green-L"], "base": "Black-M", "keep": ["Black-", "Army Green-", "Orange-"], "vfile": {"Black": 3, "Army Green": 1, "Orange": 2}, "names": {"Black-S": ("Black · S", "Negro · S"), "Black-M": ("Black · M", "Negro · M"), "Black-L": ("Black · L", "Negro · L"), "Army Green-S": ("Olive · S", "Oliva · S"), "Army Green-M": ("Olive · M", "Oliva · M"), "Army Green-L": ("Olive · L", "Oliva · L"), "Orange-S": ("Cognac · S", "Coñac · S"), "Orange-M": ("Cognac · M", "Coñac · M"), "Orange-L": ("Cognac · L", "Coñac · L")}},
+    "157824": {"base": "Strap-M", "keep": ["Strap-"], "noimg": ["Strap"], "names": {"Strap-S": ("S", "S"), "Strap-M": ("M", "M"), "Strap-L": ("L", "L"), "Strap-XL": ("XL", "XL")}},
+    "604000": {"vfile": {"Leather Brown": 3, "Army Green": 4, "Black": 5}, "names": {"Leather Brown": ("Brown", "Marrón"), "Army Green": ("Olive", "Oliva"), "Black": ("Black", "Negro")}},
+    "257089": {"base": "White-S", "keep": ["White-S"], "names": {"White-S": ("Ivory", "Marfil")}},
+    "368960": {"base": "High Grade Gray-L", "keep": ["High Grade Gray-L", "Kaki Brown-L"], "vfile": {"Gray": 2, "Kaki": 3}, "names": {"Gray": ("Grey", "Gris"), "Kaki": ("Sand", "Arena")}},
+    "576896": {"sort": ["Beige", "Gray", "Yellow"], "base": "Beige", "keep": ["Beige", "Gray", "Yellow"], "vfile": {"Beige": 1, "Gray": 5, "Yellow": 2}, "names": {"Beige": ("Cream", "Crema"), "Gray": ("Grey", "Gris"), "Yellow": ("Mustard", "Mostaza")}},
     "452096": {"names": {"left": ("Left-facing", "Hacia la izquierda"), "right": ("Right-facing", "Hacia la derecha")}},
     "601700": {"base": "62 X38cm", "keep": ["62 X38cm"]},
     "899136": {"keep": ["Grey-flannel", "White-flannel"], "names": {"Grey": ("Grey", "Gris"), "White": ("White", "Blanco")}},
@@ -141,7 +147,7 @@ FEATURED = {"home": ["125952", "613300", "908416", "146240"],
 
 # Hand-picked photos per product (file numbers in assets/p/<pid>/): only clean, on-brand shots.
 # Overrides the image order in store_copy.py.
-IMAGES = {"382336": [1, 2, 3, 4, 5], "5CAE33": [1, 2, 3], "864384": [1, 2], "378176": [2, 4], "520896": [2, 3, 4], "610500": [2, 3], "998464": [2, 3, 5], "427776": [1, 2, 4], "202816": [1, 2, 3, 4], "125952": [1, 5], "908416": [1, 4], "146240": [4, 5], "46A51E": [3, 4], "602400": [2, 3, 4], "508992": [2, 3], "628600": [3, 4, 5], "627800": [1, 2, 3, 4, 5], "622720": [1, 2, 4, 5], "554688": [1, 2, 3, 4], "057728": [2, 3, 5], "570624": [3], "016192": [3, 5], "095936": [1, 3, 5], "491712": [2, 1, 4], "613300": [4], "452096": [1, 4], "601700": [2, 3], "899136": [5, 1]}
+IMAGES = {"226816": [2, 1, 3], "157824": [4, 2], "604000": [3, 2, 4, 5], "257089": [1, 3, 4, 2, 5], "368960": [2, 3, 4], "576896": [1, 5, 2, 3], "382336": [1, 2, 3, 4, 5], "5CAE33": [1, 2, 3], "864384": [1, 2], "378176": [2, 4], "520896": [2, 3, 4], "610500": [2, 3], "998464": [2, 3, 5], "427776": [1, 2, 4], "202816": [1, 2, 3, 4], "125952": [1, 5], "908416": [1, 4], "146240": [4, 5], "46A51E": [3, 4], "602400": [2, 3, 4], "508992": [2, 3], "628600": [3, 4, 5], "627800": [1, 2, 3, 4, 5], "622720": [1, 2, 4, 5], "554688": [1, 2, 3, 4], "057728": [2, 3, 5], "570624": [3], "016192": [3, 5], "095936": [1, 3, 5], "491712": [2, 1, 4], "613300": [4], "452096": [1, 4], "601700": [2, 3], "899136": [5, 1]}
 
 HERO = "382336"
 
@@ -173,6 +179,8 @@ def main():
                       and abs(v["price"] - v0["price"]) <= 0.15 * v0["price"]] or [v0]
             if rule.get("drop"):
                 vs = [v for v in vs if not any(k.lower() in label(v).lower() for k in rule["drop"])] or [v0]
+            if rule.get("sort"):
+                vs.sort(key=lambda v: next((i for i, k in enumerate(rule["sort"]) if k.lower() == label(v).lower()), 99))
             variants, seen = [], set()
             for v in vs[:12]:
                 raw = label(v)
