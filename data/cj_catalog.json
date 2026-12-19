@@ -1352,6 +1352,80 @@
     ],
     "category_cj": "Pet Supplies > Pet Furnitures > Pet Hammocks",
     "description": "Product Information: \nMaterial: Plastic\nWhether to import: No\nProduct Category: Pet Nest\nProduct Packaging \nCat bed"
+   },
+   {
+    "query": null,
+    "pid": "1723249618810576896",
+    "name_cj": "Wooden Kennel Four Seasons Universal Environmental Protection Solid Wood Pet Tent",
+    "sku": "CJYD1894339",
+    "eu_stock": {},
+    "from": "CN",
+    "price_usd": 10.38,
+    "weight_g": 3300.0,
+    "variants": [
+     {
+      "vid": "1723249618919628800",
+      "name": "Wooden Kennel Four Seasons Universal Environmental Protection Solid Wood Pet Tent Yellow",
+      "key": "Yellow",
+      "sku": "CJYD189433901AZ",
+      "price": 10.38,
+      "image": "https://cf.cjdropshipping.com/quick/product/0c62b97d-bcea-4b2e-a3c3-9347f225c4aa.jpg",
+      "eu_stock": {}
+     },
+     {
+      "vid": "1723249618986737664",
+      "name": "Wooden Kennel Four Seasons Universal Environmental Protection Solid Wood Pet Tent Green",
+      "key": "Green",
+      "sku": "CJYD189433902BY",
+      "price": 10.38,
+      "image": "https://cf.cjdropshipping.com/quick/product/92c85d99-118a-4efe-bef7-80c3483fbc25.jpg",
+      "eu_stock": {}
+     },
+     {
+      "vid": "1723249619058040832",
+      "name": "Wooden Kennel Four Seasons Universal Environmental Protection Solid Wood Pet Tent Beige",
+      "key": "Beige",
+      "sku": "CJYD189433903CX",
+      "price": 10.38,
+      "image": "https://cf.cjdropshipping.com/quick/product/4dc1e3e2-783a-4ecf-aa9a-3237c330c052.jpg",
+      "eu_stock": {}
+     },
+     {
+      "vid": "1723249619129344000",
+      "name": "Wooden Kennel Four Seasons Universal Environmental Protection Solid Wood Pet Tent Gray",
+      "key": "Gray",
+      "sku": "CJYD189433904DW",
+      "price": 10.38,
+      "image": "https://cf.cjdropshipping.com/quick/product/d69efc06-0afa-487f-bdd4-cc6b5be05444.jpg",
+      "eu_stock": {}
+     }
+    ],
+    "freight_to_es": [
+     {
+      "name": "CJPacket Ordinary E",
+      "price": 38.51,
+      "aging": "7-15"
+     },
+     {
+      "name": "CJPacket Ordinary",
+      "price": 40.01,
+      "aging": "4-8"
+     },
+     {
+      "name": "YunExpress Ordinary",
+      "price": 43.49,
+      "aging": "8-15"
+     }
+    ],
+    "images": [
+     "assets/p/1723249618810576896/1.webp",
+     "assets/p/1723249618810576896/2.webp",
+     "assets/p/1723249618810576896/3.webp",
+     "assets/p/1723249618810576896/4.webp",
+     "assets/p/1723249618810576896/5.webp"
+    ],
+    "category_cj": "Pet Supplies > Pet Furnitures > Pet Tents",
+    "description": "Product information: \nSpecifications: yellow, green, beige, gray\n Material: Wooden\n Applicable objects: cats and dogs\n Category: pet bed, Cage\n Size: \n Packing list: \nWooden dog kennel * 1\n Product Image:"
    }
   ],
   "home": [
@@ -2075,6 +2149,244 @@
     ],
     "category_cj": "Pet Supplies > Pet Drinking & Feeding > Pet Drinking Tools",
     "description": "Product information: \nSpecifications: straight matte white [Single Bowl], straight matte green [Single Bowl], straight matte black [Single Bowl], straight matte beige [Single Bowl], straight matte gray [Single Bowl]], straight matte khaki [Single Bowl], straight matte white [wooden frame with single Bowl], straight matte green [wooden frame with single Bowl], straight matte black [wooden frame with single Bowl]], straight matte beige [wooden frame with single Bowl], straight matte gray [wooden frame with single Bowl], straight matte khaki [wooden frame with single Bowl], straight matte white [double bowls with wooden frame]], straight Matt Green [double bowls with wooden frame], straight matt black [double bowls with wooden frame], straight matte beige [double bowl with wooden frame], straight matte gray [double bowl with wooden frame]], straight matte khaki [double bowl with wooden frame]]\n Material: Ceramic\n Applicable object: Cat\n Category: Pet tableware\n Packing list: \nPet tableware*1set\n Product Image:"
+   },
+   {
+    "query": null,
+    "pid": "1988908540311257089",
+    "name_cj": "Dog Mat, Movable Rectangular Sponge Cat Bed Backrest, Pet Sofa, Suitable For Small, Medium And Large Cats And Dogs, Mat Bed, Dog Pet Accessories, Bedding",
+    "sku": "CJHC2590808",
+    "eu_stock": {},
+    "from": "CN",
+    "price_usd": 30.99,
+    "weight_g": 2820.0,
+    "variants": [
+     {
+      "vid": "1988908540453863426",
+      "name": "White-S",
+      "key": "White-S",
+      "sku": "CJHC259080801AZ",
+      "price": 30.99,
+      "image": "https://cf.cjdropshipping.com/aa325191-58c7-4d06-afe4-55526450a528.png",
+      "eu_stock": {}
+     },
+     {
+      "vid": "1988908540453863427",
+      "name": "White-M",
+      "key": "White-M",
+      "sku": "CJHC259080802BY",
+      "price": 44.08,
+      "image": "https://cf.cjdropshipping.com/aa325191-58c7-4d06-afe4-55526450a528.png",
+      "eu_stock": {}
+     },
+     {
+      "vid": "1988908540453863428",
+      "name": "White-L",
+      "key": "White-L",
+      "sku": "CJHC259080803CX",
+      "price": 71.9,
+      "image": "https://cf.cjdropshipping.com/aa325191-58c7-4d06-afe4-55526450a528.png",
+      "eu_stock": {}
+     }
+    ],
+    "freight_to_es": [
+     {
+      "name": "CJPacket Ordinary E",
+      "price": 32.97,
+      "aging": "7-15"
+     },
+     {
+      "name": "CJPacket Ordinary",
+      "price": 34.21,
+      "aging": "4-8"
+     },
+     {
+      "name": "YunExpress Ordinary",
+      "price": 37.18,
+      "aging": "8-15"
+     }
+    ],
+    "images": [
+     "assets/p/1988908540311257089/1.webp",
+     "assets/p/1988908540311257089/2.webp",
+     "assets/p/1988908540311257089/3.webp",
+     "assets/p/1988908540311257089/4.webp",
+     "assets/p/1988908540311257089/5.webp"
+    ],
+    "category_cj": "Pet Supplies/Pet Furnitures/Pet Houses & Cages",
+    "description": "【 Product Highlights】\n • Wraparound security design: Edge + backrest structure, simulating a \"cave-like\" sleeping environment, reducing the dog's anxiety of being alone, making it feel as if it were embraced by its owner\n • Cloud-level comfortable filling: High-density elastic sponge + polyester fiber, soft and non-collapsing, supporting joint pressure (especially suitable for senior dogs/dogs with sensitive joints)\n• Easy to clean \"lazy friendly\" : The fully enclosed zipper jacket can be machine washed (in cold water gentle mode)\n• Home style appearance level compatibility: The milk apricot textured fabric has a high-end feel without being out of place. Placed in the living room or bedroom, it looks like a soft furnishing piece rather than a \"pet item\"\n• Large space for free stretching: There are three sizes to choose from, L size. Medium-sized dogs such as Golden Retrievers and Labradors can fully stretch their bodies and find comfortable positions whether they are curled up or lying on their stomachs"
+   },
+   {
+    "query": null,
+    "pid": "1699679785955368960",
+    "name_cj": "Waterproof Dog Bed Pet Sleeping Mat Small Medium Big Large Dog Cat Pet Sofas Beds Kennel House Pets Products Mattresses Supplies",
+    "sku": "CJGY1841299",
+    "eu_stock": {},
+    "from": "CN",
+    "price_usd": 3.81,
+    "weight_g": 350.0,
+    "variants": [
+     {
+      "vid": "1699679786047643648",
+      "name": "Waterproof Dog Bed Pet Sleeping Mat Small Medium Big Large Dog Cat Pet Sofas Beds Kennel House Pets Products Mattresses Supplies High Grade Gray S",
+      "key": "High Grade Gray-S",
+      "sku": "CJGY184129901AZ",
+      "price": 3.81,
+      "image": "https://cf.cjdropshipping.com/quick/product/b67a6346-4f11-47bc-87b1-a9b97ef45712.jpg",
+      "eu_stock": {}
+     },
+     {
+      "vid": "1699679788404842496",
+      "name": "Waterproof Dog Bed Pet Sleeping Mat Small Medium Big Large Dog Cat Pet Sofas Beds Kennel House Pets Products Mattresses Supplies High Grade Gray M",
+      "key": "High Grade Gray-M",
+      "sku": "CJGY184129902BY",
+      "price": 4.44,
+      "image": "https://cf.cjdropshipping.com/quick/product/b67a6346-4f11-47bc-87b1-a9b97ef45712.jpg",
+      "eu_stock": {}
+     },
+     {
+      "vid": "1699679788476145664",
+      "name": "Waterproof Dog Bed Pet Sleeping Mat Small Medium Big Large Dog Cat Pet Sofas Beds Kennel House Pets Products Mattresses Supplies High Grade Gray L",
+      "key": "High Grade Gray-L",
+      "sku": "CJGY184129903CX",
+      "price": 5.26,
+      "image": "https://cf.cjdropshipping.com/quick/product/b67a6346-4f11-47bc-87b1-a9b97ef45712.jpg",
+      "eu_stock": {}
+     },
+     {
+      "vid": "1699679788539060224",
+      "name": "Waterproof Dog Bed Pet Sleeping Mat Small Medium Big Large Dog Cat Pet Sofas Beds Kennel House Pets Products Mattresses Supplies High Grade Gray XL",
+      "key": "High Grade Gray-XL",
+      "sku": "CJGY184129904DW",
+      "price": 6.27,
+      "image": "https://cf.cjdropshipping.com/quick/product/b67a6346-4f11-47bc-87b1-a9b97ef45712.jpg",
+      "eu_stock": {}
+     },
+     {
+      "vid": "1699679788597780480",
+      "name": "Waterproof Dog Bed Pet Sleeping Mat Small Medium Big Large Dog Cat Pet Sofas Beds Kennel House Pets Products Mattresses Supplies Kaki Brown S",
+      "key": "Kaki Brown-S",
+      "sku": "CJGY184129905EV",
+      "price": 3.81,
+      "image": "https://cf.cjdropshipping.com/quick/product/22bc7c49-7ff9-44f0-a3b9-961f85b36df9.jpg",
+      "eu_stock": {}
+     },
+     {
+      "vid": "1699679788660695040",
+      "name": "Waterproof Dog Bed Pet Sleeping Mat Small Medium Big Large Dog Cat Pet Sofas Beds Kennel House Pets Products Mattresses Supplies Kaki Brown M",
+      "key": "Kaki Brown-M",
+      "sku": "CJGY184129906FU",
+      "price": 4.44,
+      "image": "https://cf.cjdropshipping.com/quick/product/22bc7c49-7ff9-44f0-a3b9-961f85b36df9.jpg",
+      "eu_stock": {}
+     },
+     {
+      "vid": "1699679788723609600",
+      "name": "Waterproof Dog Bed Pet Sleeping Mat Small Medium Big Large Dog Cat Pet Sofas Beds Kennel House Pets Products Mattresses Supplies Kaki Brown L",
+      "key": "Kaki Brown-L",
+      "sku": "CJGY184129907GT",
+      "price": 5.26,
+      "image": "https://cf.cjdropshipping.com/quick/product/22bc7c49-7ff9-44f0-a3b9-961f85b36df9.jpg",
+      "eu_stock": {}
+     },
+     {
+      "vid": "1699679788786524160",
+      "name": "Waterproof Dog Bed Pet Sleeping Mat Small Medium Big Large Dog Cat Pet Sofas Beds Kennel House Pets Products Mattresses Supplies Kaki Brown XL",
+      "key": "Kaki Brown-XL",
+      "sku": "CJGY184129908HS",
+      "price": 6.27,
+      "image": "https://cf.cjdropshipping.com/quick/product/22bc7c49-7ff9-44f0-a3b9-961f85b36df9.jpg",
+      "eu_stock": {}
+     },
+     {
+      "vid": "1699679788845244416",
+      "name": "Waterproof Dog Bed Pet Sleeping Mat Small Medium Big Large Dog Cat Pet Sofas Beds Kennel House Pets Products Mattresses Supplies Lovely Pink S",
+      "key": "Lovely Pink-S",
+      "sku": "CJGY184129909IR",
+      "price": 3.81,
+      "image": "https://cf.cjdropshipping.com/quick/product/88a4877f-f392-4978-9403-57411bf29647.jpg",
+      "eu_stock": {}
+     },
+     {
+      "vid": "1699679788903964672",
+      "name": "Waterproof Dog Bed Pet Sleeping Mat Small Medium Big Large Dog Cat Pet Sofas Beds Kennel House Pets Products Mattresses Supplies Lovely Pink M",
+      "key": "Lovely Pink-M",
+      "sku": "CJGY184129910JQ",
+      "price": 4.44,
+      "image": "https://cf.cjdropshipping.com/quick/product/88a4877f-f392-4978-9403-57411bf29647.jpg",
+      "eu_stock": {}
+     },
+     {
+      "vid": "1699679788966879232",
+      "name": "Waterproof Dog Bed Pet Sleeping Mat Small Medium Big Large Dog Cat Pet Sofas Beds Kennel House Pets Products Mattresses Supplies Lovely Pink L",
+      "key": "Lovely Pink-L",
+      "sku": "CJGY184129911KP",
+      "price": 5.26,
+      "image": "https://cf.cjdropshipping.com/quick/product/88a4877f-f392-4978-9403-57411bf29647.jpg",
+      "eu_stock": {}
+     },
+     {
+      "vid": "1699679789025599488",
+      "name": "Waterproof Dog Bed Pet Sleeping Mat Small Medium Big Large Dog Cat Pet Sofas Beds Kennel House Pets Products Mattresses Supplies Lovely Pink XL",
+      "key": "Lovely Pink-XL",
+      "sku": "CJGY184129912LO",
+      "price": 8.83,
+      "image": "https://cf.cjdropshipping.com/quick/product/88a4877f-f392-4978-9403-57411bf29647.jpg",
+      "eu_stock": {}
+     },
+     {
+      "vid": "2410170705171615500",
+      "name": "Waterproof Dog Bed Pet Sleeping Mat Small Medium Big Large Dog Cat Pet Sofas Beds Kennel House Pets Products Mattresses Supplies Lovely Pink 2XL",
+      "key": "Lovely Pink-2XL",
+      "sku": "CJGY184129915OL",
+      "price": 8.3,
+      "image": "https://cf.cjdropshipping.com/quick/product/88a4877f-f392-4978-9403-57411bf29647.jpg",
+      "eu_stock": {}
+     },
+     {
+      "vid": "2411140958241629200",
+      "name": "Waterproof Dog Bed Pet Sleeping Mat Small Medium Big Large Dog Cat Pet Sofas Beds Kennel House Pets Products Mattresses Supplies Lomi Brown L",
+      "key": "Lomi Brown-L",
+      "sku": "CJGY184129916PK",
+      "price": 4.09,
+      "image": "https://oss-cf.cjdropshipping.com/product/2024/11/14/09/dd5c83ab-a5fd-4d88-820b-3b0c22703807_trans.jpeg",
+      "eu_stock": {}
+     },
+     {
+      "vid": "2411140958241629400",
+      "name": "Waterproof Dog Bed Pet Sleeping Mat Small Medium Big Large Dog Cat Pet Sofas Beds Kennel House Pets Products Mattresses Supplies Lomi Brown S",
+      "key": "Lomi Brown-S",
+      "sku": "CJGY184129918RI",
+      "price": 2.92,
+      "image": "https://oss-cf.cjdropshipping.com/product/2024/11/14/09/dd5c83ab-a5fd-4d88-820b-3b0c22703807_trans.jpeg",
+      "eu_stock": {}
+     }
+    ],
+    "freight_to_es": [
+     {
+      "name": "CJPacket Ordinary E",
+      "price": 7.14,
+      "aging": "7-15"
+     },
+     {
+      "name": "CJPacket Ordinary",
+      "price": 7.4,
+      "aging": "4-8"
+     },
+     {
+      "name": "YunExpress Ordinary",
+      "price": 7.82,
+      "aging": "8-15"
+     }
+    ],
+    "images": [
+     "assets/p/1699679785955368960/1.webp",
+     "assets/p/1699679785955368960/2.webp",
+     "assets/p/1699679785955368960/3.webp",
+     "assets/p/1699679785955368960/4.webp",
+     "assets/p/1699679785955368960/5.webp"
+    ],
+    "category_cj": "Pet Supplies > Pet Bedding > Pet Nests",
+    "description": "Overview: \n 1. Available in all seasons, waterproof memory cloth, durable and non-sticky hair.\n2. Built-in PP cotton, soft and thick.\n3. Detachable design, removable and washable.\n4. Non-slip bottom, moisture-proof. \n Product Information: \nColor: High-grade gray (high elasticity waterproof), Kagi Brown (high elasticity waterproof), cute pink (high elasticity waterproof)\n Material: waterproof memory cloth\n Applicable object: Dog\n Specifications: S(45*30 * 6cm),M(55*40*7cm),L(65*50*8cm),XL(80*60 * 9cm)\n Packing list: \nMattress*1\n Product Image:"
    }
   ],
   "play": [],
@@ -2227,6 +2539,300 @@
     ],
     "category_cj": "Pet Supplies > Pet Outdoor Supplies > Pet Car Mats",
     "description": "Overview: \n Portable, Safe, Protector, Nonslip, Breathable. \n Product information: \nLining material: pp Cotton\n Applicable size: free size (recommended within 12 Jin)\n Surface material: fabric canvas, suede\n Color classification: creamy-white, Gray\n Size: \n Packing list: \nDog house X1pcs\n Product Image:"
+   },
+   {
+    "query": null,
+    "pid": "1506862833064226816",
+    "name_cj": "Location Tracker First Layer Leather Dog Pet Collar",
+    "sku": "CJGX1447873",
+    "eu_stock": {},
+    "from": "CN",
+    "price_usd": 7.78,
+    "weight_g": 59.0,
+    "variants": [
+     {
+      "vid": "1506862833160695808",
+      "name": "Location Tracker First Layer Leather Dog Pet Collar Black S",
+      "key": "Black-S",
+      "sku": "CJGX144787301AZ",
+      "price": 7.78,
+      "image": "https://cf.cjdropshipping.com/dc360cc7-5746-466f-9d86-c833e20097cb.jpg",
+      "eu_stock": {}
+     },
+     {
+      "vid": "1506862833164890112",
+      "name": "Location Tracker First Layer Leather Dog Pet Collar Army Green S",
+      "key": "Army Green-S",
+      "sku": "CJGX144787302BY",
+      "price": 7.78,
+      "image": "https://cf.cjdropshipping.com/0363b2db-9fd2-4c09-9af1-ae279b37c8e1.jpg",
+      "eu_stock": {}
+     },
+     {
+      "vid": "1506862833169084416",
+      "name": "Location Tracker First Layer Leather Dog Pet Collar Orange S",
+      "key": "Orange-S",
+      "sku": "CJGX144787303CX",
+      "price": 7.78,
+      "image": "https://cf.cjdropshipping.com/79ea1fbd-9145-4693-85b8-7507e8bb6b36.jpg",
+      "eu_stock": {}
+     },
+     {
+      "vid": "1512681667549474816",
+      "name": "Location Tracker First Layer Leather Dog Pet Collar Army Green L",
+      "key": "Army Green-L",
+      "sku": "CJGX144787305EV",
+      "price": 8.89,
+      "image": "https://cf.cjdropshipping.com/0363b2db-9fd2-4c09-9af1-ae279b37c8e1.jpg",
+      "eu_stock": {}
+     },
+     {
+      "vid": "1512681667553669120",
+      "name": "Location Tracker First Layer Leather Dog Pet Collar Black L",
+      "key": "Black-L",
+      "sku": "CJGX144787304DW",
+      "price": 8.89,
+      "image": "https://cf.cjdropshipping.com/dc360cc7-5746-466f-9d86-c833e20097cb.jpg",
+      "eu_stock": {}
+     },
+     {
+      "vid": "1512681667557863424",
+      "name": "Location Tracker First Layer Leather Dog Pet Collar Orange L",
+      "key": "Orange-L",
+      "sku": "CJGX144787306FU",
+      "price": 8.89,
+      "image": "https://cf.cjdropshipping.com/79ea1fbd-9145-4693-85b8-7507e8bb6b36.jpg",
+      "eu_stock": {}
+     },
+     {
+      "vid": "1608664155739926528",
+      "name": "Location Tracker First Layer Leather Dog Pet Collar Army Green M",
+      "key": "Army Green-M",
+      "sku": "CJGX144787308HS",
+      "price": 8.34,
+      "image": "https://cf.cjdropshipping.com/0363b2db-9fd2-4c09-9af1-ae279b37c8e1.jpg",
+      "eu_stock": {}
+     },
+     {
+      "vid": "1608664155739926529",
+      "name": "Location Tracker First Layer Leather Dog Pet Collar Black M",
+      "key": "Black-M",
+      "sku": "CJGX144787307GT",
+      "price": 8.34,
+      "image": "https://cf.cjdropshipping.com/dc360cc7-5746-466f-9d86-c833e20097cb.jpg",
+      "eu_stock": {}
+     },
+     {
+      "vid": "1608664155739926530",
+      "name": "Location Tracker First Layer Leather Dog Pet Collar Orange M",
+      "key": "Orange-M",
+      "sku": "CJGX144787309IR",
+      "price": 8.34,
+      "image": "https://cf.cjdropshipping.com/79ea1fbd-9145-4693-85b8-7507e8bb6b36.jpg",
+      "eu_stock": {}
+     }
+    ],
+    "freight_to_es": [
+     {
+      "name": "CJPacket Ordinary",
+      "price": 4.48,
+      "aging": "4-8"
+     },
+     {
+      "name": "CJPacket Ordinary E",
+      "price": 4.52,
+      "aging": "7-15"
+     },
+     {
+      "name": "CJPacket Liquid Line",
+      "price": 4.72,
+      "aging": "5-11"
+     }
+    ],
+    "images": [
+     "assets/p/1506862833064226816/1.webp",
+     "assets/p/1506862833064226816/2.webp",
+     "assets/p/1506862833064226816/3.webp",
+     "assets/p/1506862833064226816/4.webp",
+     "assets/p/1506862833064226816/5.webp"
+    ],
+    "category_cj": "Pet Supplies > Pet Collars, Harnesses & Accessories > Pet Collars",
+    "description": "Product information: \n Pattern: Monochrome\nColor: black, army green, orange\nMaterial: leather\nStyle: leisure\n Description: Compatible with Apple, excluding Apple products \n Packing list:\n Pet Collar*1\n 3\n Size Neck circumference\n Skin width\n S 26.5-36 2.5cm M 31-45 3cm L 41.5-55 3cm"
+   },
+   {
+    "query": null,
+    "pid": "1516016862126157824",
+    "name_cj": "Black Flannel Gold Buckle Dog Harness Pet Supplies Pet Chest Harness",
+    "sku": "CJGX1466205",
+    "eu_stock": {},
+    "from": "CN",
+    "price_usd": 7.41,
+    "weight_g": 75.0,
+    "variants": [
+     {
+      "vid": "1516016862214238208",
+      "name": "Black Flannel Gold Buckle Dog Harness Pet Supplies Pet Chest Harness Strap S",
+      "key": "Strap-S",
+      "sku": "CJGX146620501AZ",
+      "price": 7.41,
+      "image": "https://oss-cf.cjdropshipping.com/product/2026/12/08/12/38fc06fa-dbf7-4e58-a310-6ea0103328f3.jpg",
+      "eu_stock": {}
+     },
+     {
+      "vid": "1516016862218432512",
+      "name": "Black Flannel Gold Buckle Dog Harness Pet Supplies Pet Chest Harness Strap M",
+      "key": "Strap-M",
+      "sku": "CJGX146620502BY",
+      "price": 7.41,
+      "image": "https://oss-cf.cjdropshipping.com/product/2026/12/08/12/38fc06fa-dbf7-4e58-a310-6ea0103328f3.jpg",
+      "eu_stock": {}
+     },
+     {
+      "vid": "1516016862222626816",
+      "name": "Black Flannel Gold Buckle Dog Harness Pet Supplies Pet Chest Harness Strap L",
+      "key": "Strap-L",
+      "sku": "CJGX146620503CX",
+      "price": 7.41,
+      "image": "https://oss-cf.cjdropshipping.com/product/2026/12/08/12/38fc06fa-dbf7-4e58-a310-6ea0103328f3.jpg",
+      "eu_stock": {}
+     },
+     {
+      "vid": "1516016862222626817",
+      "name": "Black Flannel Gold Buckle Dog Harness Pet Supplies Pet Chest Harness Strap XL",
+      "key": "Strap-XL",
+      "sku": "CJGX146620504DW",
+      "price": 7.41,
+      "image": "https://oss-cf.cjdropshipping.com/product/2026/12/08/12/38fc06fa-dbf7-4e58-a310-6ea0103328f3.jpg",
+      "eu_stock": {}
+     },
+     {
+      "vid": "1516016862222626818",
+      "name": "Black Flannel Gold Buckle Dog Harness Pet Supplies Pet Chest Harness Leash S",
+      "key": "Leash-S",
+      "sku": "CJGX146620505EV",
+      "price": 3.93,
+      "image": "https://cf.cjdropshipping.com/2ff076e8-254c-4111-95f6-8e9391f445ad.jpg",
+      "eu_stock": {}
+     },
+     {
+      "vid": "1516016862226821120",
+      "name": "Black Flannel Gold Buckle Dog Harness Pet Supplies Pet Chest Harness Leash M",
+      "key": "Leash-M",
+      "sku": "CJGX146620506FU",
+      "price": 3.93,
+      "image": "https://cf.cjdropshipping.com/2ff076e8-254c-4111-95f6-8e9391f445ad.jpg",
+      "eu_stock": {}
+     },
+     {
+      "vid": "1516016862226821121",
+      "name": "Black Flannel Gold Buckle Dog Harness Pet Supplies Pet Chest Harness Leash L",
+      "key": "Leash-L",
+      "sku": "CJGX146620507GT",
+      "price": 3.93,
+      "image": "https://cf.cjdropshipping.com/2ff076e8-254c-4111-95f6-8e9391f445ad.jpg",
+      "eu_stock": {}
+     },
+     {
+      "vid": "1516016862231015424",
+      "name": "Black Flannel Gold Buckle Dog Harness Pet Supplies Pet Chest Harness Leash XL",
+      "key": "Leash-XL",
+      "sku": "CJGX146620508HS",
+      "price": 3.93,
+      "image": "https://cf.cjdropshipping.com/2ff076e8-254c-4111-95f6-8e9391f445ad.jpg",
+      "eu_stock": {}
+     }
+    ],
+    "freight_to_es": [
+     {
+      "name": "CJPacket Ordinary E",
+      "price": 4.88,
+      "aging": "7-15"
+     },
+     {
+      "name": "CJPacket Ordinary",
+      "price": 4.88,
+      "aging": "4-8"
+     },
+     {
+      "name": "CJPacket Liquid Line",
+      "price": 5.21,
+      "aging": "5-11"
+     }
+    ],
+    "images": [
+     "assets/p/1516016862126157824/1.webp",
+     "assets/p/1516016862126157824/2.webp",
+     "assets/p/1516016862126157824/3.webp",
+     "assets/p/1516016862126157824/4.webp",
+     "assets/p/1516016862126157824/5.webp"
+    ],
+    "category_cj": "Pet Supplies > Pet Collars, Harnesses & Accessories > Pet Harnesses",
+    "description": "Product information: \n Material: Polyester\nProduct category: chest strap\n Specifications (L*W): \nS, M, L, XL\n Packing list:\n Pet chest harness*1"
+   },
+   {
+    "query": null,
+    "pid": "2611261008351604000",
+    "name_cj": "Men's Crazy Horse Leather And Canvas Waist Bag Dog-Walking Pouch",
+    "sku": "CJYD3755487",
+    "eu_stock": {},
+    "from": "CN",
+    "price_usd": 4.3,
+    "weight_g": 170.0,
+    "variants": [
+     {
+      "vid": "2611261008351604900",
+      "name": "Men's Crazy Horse Leather And Canvas Waist Bag Dog-Walking Pouch Leather Brown",
+      "key": "Leather Brown",
+      "sku": "CJYD375548701AZ",
+      "price": 4.3,
+      "image": "https://cf.cjdropshipping.com/quick/product/e519c04c-e733-4a92-bd5b-a42dcf853d36.jpg",
+      "eu_stock": {}
+     },
+     {
+      "vid": "2611261008351604901",
+      "name": "Men's Crazy Horse Leather And Canvas Waist Bag Dog-Walking Pouch Army Green",
+      "key": "Army Green",
+      "sku": "CJYD375548702BY",
+      "price": 4.3,
+      "image": "https://cf.cjdropshipping.com/quick/product/1aa151ea-6438-404a-b4ef-55085cb3916e.jpg",
+      "eu_stock": {}
+     },
+     {
+      "vid": "2611261008351604902",
+      "name": "Men's Crazy Horse Leather And Canvas Waist Bag Dog-Walking Pouch Black",
+      "key": "Black",
+      "sku": "CJYD375548703CX",
+      "price": 4.3,
+      "image": "https://cf.cjdropshipping.com/quick/product/c7146f54-f054-4cb3-8724-b31615b70039.jpg",
+      "eu_stock": {}
+     }
+    ],
+    "freight_to_es": [
+     {
+      "name": "CJPacket Ordinary E",
+      "price": 5.37,
+      "aging": "7-15"
+     },
+     {
+      "name": "CJPacket Ordinary",
+      "price": 5.43,
+      "aging": "4-8"
+     },
+     {
+      "name": "YunExpress Ordinary",
+      "price": 5.78,
+      "aging": "8-15"
+     }
+    ],
+    "images": [
+     "assets/p/2611261008351604000/1.webp",
+     "assets/p/2611261008351604000/2.webp",
+     "assets/p/2611261008351604000/3.webp",
+     "assets/p/2611261008351604000/4.webp",
+     "assets/p/2611261008351604000/5.webp"
+    ],
+    "category_cj": "Bags & Shoes > Men's Luggage & Bags > Man Wallets",
+    "description": "Product information: \nLining material: Canvas\nSuitable scene: Mountain climbing\nColor: Canvas with leather in brown, army green, black\nApplicable gender: Male\nLeather characteristics: First-layer cowhide\nFunction: Wear-resistant\nMaterial: Genuine leather\nTrend elements: Canvas, weaving, retro\nStyle: European and American retro\nStyle: Storage bag\n Packing list: \nLeather bag*1 \n Product Image:"
    }
   ],
   "gifts": []
