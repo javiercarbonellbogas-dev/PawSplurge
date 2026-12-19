@@ -43,7 +43,7 @@ export default {
 
     let body;
     try { body = await request.json(); } catch { return json({ error: "bad_request" }, 400, headers); }
-    const lang = body.lang === "es" ? "es" : "en";
+    const lang = ["es", "fr", "de", "it"].includes(body.lang) ? body.lang : "en";
     const items = Array.isArray(body.items) ? body.items.slice(0, 20) : [];
 
     const catRes = await fetch(site + "/checkout.json", { cf: { cacheTtl: 300, cacheEverything: true } });
@@ -59,7 +59,7 @@ export default {
       const v = p.variants[vid];
       if (!v) continue;
       const q = Math.max(1, Math.min(10, parseInt(it.q, 10) || 1));
-      const name = p[lang] + (p.single ? "" : " · " + v[lang]);
+      const name = (p[lang] || p.en) + (p.single ? "" : " · " + (v[lang] || v.en));
       line_items.push({
         quantity: q,
         price_data: {
@@ -83,7 +83,7 @@ export default {
       shipping_address_collection: { allowed_countries: Object.fromEntries(EU.map((c, i) => [i, c])) },
       shipping_options: { 0: { shipping_rate_data: {
         type: "fixed_amount", tax_behavior: "inclusive",
-        display_name: lang === "es" ? "Envío con seguimiento" : "Tracked shipping",
+        display_name: { en: "Tracked shipping", es: "Envío con seguimiento", fr: "Livraison suivie", de: "Versand mit Sendungsverfolgung", it: "Spedizione tracciata" }[lang],
         fixed_amount: { amount: SHIPPING_CENTS, currency: "eur" },
       } } },
       phone_number_collection: { enabled: "true" },

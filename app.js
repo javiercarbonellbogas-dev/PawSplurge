@@ -20,7 +20,37 @@
       s1: "Envío con seguimiento", s1b: "4,90 € a cualquier país de la UE", s2: "Devolución en 14 días", s2b: "Fácil y sin complicaciones", s3: "Pago seguro", s3b: "Tarjeta, Apple Pay, Google Pay", s4: "Elegido con mimo", s4b: "Solo piezas que tendríamos en casa",
       d_ship: "Envío y devoluciones", d_ship_t: "Lo prepara nuestro proveedor y llega en {d} días hábiles, con seguimiento, por 4,90 €. Puedes devolverlo en 14 días.", eta: "Entrega: {d} días hábiles", option: "Opción", from: "desde", d_vat: "Precio", d_vat_t: "IVA incluido. Sin sorpresas al pagar.",
       f_about: "PawSplurge es una pequeña boutique online de cosas bien diseñadas para todos los animales de la casa y las personas que los quieren.", f_shop: "Tienda", f_help: "Ayuda", terms: "Condiciones de venta", returns: "Devoluciones", privacy: "Privacidad", contact: "Contacto", qty: "Cantidad", back: "Tienda",
-      thanks_h: "Gracias por tu pedido ♡", thanks_p: "Hemos recibido tu pago. En breve te llegará un email de confirmación y otro con el seguimiento cuando salga tu pedido.", legal_h: "Información legal", legal_upd: "Última actualización:", legal: "Aviso legal" }
+      thanks_h: "Gracias por tu pedido ♡", thanks_p: "Hemos recibido tu pago. En breve te llegará un email de confirmación y otro con el seguimiento cuando salga tu pedido.", legal_h: "Información legal", legal_upd: "Última actualización:", legal: "Aviso legal" },
+    fr: { announce: "Retours sous 14 jours · Livraison dans toute l'Europe", nav_all: "Tout voir", search: "Rechercher", cart: "Votre panier",
+      empty_cart: "Votre panier est vide.", subtotal: "Sous-total", ship_note: "Livraison 4,90 € vers tout pays de l'UE. TVA incluse.",
+      checkout: "Passer commande", soon: "Le paiement ouvre très bientôt. Votre panier reste enregistré ici.", pay_error: "Nous n'avons pas pu lancer le paiement. Réessayez dans un instant ou écrivez-nous.",
+      unavailable: "Ce produit n'est pas encore disponible à l'achat.", add: "Ajouter au panier", added: "Ajouté ♡", new_: "Nouveau", sample: "Exemple",
+      hero_eyebrow: "Mobilier et objets pour animaux", hero_h: "Pensé pour votre maison. Aimé par eux.", hero_p: "Du mobilier et des objets pour animaux en matériaux naturels, choisis un à un pour s'intégrer joliment à une maison soignée.", hero_cta: "Découvrir la collection",
+      cats_h: "Acheter par catégorie", cats_p: "Des pièces à leur place dans une maison bien pensée.", all_h: "Tous les produits", items: "produits", none: "Aucun produit ne correspond à votre recherche.",
+      s1: "Livraison suivie", s1b: "4,90 € vers tout pays de l'UE", s2: "Retours sous 14 jours", s2b: "Simples et sans tracas", s3: "Paiement sécurisé", s3b: "Carte, Apple Pay, Google Pay", s4: "Choisi avec soin", s4b: "Seulement des pièces que nous aurions chez nous",
+      d_ship: "Livraison et retours", d_ship_t: "Préparé par notre fournisseur et livré en {d} jours ouvrés, avec suivi, pour 4,90 €. Vous pouvez le retourner sous 14 jours.", eta: "Livraison : {d} jours ouvrés", option: "Option", from: "à partir de", d_vat: "Prix", d_vat_t: "TVA incluse. Aucune surprise au paiement.",
+      f_about: "PawSplurge est une petite boutique en ligne d'objets bien pensés pour tous les animaux de la famille, et pour ceux qui les aiment.", f_shop: "Boutique", f_help: "Aide", terms: "Conditions de vente", returns: "Retours", privacy: "Confidentialité", contact: "Contact", qty: "Quantité", back: "Boutique",
+      thanks_h: "Merci pour votre commande ♡", thanks_p: "Nous avons bien reçu votre paiement. Vous recevrez bientôt un e-mail de confirmation, puis un autre avec le suivi à l'expédition.", legal_h: "Informations légales", legal_upd: "Dernière mise à jour :", legal: "Mentions légales" },
+    de: { announce: "14 Tage Rückgabe · Versand in ganz Europa", nav_all: "Alle ansehen", search: "Suchen", cart: "Ihr Warenkorb",
+      empty_cart: "Ihr Warenkorb ist leer.", subtotal: "Zwischensumme", ship_note: "Versand 4,90 € in jedes EU-Land. Inkl. MwSt.",
+      checkout: "Zur Kasse", soon: "Die Kasse öffnet in Kürze. Ihr Warenkorb bleibt hier gespeichert.", pay_error: "Die Zahlung konnte nicht gestartet werden. Bitte versuchen Sie es gleich noch einmal oder schreiben Sie uns.",
+      unavailable: "Dieses Produkt ist noch nicht erhältlich.", add: "In den Warenkorb", added: "Hinzugefügt ♡", new_: "Neu", sample: "Beispiel",
+      hero_eyebrow: "Möbel und Objekte für Haustiere", hero_h: "Für Ihr Zuhause gemacht. Von ihnen geliebt.", hero_p: "Haustiermöbel und Objekte aus natürlichen Materialien, einzeln ausgewählt, damit sie in einem gepflegten Zuhause schön aussehen.", hero_cta: "Kollektion entdecken",
+      cats_h: "Nach Kategorie einkaufen", cats_p: "Stücke, die in ein gut eingerichtetes Zuhause passen.", all_h: "Alle Produkte", items: "Produkte", none: "Keine Produkte passen zu Ihrer Suche.",
+      s1: "Sendungsverfolgung", s1b: "4,90 € in jedes EU-Land", s2: "14 Tage Rückgabe", s2b: "Einfach und unkompliziert", s3: "Sichere Zahlung", s3b: "Karte, Apple Pay, Google Pay", s4: "Sorgfältig ausgewählt", s4b: "Nur Stücke, die wir selbst zu Hause hätten",
+      d_ship: "Versand und Rückgabe", d_ship_t: "Von unserem Lieferanten vorbereitet und in {d} Werktagen mit Sendungsverfolgung für 4,90 € geliefert. Rückgabe innerhalb von 14 Tagen möglich.", eta: "Lieferung: {d} Werktage", option: "Option", from: "ab", d_vat: "Preis", d_vat_t: "Inkl. MwSt. Keine Überraschungen an der Kasse.",
+      f_about: "PawSplurge ist eine kleine Online-Boutique mit gut gestalteten Dingen für alle Tiere der Familie und die Menschen, die sie lieben.", f_shop: "Shop", f_help: "Hilfe", terms: "AGB", returns: "Rückgabe", privacy: "Datenschutz", contact: "Kontakt", qty: "Menge", back: "Shop",
+      thanks_h: "Danke für Ihre Bestellung ♡", thanks_p: "Wir haben Ihre Zahlung erhalten. Sie bekommen in Kürze eine Bestätigung per E-Mail und eine weitere mit der Sendungsverfolgung, sobald Ihre Bestellung versandt wird.", legal_h: "Rechtliche Informationen", legal_upd: "Zuletzt aktualisiert:", legal: "Impressum" },
+    it: { announce: "Reso entro 14 giorni · Spedizioni in tutta Europa", nav_all: "Vedi tutto", search: "Cerca", cart: "Il tuo carrello",
+      empty_cart: "Il tuo carrello è vuoto.", subtotal: "Subtotale", ship_note: "Spedizione 4,90 € in qualsiasi paese UE. IVA inclusa.",
+      checkout: "Vai al pagamento", soon: "Il pagamento apre molto presto. Il carrello resta salvato qui.", pay_error: "Non siamo riusciti ad avviare il pagamento. Riprova tra un momento o scrivici.",
+      unavailable: "Questo prodotto non è ancora acquistabile.", add: "Aggiungi al carrello", added: "Aggiunto ♡", new_: "Novità", sample: "Esempio",
+      hero_eyebrow: "Arredi e oggetti per animali", hero_h: "Pensato per la tua casa. Amato da loro.", hero_p: "Arredi e oggetti per animali in materiali naturali, scelti uno a uno per stare bene in una casa curata.", hero_cta: "Scopri la collezione",
+      cats_h: "Acquista per categoria", cats_p: "Pezzi che stanno bene in una casa ben arredata.", all_h: "Tutti i prodotti", items: "prodotti", none: "Nessun prodotto corrisponde alla ricerca.",
+      s1: "Spedizione tracciata", s1b: "4,90 € in qualsiasi paese UE", s2: "Reso entro 14 giorni", s2b: "Facile e senza complicazioni", s3: "Pagamento sicuro", s3b: "Carta, Apple Pay, Google Pay", s4: "Scelto con cura", s4b: "Solo pezzi che terremmo in casa",
+      d_ship: "Spedizione e resi", d_ship_t: "Preparato dal nostro fornitore e consegnato in {d} giorni lavorativi, con tracciamento, a 4,90 €. Puoi restituirlo entro 14 giorni.", eta: "Consegna: {d} giorni lavorativi", option: "Opzione", from: "da", d_vat: "Prezzo", d_vat_t: "IVA inclusa. Nessuna sorpresa al pagamento.",
+      f_about: "PawSplurge è una piccola boutique online di oggetti ben pensati per tutti gli animali di famiglia e per le persone che li amano.", f_shop: "Negozio", f_help: "Aiuto", terms: "Condizioni di vendita", returns: "Resi", privacy: "Privacy", contact: "Contatti", qty: "Quantità", back: "Negozio",
+      thanks_h: "Grazie per il tuo ordine ♡", thanks_p: "Abbiamo ricevuto il pagamento. A breve riceverai un'email di conferma e un'altra con il tracciamento quando l'ordine verrà spedito.", legal_h: "Informazioni legali", legal_upd: "Ultimo aggiornamento:", legal: "Note legali" }
   };
   var ICON = {
     play: '<svg viewBox="0 0 64 64"><path d="M14 50c10-4 18-14 22-28M36 22c2-8 8-12 14-12-1 8-6 14-14 12zM36 22c-6-3-12-1-15 4 6 3 12 1 15-4z"/></svg>',
@@ -29,11 +59,16 @@
     walk: '<svg viewBox="0 0 64 64"><rect x="24" y="10" width="16" height="40" rx="6"/><path d="M24 50c0 4 16 4 16 0M28 18h8"/></svg>',
     gifts: '<svg viewBox="0 0 64 64"><rect x="12" y="26" width="40" height="28"/><path d="M8 18h48v8H8zM32 18v36M32 18c-6-10-16-6-10 0M32 18c6-10 16-6 10 0"/></svg>'
   };
+  var LANGS = ["en", "es", "fr", "de", "it"], LOCALE = { en: "en-IE", es: "es-ES", fr: "fr-FR", de: "de-DE", it: "it-IT" };
   var L = "en";
-  try { L = localStorage.getItem("ps_lang") || ((navigator.language || "en").slice(0, 2) === "es" ? "es" : "en"); } catch (e) {}
+  try {
+    var saved = localStorage.getItem("ps_lang");
+    var nav = (navigator.languages || [navigator.language || "en"]).map(function (x) { return String(x).slice(0, 2).toLowerCase(); });
+    L = LANGS.indexOf(saved) > -1 ? saved : (nav.filter(function (x) { return LANGS.indexOf(x) > -1; })[0] || "en");
+  } catch (e) {}
   var t = function (k) { return (T[L] && T[L][k]) || T.en[k] || k; };
   var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
-  var eur = function (n) { return new Intl.NumberFormat(L === "es" ? "es-ES" : "en-IE", { style: "currency", currency: "EUR" }).format(n); };
+  var eur = function (n) { return new Intl.NumberFormat(LOCALE[L], { style: "currency", currency: "EUR" }).format(n); };
   var byId = function (id) { return PS_PRODUCTS.filter(function (p) { return p.id === id; })[0]; };
   PS_CATS = PS_CATS.filter(function (c) { return PS_PRODUCTS.some(function (p) { return p.cat === c.id; }); });
   var catName = function (id) { var c = PS_CATS.filter(function (c) { return c.id === id; })[0]; return c ? c[L] : ""; };
@@ -62,7 +97,7 @@
       '<header class="hdr"><div class="wrap top">' +
       '<div class="left"><form class="search" action="index.html" role="search"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="#1e1c1c" stroke-width="1.5"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input name="q" placeholder="' + t("search") + '" aria-label="' + t("search") + '"></form></div>' +
       '<a class="brand" href="index.html">Paw<em>Splurge</em></a>' +
-      '<div class="tools"><button class="lang" id="lang" type="button">' + (L === "en" ? "<b>EN</b> / ES" : "EN / <b>ES</b>") + '</button>' +
+      '<div class="tools"><select class="lang" id="lang" aria-label="Language">' + LANGS.map(function (x) { return '<option value="' + x + '"' + (x === L ? " selected" : "") + '>' + x.toUpperCase() + '</option>'; }).join("") + '</select>' +
       '<button class="icon" id="bag" type="button" aria-label="' + t("cart") + '"><svg viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6z"/><path d="M9 8a3 3 0 0 1 6 0"/></svg><span class="count" id="count" hidden></span></button></div>' +
       '</div><div class="navrow"><div class="wrap"><nav class="nav" aria-label="Categories"><a href="index.html#shop">' + t("nav_all") + '</a>' + cats + '</nav></div></div></header>';
   }
@@ -173,8 +208,8 @@
     var Lg = window.PS_LEGAL, B = Lg.business;
     var fill = function (s) { return esc(s).replace(/\{(\w+)\}/g, function (_, k) { return esc(B[k] || ""); }); };
     document.title = t("legal_h") + " · PawSplurge";
-    root.innerHTML = '<div class="wrap legal"><h1>' + t("legal_h") + '</h1><nav class="chips">' + Lg.sections.map(function (s) { return '<a class="chip" href="#' + s.id + '">' + esc(s[L].h) + '</a>'; }).join("") + '</nav>' +
-      Lg.sections.map(function (s) { return '<section id="' + s.id + '"><h2>' + esc(s[L].h) + '</h2>' + s[L].p.map(function (p) { return '<p>' + fill(p) + '</p>'; }).join("") + '</section>'; }).join("") +
+    root.innerHTML = '<div class="wrap legal"><h1>' + t("legal_h") + '</h1><nav class="chips">' + Lg.sections.map(function (s) { return '<a class="chip" href="#' + s.id + '">' + esc((s[L] || s.en).h) + '</a>'; }).join("") + '</nav>' +
+      Lg.sections.map(function (s) { return '<section id="' + s.id + '"><h2>' + esc((s[L] || s.en).h) + '</h2>' + (s[L] || s.en).p.map(function (p) { return '<p>' + fill(p) + '</p>'; }).join("") + '</section>'; }).join("") +
       '<p class="note">' + t("legal_upd") + ' ' + esc(Lg.updated) + '</p></div>';
     if (location.hash) { var el = document.getElementById(location.hash.slice(1)); if (el) el.scrollIntoView(); }
   }
@@ -185,7 +220,7 @@
     document.getElementById("bottom").innerHTML = footer();
     var root = document.getElementById("page");
     if (root.dataset.page === "product") productPage(root); else if (root.dataset.page === "thanks") thanksPage(root); else if (root.dataset.page === "legal") legalPage(root); else homePage(root);
-    document.getElementById("lang").onclick = function () { L = L === "en" ? "es" : "en"; try { localStorage.setItem("ps_lang", L); } catch (e) {} boot(); };
+    document.getElementById("lang").onchange = function () { L = this.value; try { localStorage.setItem("ps_lang", L); } catch (e) {} boot(); };
     document.getElementById("bag").onclick = function () { openCart(true); };
     document.getElementById("close").onclick = document.getElementById("veil").onclick = function () { openCart(false); };
     renderCart();
