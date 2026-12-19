@@ -69,7 +69,7 @@
     return '<footer class="site-foot"><div class="wrap"><div class="cols">' +
       '<div><div class="brand" style="font-size:24px">Paw<em>Splurge</em></div><p style="max-width:360px">' + t("f_about") + '</p></div>' +
       '<div><h5>' + t("f_shop") + '</h5>' + PS_CATS.map(function (c) { return '<a href="index.html?cat=' + c.id + '#shop">' + esc(c[L]) + '</a>'; }).join("") + '</div>' +
-      '<div><h5>' + t("f_help") + '</h5><a href="legal.html#notice">' + t("legal") + '</a><a href="legal.html#terms">' + t("terms") + '</a><a href="legal.html#returns">' + t("returns") + '</a><a href="legal.html#privacy">' + t("privacy") + '</a><a href="mailto:hello@pawsplurge.com">' + t("contact") + '</a></div>' +
+      '<div><h5>' + t("f_help") + '</h5><a href="legal.html#notice">' + t("legal") + '</a><a href="legal.html#terms">' + t("terms") + '</a><a href="legal.html#returns">' + t("returns") + '</a><a href="legal.html#privacy">' + t("privacy") + '</a><a href="mailto:info@pawsplurge.com">' + t("contact") + '</a></div>' +
       '</div>© ' + new Date().getFullYear() + ' PawSplurge</div></footer>' +
       '<div class="veil" id="veil"></div><aside class="drawer" aria-label="' + t("cart") + '"><header><h2>' + t("cart") + '</h2><button class="icon" id="close" type="button" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></header><div class="lines" id="lines"></div><footer id="cartfoot"></footer></aside>';
   }

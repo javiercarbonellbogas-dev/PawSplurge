@@ -2,10 +2,10 @@
 window.PS_LEGAL = {
   updated: "19/12/2026",
   business: {
-    owner: "[PENDIENTE: nombre completo o razón social]",
-    nif: "[PENDIENTE: NIF/CIF]",
-    address: "[PENDIENTE: dirección postal completa]",
-    email: "hello@pawsplurge.com",
+    owner: "Francisco Javier Carbonell Bogas",
+    nif: "51257281X",
+    address: "Calle Manuel Antón 21 [PENDIENTE: código postal y ciudad]",
+    email: "info@pawsplurge.com",
     registry: "",
     returns_address: "[PENDIENTE: dirección para devoluciones]"
   },
