@@ -2229,63 +2229,6 @@
     "description": "Overview: \n Portable, Safe, Protector, Nonslip, Breathable. \n Product information: \nLining material: pp Cotton\n Applicable size: free size (recommended within 12 Jin)\n Surface material: fabric canvas, suede\n Color classification: creamy-white, Gray\n Size: \n Packing list: \nDog house X1pcs\n Product Image:"
    }
   ],
-  "gifts": [
-   {
-    "query": null,
-    "pid": "2501160807321627800",
-    "name_cj": "Christmas 925 Sterling Silver Cute Pet Paw Print Bell Pendant",
-    "sku": "CJJE2272345",
-    "eu_stock": {},
-    "from": "CN",
-    "price_usd": 8.46,
-    "weight_g": 3.0,
-    "variants": [
-     {
-      "vid": "2501160807321628000",
-      "name": "Christmas 925 Sterling Silver Cute Pet Paw Print Bell Pendant Pendant",
-      "key": "Pendant",
-      "sku": "CJJE227234501AZ",
-      "price": 8.46,
-      "image": "https://oss-cf.cjdropshipping.com/product/2025/01/16/08/a4f7cb5a-0b0b-460c-b131-9652fa80278c.jpg",
-      "eu_stock": {}
-     },
-     {
-      "vid": "2501160807321628200",
-      "name": "Christmas 925 Sterling Silver Cute Pet Paw Print Bell Pendant Pendant Chain",
-      "key": "Pendant Chain",
-      "sku": "CJJE227234502BY",
-      "price": 13.6,
-      "image": "https://oss-cf.cjdropshipping.com/product/2025/01/16/08/8fb41378-13eb-4aa5-91e8-04df69900af7.jpg",
-      "eu_stock": {}
-     }
-    ],
-    "freight_to_es": [
-     {
-      "name": "CJPacket Eub Special Line",
-      "price": 3.24,
-      "aging": "13-16"
-     },
-     {
-      "name": "CJPacket Ordinary",
-      "price": 3.49,
-      "aging": "4-8"
-     },
-     {
-      "name": "CJPacket Liquid Line",
-      "price": 3.52,
-      "aging": "5-11"
-     }
-    ],
-    "images": [
-     "assets/p/2501160807321627800/1.webp",
-     "assets/p/2501160807321627800/2.webp",
-     "assets/p/2501160807321627800/3.webp",
-     "assets/p/2501160807321627800/4.webp",
-     "assets/p/2501160807321627800/5.webp"
-    ],
-    "category_cj": "Jewelry & Watches > Fine Jewelry > 925 Silver Jewelry",
-    "description": "Product information: \nType: pendant\n Process: Electroplating\n Color: hanging, hanging chain\n Material: Silver\n Size: Medium\n Clarity: 925 silver\n Size: Height and width: 2.1*1.0cm; Aperture: 0.45cm\n Packing list: \nPendant*1/Necklace*1\n Product Image:"
-   }
-  ]
+  "gifts": []
  }
 }

@@ -1106,38 +1106,5 @@ window.PS_PRODUCTS = [
    "from": "CN",
    "logistic": "Yunexpress CN to Multi-Region"
   }
- },
- {
-  "id": "sterling-silver-paw-pendant",
-  "cat": "gifts",
-  "hero": false,
-  "price": 22.9,
-  "isNew": true,
-  "images": [
-   "assets/p/2501160807321627800/1.webp",
-   "assets/p/2501160807321627800/2.webp",
-   "assets/p/2501160807321627800/3.webp",
-   "assets/p/2501160807321627800/4.webp",
-   "assets/p/2501160807321627800/5.webp"
-  ],
-  "en": {
-   "name": "Sterling-silver paw pendant",
-   "short": "925 silver, 2.1 cm",
-   "desc": "A small paw-print bell pendant in 925 sterling silver (2.1 × 1 cm). A discreet way to carry them with you."
-  },
-  "es": {
-   "name": "Colgante huella de plata",
-   "short": "Plata de ley 925, 2,1 cm",
-   "desc": "Un pequeño colgante de campanita con huella en plata de ley 925 (2,1 × 1 cm). Una forma discreta de llevarlos contigo."
-  },
-  "variants": [],
-  "days": "16–21",
-  "link": "",
-  "cj": {
-   "pid": "2501160807321627800",
-   "vid": "2501160807321628000",
-   "from": "CN",
-   "logistic": "CJPacket Eub Special Line"
-  }
  }
 ];
