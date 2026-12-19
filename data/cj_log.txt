@@ -21,6 +21,9 @@
     1869666458830524416: no freight to ES
   MISS {'pid': '1869666458830524416'}
   OK 1656918128917491712 CN $5.79 +12.87 Cat Bed Hanging Bed Balcony Window Glass Wood
+  OK 1392391838056452096 CN $7.66 +15.81 Cat Wooden Wall Hanging Ladder Pine Springboard Stairs Cat Toy Multi-l
+  OK 2503300754251601700 CN $2.37 +14.16 Hanging Cat Nest Window Hammock Pet Sun
+  OK 1389755079975899136 CN $5.65 +28.95 Cat Hammock Bask In The Sun Hanging Cat Hammock
 == home
   OK A9F1E481-B52C-40F2-AC1B-C3F9EC46A51E CN $14.76 +22.46 Collapsible Cat Tunnel Durable Washable Collapsible
   OK 1572797129872125952 CN $7.17 +25.47 Donut Cat Tunnel Bed Pets House Natural Felt Pet Cat Cave Interactive 

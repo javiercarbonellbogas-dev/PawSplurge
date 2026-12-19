@@ -1121,6 +1121,237 @@
     ],
     "category_cj": "Pet Supplies > Pet Furnitures > Pet Hammocks",
     "description": "Product Details: \n Product Category: Pet Nest\nColor: Upgraded B-grey pink, upgraded B-grey blue, upgraded B-grey yellow, upgraded B-grey purple, upgraded B-grey orange, upgraded B-pink purple\nApplicable objects: all cats\nProduct material: Wooden multi-layer plywood + cotton hemp cloth +304 stainless steel hardware\n Size information: \n Package Contents: \n Hammock*1"
+   },
+   {
+    "query": null,
+    "pid": "1392391838056452096",
+    "name_cj": "Cat Wooden Wall Hanging Ladder Pine Springboard Stairs Cat Toy Multi-layer",
+    "sku": "CJMY1125368",
+    "eu_stock": {},
+    "from": "CN",
+    "price_usd": 7.66,
+    "weight_g": 1000.0,
+    "variants": [
+     {
+      "vid": "1392391839415406592",
+      "name": "Cat Wooden Wall Hanging Ladder Pine Springboard Stairs Cat Toy Multi-layer 4steps on the left",
+      "key": "4steps on the left",
+      "sku": "CJMY112536801AZ",
+      "price": 7.66,
+      "image": "https://cf.cjdropshipping.com/1620806923191.jpg",
+      "eu_stock": {}
+     },
+     {
+      "vid": "1392391839423795200",
+      "name": "Cat Wooden Wall Hanging Ladder Pine Springboard Stairs Cat Toy Multi-layer 4th order on the right",
+      "key": "4th order on the right",
+      "sku": "CJMY112536802BY",
+      "price": 7.66,
+      "image": "https://cf.cjdropshipping.com/1620806923200.jpg",
+      "eu_stock": {}
+     }
+    ],
+    "freight_to_es": [
+     {
+      "name": "CJPacket Ordinary E",
+      "price": 15.81,
+      "aging": "7-15"
+     },
+     {
+      "name": "CJPacket Ordinary",
+      "price": 16.48,
+      "aging": "4-8"
+     },
+     {
+      "name": "YunExpress Ordinary",
+      "price": 17.19,
+      "aging": "8-15"
+     }
+    ],
+    "images": [
+     "assets/p/1392391838056452096/1.webp",
+     "assets/p/1392391838056452096/2.webp",
+     "assets/p/1392391838056452096/3.webp",
+     "assets/p/1392391838056452096/4.webp",
+     "assets/p/1392391838056452096/5.webp"
+    ],
+    "category_cj": "Pet Supplies > Pet Furnitures > Dog Stairs & Steps",
+    "description": "Product information: \n Material: wood\nProduct Category: Knot Toys\nWeight: single 900g\nIs it a gift: No\n Packing list： \n Springboard stairs x1"
+   },
+   {
+    "query": null,
+    "pid": "2503300754251601700",
+    "name_cj": "Hanging Cat Nest Window Hammock Pet Sun",
+    "sku": "CJYD2341003",
+    "eu_stock": {},
+    "from": "CN",
+    "price_usd": 2.37,
+    "weight_g": 500.0,
+    "variants": [
+     {
+      "vid": "2503300754251602100",
+      "name": "Hanging Cat Nest Window Hammock Pet Sun Wood Color Hammock Cotton Cushion",
+      "key": "Wood Color-Hammock Cotton Cushion",
+      "sku": "CJYD234100301AZ",
+      "price": 2.37,
+      "image": "https://oss-cf.cjdropshipping.com/product/2025/03/30/07/ec37e0e6-d267-4d5f-bd5f-5b0a10d0f3f8_trans.jpeg",
+      "eu_stock": {}
+     },
+     {
+      "vid": "2503300754251602400",
+      "name": "Hanging Cat Nest Window Hammock Pet Sun Wood Color 62 X38cm Cat Hammock",
+      "key": "Wood Color-62 X38cm Cat Hammock",
+      "sku": "CJYD234100302BY",
+      "price": 7.3,
+      "image": "https://cf.cjdropshipping.com/quick/product/e63fffa3-cacf-46e0-8ba0-c3022152c1bb.jpg",
+      "eu_stock": {}
+     },
+     {
+      "vid": "2604300858501637700",
+      "name": "Hanging Cat Nest Window Hammock Pet Sun Cat steps c 2PCS",
+      "key": "Cat steps c-2PCS",
+      "sku": "CJYD234100306FU",
+      "price": 6.33,
+      "image": "https://oss-cf.cjdropshipping.com/product/2026/04/30/08/25124673-e559-4f80-8723-e8088d58d046.jpg",
+      "eu_stock": {}
+     }
+    ],
+    "freight_to_es": [
+     {
+      "name": "CJPacket Ordinary E",
+      "price": 14.16,
+      "aging": "7-15"
+     },
+     {
+      "name": "CJPacket Ordinary",
+      "price": 14.72,
+      "aging": "4-8"
+     },
+     {
+      "name": "YunExpress Ordinary",
+      "price": 15.38,
+      "aging": "8-15"
+     }
+    ],
+    "images": [
+     "assets/p/2503300754251601700/1.webp",
+     "assets/p/2503300754251601700/2.webp",
+     "assets/p/2503300754251601700/3.webp",
+     "assets/p/2503300754251601700/4.webp",
+     "assets/p/2503300754251601700/5.webp"
+    ],
+    "category_cj": "Pet Supplies > Pet Bedding > Pet Nests",
+    "description": "Product information: \nColor: wood color\n Specifications: hammock cotton cushion, 62 x38cm cat hammock\n Material: Wooden\n Applicable object: Cat\n Category: pet bed, Cage\n Packing list: \n Pet bed x1，\n Cotton pad * 1 \n Product Image:"
+   },
+   {
+    "query": null,
+    "pid": "1389755079975899136",
+    "name_cj": "Cat Hammock Bask In The Sun Hanging Cat Hammock",
+    "sku": "CJMY1112693",
+    "eu_stock": {},
+    "from": "CN",
+    "price_usd": 5.65,
+    "weight_g": 1343.0,
+    "variants": [
+     {
+      "vid": "1389755081339047936",
+      "name": "Cat Hammock Bask In The Sun Hanging Cat Hammock Grey flannel",
+      "key": "Grey-flannel",
+      "sku": "CJMY111269301AZ",
+      "price": 5.65,
+      "image": "https://cf.cjdropshipping.com/1620178305008.jpg",
+      "eu_stock": {}
+     },
+     {
+      "vid": "1389755081347436544",
+      "name": "Cat Hammock Bask In The Sun Hanging Cat Hammock Grey Scratcher",
+      "key": "Grey-Scratcher",
+      "sku": "CJMY111269302BY",
+      "price": 6.56,
+      "image": "https://cf.cjdropshipping.com/1620178301372.jpg",
+      "eu_stock": {}
+     },
+     {
+      "vid": "1389755081355825152",
+      "name": "Cat Hammock Bask In The Sun Hanging Cat Hammock Blue flannel",
+      "key": "Blue-flannel",
+      "sku": "CJMY111269303CX",
+      "price": 5.65,
+      "image": "https://cf.cjdropshipping.com/1620178113608.jpg",
+      "eu_stock": {}
+     },
+     {
+      "vid": "1389755081364213760",
+      "name": "Cat Hammock Bask In The Sun Hanging Cat Hammock Blue Scratcher",
+      "key": "Blue-Scratcher",
+      "sku": "CJMY111269304DW",
+      "price": 6.56,
+      "image": "https://cf.cjdropshipping.com/1620178113606.jpg",
+      "eu_stock": {}
+     },
+     {
+      "vid": "1389755081372602368",
+      "name": "Cat Hammock Bask In The Sun Hanging Cat Hammock White flannel",
+      "key": "White-flannel",
+      "sku": "CJMY111269305EV",
+      "price": 5.65,
+      "image": "https://cf.cjdropshipping.com/1620178113603.jpg",
+      "eu_stock": {}
+     },
+     {
+      "vid": "1389755081380990976",
+      "name": "Cat Hammock Bask In The Sun Hanging Cat Hammock White Scratcher",
+      "key": "White-Scratcher",
+      "sku": "CJMY111269306FU",
+      "price": 6.56,
+      "image": "https://cf.cjdropshipping.com/1620178113308.jpg",
+      "eu_stock": {}
+     },
+     {
+      "vid": "1389755081389379584",
+      "name": "Cat Hammock Bask In The Sun Hanging Cat Hammock Pink flannel",
+      "key": "Pink-flannel",
+      "sku": "CJMY111269307GT",
+      "price": 5.65,
+      "image": "https://cf.cjdropshipping.com/1620178113312.jpg",
+      "eu_stock": {}
+     },
+     {
+      "vid": "1389755081401962496",
+      "name": "Cat Hammock Bask In The Sun Hanging Cat Hammock Pink Scratcher",
+      "key": "Pink-Scratcher",
+      "sku": "CJMY111269308HS",
+      "price": 6.56,
+      "image": "https://cf.cjdropshipping.com/1620178113309.jpg",
+      "eu_stock": {}
+     }
+    ],
+    "freight_to_es": [
+     {
+      "name": "CJPacket Eub",
+      "price": 28.95,
+      "aging": "4-9"
+     },
+     {
+      "name": "CJPacket Ordinary E",
+      "price": 35.82,
+      "aging": "7-15"
+     },
+     {
+      "name": "CJPacket Ordinary",
+      "price": 37.2,
+      "aging": "4-8"
+     }
+    ],
+    "images": [
+     "assets/p/1389755079975899136/1.webp",
+     "assets/p/1389755079975899136/2.webp",
+     "assets/p/1389755079975899136/3.webp",
+     "assets/p/1389755079975899136/4.webp",
+     "assets/p/1389755079975899136/5.webp"
+    ],
+    "category_cj": "Pet Supplies > Pet Furnitures > Pet Hammocks",
+    "description": "Product Information: \nMaterial: Plastic\nWhether to import: No\nProduct Category: Pet Nest\nProduct Packaging \nCat bed"
    }
   ],
   "home": [
