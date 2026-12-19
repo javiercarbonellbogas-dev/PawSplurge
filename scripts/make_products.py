@@ -185,9 +185,26 @@ window.PS_CATS = [
 """
     with open(os.path.join(ROOT, "products.js"), "w") as f:
         f.write(head + "window.PS_PRODUCTS = " + json.dumps(out, ensure_ascii=False, indent=1) + ";\n")
+    write_checkout_catalog(out)
     for cat in CATS:
         ps = [x for x in out if x["cat"] == cat]
         print(cat, len(ps), "prices:", sorted(x["price"] for x in ps))
+
+
+def write_checkout_catalog(out):
+    """checkout.json: the prices and CJ ids the checkout worker trusts (never the browser's)."""
+    cat = {}
+    for p in out:
+        vs = p["variants"] or [{"vid": p["cj"]["vid"], "en": "", "es": "", "price": p["price"]}]
+        cat[p["id"]] = {
+            "en": p["en"]["name"], "es": p["es"]["name"],
+            "image": p["images"][0] if p["images"] else "",
+            "from": p["cj"]["from"], "logistic": p["cj"]["logistic"],
+            "single": not p["variants"],
+            "variants": {v["vid"]: {"price": v["price"], "en": v["en"], "es": v["es"]} for v in vs},
+        }
+    with open(os.path.join(ROOT, "checkout.json"), "w") as f:
+        json.dump(cat, f, ensure_ascii=False, separators=(",", ":"))
 
 
 if __name__ == "__main__":
