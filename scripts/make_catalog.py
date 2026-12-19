@@ -24,6 +24,7 @@ CATS = [("play", "Juego", "Juguetes que se mueven, pían y esconden premios: par
         ("furniture", "Mobiliario", "Piezas de diseño para gatos y perros que parecen un mueble más de casa."),
         ("walk", "Paseo y viaje", "Para salir juntos: correas, mochilas, botellas y asientos de coche."),
         ("gifts", "Para sus humanos", "Lo que hace más fácil (y más bonita) la vida con ellos.")]
+ROSE_TXT = "#8a5a64"
 ROSE, INK, MUTED, SOFT = "#b5838d", "#1e1c1c", "#6b6262", "#f7f3ef"
 FONTS = '<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">'
 SERIF = "'Cormorant Garamond', Georgia, serif"
@@ -102,7 +103,7 @@ def cover():
 <img src="/_blob/{U['hero']}" alt="Perro en un sofá de ratán tejido a mano" style="position: absolute; left: 0; top: 0; width: {W}px; height: 660px; object-fit: cover">
 <div style="position: absolute; left: 48px; top: 40px; background: rgba(255,255,255,0.92); padding: 12px 18px">{brand(30)}</div>
 <div style="position: absolute; left: 64px; right: 64px; top: 704px; display: flex; flex-direction: column; gap: 16px">
-<div style="font-size: 12px; letter-spacing: 0.22em; text-transform: uppercase; color: {'#8f3f4d' if PRIVATE else ROSE}; font-weight: 600">{eyebrow} · {season}</div>
+<div style="font-size: 12px; letter-spacing: 0.22em; text-transform: uppercase; color: {'#8f3f4d' if PRIVATE else ROSE_TXT}; font-weight: 600">{eyebrow} · {season}</div>
 <h1 style="margin: 0; font-family: {SERIF}; font-weight: 500; font-size: 52px; line-height: 1.05; text-wrap: balance">{e(sub)}</h1>
 <p style="margin: 0; font-size: 15px; line-height: 1.6; color: {MUTED}; max-width: 520px">{e(line)}</p>
 <div style="display: flex; flex-wrap: wrap; gap: 10px 22px; margin-top: 18px; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: {INK}">{cats}</div>
@@ -141,7 +142,7 @@ def card(i, p):
 
 def cat_page(num, cid, cname, intro, items, first, pageno):
     head = (f'<div style="display: flex; flex-direction: column; gap: 6px; margin-bottom: 22px">'
-            f'<div style="font-size: 12px; letter-spacing: 0.22em; text-transform: uppercase; color: {ROSE}; font-weight: 600">{num:02d} · {e(cname)}</div>'
+            f'<div style="font-size: 12px; letter-spacing: 0.22em; text-transform: uppercase; color: {ROSE_TXT}; font-weight: 600">{num:02d} · {e(cname)}</div>'
             f'<h2 style="margin: 0; font-family: {SERIF}; font-weight: 500; font-size: 40px; line-height: 1.05">{e(cname)}</h2>'
             f'<p style="margin: 0; font-size: 13px; color: {MUTED}; line-height: 1.5">{e(intro)}</p></div>') if first else (
             f'<div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 22px">'
@@ -175,7 +176,7 @@ def back(pageno):
         pick = [next(i for i, p in enumerate(P) if p["cat"] == c) for c in ("home", "furniture", "gifts")]
         pick[1] += 1
         strip = "".join(f'<img src="/_blob/{U[f"{i:02d}"]}" alt="{e(P[i]["es"]["name"])}" style="width: 100%; height: 190px; object-fit: cover; display: block">' for i in pick)
-        content = f"""<div style="font-size: 12px; letter-spacing: 0.22em; text-transform: uppercase; color: {ROSE}; font-weight: 600">Cómo comprar</div>
+        content = f"""<div style="font-size: 12px; letter-spacing: 0.22em; text-transform: uppercase; color: {ROSE_TXT}; font-weight: 600">Cómo comprar</div>
 <h2 style="margin: 0; font-family: {SERIF}; font-weight: 500; font-size: 44px; line-height: 1.05">Elegido con mimo, enviado a tu puerta</h2>
 <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 26px 34px; margin-top: 14px; font-size: 14px; line-height: 1.6">
 <div><div style="font-weight: 600; margin-bottom: 4px">Envío a toda la UE</div><div style="color: {MUTED}">4,90 € por pedido, con seguimiento. Cada producto indica su plazo de entrega en días hábiles.</div></div>
