@@ -1,37 +1,132 @@
 {
  "inventories": [
   {
-   "areaEn": "US Warehouse",
-   "areaId": 2,
-   "countryCode": "US",
-   "totalInventoryNum": 80,
-   "cjInventoryNum": 80,
-   "factoryInventoryNum": 0,
-   "countryNameEn": "US Warehouse",
+   "areaEn": "China Warehouse",
+   "areaId": 1,
+   "countryCode": "CN",
+   "totalInventoryNum": 63748,
+   "cjInventoryNum": 0,
+   "factoryInventoryNum": 63748,
+   "countryNameEn": "China Warehouse",
    "stock": [
     {
-     "stockId": "23665",
-     "inventory": 80,
-     "factoryInventory": 0
+     "stockId": "{6709CCD7-0DC7-43B1-B310-17AB499E9B0A}",
+     "inventory": 0,
+     "factoryInventory": 63748
     }
    ]
   }
  ],
  "variantInventories": [
   {
-   "vid": "1903377953091354626",
+   "vid": "2512220656451627500",
    "inventory": [
     {
-     "countryCode": "US",
-     "totalInventory": 80,
-     "cjInventory": 80,
-     "factoryInventory": 0,
-     "verifiedWarehouse": 1,
+     "countryCode": "CN",
+     "totalInventory": 6681,
+     "cjInventory": 0,
+     "factoryInventory": 6681,
+     "verifiedWarehouse": 2,
      "stock": [
       {
-       "stockId": "23665",
-       "inventory": 80,
-       "factoryInventory": 0
+       "stockId": "{6709CCD7-0DC7-43B1-B310-17AB499E9B0A}",
+       "inventory": 0,
+       "factoryInventory": 6681
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "vid": "1563081036450508800",
+   "inventory": [
+    {
+     "countryCode": "CN",
+     "totalInventory": 10751,
+     "cjInventory": 0,
+     "factoryInventory": 10751,
+     "verifiedWarehouse": 2,
+     "stock": [
+      {
+       "stockId": "{6709CCD7-0DC7-43B1-B310-17AB499E9B0A}",
+       "inventory": 0,
+       "factoryInventory": 10751
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "vid": "1563081036446314496",
+   "inventory": [
+    {
+     "countryCode": "CN",
+     "totalInventory": 12515,
+     "cjInventory": 0,
+     "factoryInventory": 12515,
+     "verifiedWarehouse": 2,
+     "stock": [
+      {
+       "stockId": "{6709CCD7-0DC7-43B1-B310-17AB499E9B0A}",
+       "inventory": 0,
+       "factoryInventory": 12515
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "vid": "1563081036450508801",
+   "inventory": [
+    {
+     "countryCode": "CN",
+     "totalInventory": 10569,
+     "cjInventory": 0,
+     "factoryInventory": 10569,
+     "verifiedWarehouse": 2,
+     "stock": [
+      {
+       "stockId": "{6709CCD7-0DC7-43B1-B310-17AB499E9B0A}",
+       "inventory": 0,
+       "factoryInventory": 10569
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "vid": "1563081036450508802",
+   "inventory": [
+    {
+     "countryCode": "CN",
+     "totalInventory": 13034,
+     "cjInventory": 0,
+     "factoryInventory": 13034,
+     "verifiedWarehouse": 2,
+     "stock": [
+      {
+       "stockId": "{6709CCD7-0DC7-43B1-B310-17AB499E9B0A}",
+       "inventory": 0,
+       "factoryInventory": 13034
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "vid": "1563081036454703104",
+   "inventory": [
+    {
+     "countryCode": "CN",
+     "totalInventory": 10198,
+     "cjInventory": 0,
+     "factoryInventory": 10198,
+     "verifiedWarehouse": 2,
+     "stock": [
+      {
+       "stockId": "{6709CCD7-0DC7-43B1-B310-17AB499E9B0A}",
+       "inventory": 0,
+       "factoryInventory": 10198
       }
      ]
     }
