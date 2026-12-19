@@ -6,7 +6,7 @@
 //   STRIPE_SECRET_KEY  secret   sk_live_... (or sk_test_... to try it)
 //   SITE_URL           text     https://pawsplurge.com   (optional, this is the default)
 
-const SHIPPING_CENTS = 490;
+const SHIPPING_CENTS = 0; // free shipping, built into product prices
 const EU = ["AT","BE","BG","HR","CY","CZ","DK","EE","FI","FR","DE","GR","HU","IE","IT","LV","LT","LU","MT","NL","PL","PT","RO","SK","SI","ES","SE"];
 
 function form(obj, prefix, out = []) {
@@ -83,7 +83,7 @@ export default {
       shipping_address_collection: { allowed_countries: Object.fromEntries(EU.map((c, i) => [i, c])) },
       shipping_options: { 0: { shipping_rate_data: {
         type: "fixed_amount", tax_behavior: "inclusive",
-        display_name: { en: "Tracked shipping", es: "Envío con seguimiento", fr: "Livraison suivie", de: "Versand mit Sendungsverfolgung", it: "Spedizione tracciata" }[lang],
+        display_name: { en: "Free tracked shipping", es: "Envío gratis con seguimiento", fr: "Livraison suivie gratuite", de: "Kostenloser Versand mit Sendungsverfolgung", it: "Spedizione tracciata gratuita" }[lang],
         fixed_amount: { amount: SHIPPING_CENTS, currency: "eur" },
       } } },
       phone_number_collection: { enabled: "true" },

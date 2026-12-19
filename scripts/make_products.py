@@ -43,7 +43,8 @@ def margin(cost):
 
 def price_of(cost_eur):
     p = max(12.9, cost_eur * margin(cost_eur))
-    return math.ceil(p + 0.1) - 0.10
+    # Free shipping: about €5 per item is built into the price instead of a €4.90 charge per order.
+    return math.ceil(p + 0.1) - 0.10 + 5
 
 
 # Per product (pid suffix): which CJ variants to offer and how to call them.

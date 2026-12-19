@@ -40,7 +40,7 @@ window.PS_LEGAL = {
     { id: "terms",
       es: { h: "Condiciones de venta", p: [
         "Estas condiciones se aplican a las compras hechas en pawsplurge.com por consumidores con dirección de entrega en un país de la Unión Europea. Al finalizar la compra aceptas estas condiciones.",
-        "Precios. Todos los precios se muestran en euros e incluyen el IVA. El envío cuesta 4,90 € por pedido a cualquier país de la UE y se muestra antes de pagar.",
+        "Precios. Todos los precios se muestran en euros e incluyen el IVA. El envío es gratuito a cualquier país de la UE.",
         "Pago. El pago se hace de forma segura a través de Stripe con tarjeta, Apple Pay o Google Pay. No guardamos los datos de tu tarjeta.",
         "Contrato. El contrato se formaliza cuando recibes el email de confirmación del pedido. Si un producto deja de estar disponible después de tu compra, te avisaremos y te devolveremos el importe completo.",
         "Entrega. Nuestros productos los prepara y envía nuestro proveedor. El plazo estimado aparece en cada producto (en días hábiles) y, en todo caso, entregaremos en un máximo de 30 días desde la compra. Recibirás un número de seguimiento cuando el pedido salga.",
@@ -49,7 +49,7 @@ window.PS_LEGAL = {
       ]},
       en: { h: "Terms of sale", p: [
         "These terms apply to purchases made on pawsplurge.com by consumers with a delivery address in a European Union country. By completing your purchase you accept these terms.",
-        "Prices. All prices are in euros and include VAT. Shipping costs €4.90 per order to any EU country and is shown before you pay.",
+        "Prices. All prices are in euros and include VAT. Shipping is free to any EU country.",
         "Payment. Payment is processed securely by Stripe by card, Apple Pay or Google Pay. We never store your card details.",
         "Contract. The contract is concluded when you receive the order confirmation email. If a product becomes unavailable after your purchase, we will let you know and refund you in full.",
         "Delivery. Our products are prepared and shipped by our supplier. The estimated delivery time is shown on each product (in business days) and in any case we will deliver within 30 days of purchase. You will receive a tracking number when your order ships.",
@@ -58,7 +58,7 @@ window.PS_LEGAL = {
       ]},
       fr: { h: "Conditions de vente", p: [
         "Ces conditions s'appliquent aux achats effectués sur pawsplurge.com par des consommateurs disposant d'une adresse de livraison dans un pays de l'Union européenne. En finalisant votre achat, vous acceptez ces conditions.",
-        "Prix. Tous les prix sont en euros et TVA incluse. La livraison coûte 4,90 € par commande vers tout pays de l'UE et est indiquée avant le paiement.",
+        "Prix. Tous les prix sont en euros et TVA incluse. La livraison est gratuite vers tout pays de l'UE.",
         "Paiement. Le paiement est traité de manière sécurisée par Stripe, par carte, Apple Pay ou Google Pay. Nous ne conservons jamais les données de votre carte.",
         "Contrat. Le contrat est conclu lorsque vous recevez l'e-mail de confirmation de commande. Si un produit devient indisponible après votre achat, nous vous prévenons et vous remboursons intégralement.",
         "Livraison. Nos produits sont préparés et expédiés par notre fournisseur. Le délai estimé figure sur chaque produit (en jours ouvrés) et, en tout état de cause, nous livrons dans les 30 jours suivant l'achat. Vous recevez un numéro de suivi à l'expédition.",
@@ -67,7 +67,7 @@ window.PS_LEGAL = {
       ]},
       de: { h: "Verkaufsbedingungen", p: [
         "Diese Bedingungen gelten für Käufe auf pawsplurge.com durch Verbraucher mit einer Lieferadresse in einem Land der Europäischen Union. Mit Abschluss Ihres Kaufs akzeptieren Sie diese Bedingungen.",
-        "Preise. Alle Preise sind in Euro und inklusive MwSt. Der Versand kostet 4,90 € pro Bestellung in jedes EU-Land und wird vor der Zahlung angezeigt.",
+        "Preise. Alle Preise sind in Euro und inklusive MwSt. Der Versand in jedes EU-Land ist kostenlos.",
         "Zahlung. Die Zahlung wird sicher über Stripe per Karte, Apple Pay oder Google Pay abgewickelt. Wir speichern Ihre Kartendaten nie.",
         "Vertrag. Der Vertrag kommt zustande, wenn Sie die Bestellbestätigung per E-Mail erhalten. Ist ein Produkt nach Ihrem Kauf nicht mehr verfügbar, informieren wir Sie und erstatten den vollen Betrag.",
         "Lieferung. Unsere Produkte werden von unserem Lieferanten vorbereitet und versandt. Die voraussichtliche Lieferzeit steht bei jedem Produkt (in Werktagen); in jedem Fall liefern wir innerhalb von 30 Tagen nach dem Kauf. Beim Versand erhalten Sie eine Sendungsnummer.",
@@ -76,7 +76,7 @@ window.PS_LEGAL = {
       ]},
       it: { h: "Condizioni di vendita", p: [
         "Queste condizioni si applicano agli acquisti effettuati su pawsplurge.com da consumatori con indirizzo di consegna in un paese dell'Unione europea. Completando l'acquisto accetti queste condizioni.",
-        "Prezzi. Tutti i prezzi sono in euro e IVA inclusa. La spedizione costa 4,90 € per ordine verso qualsiasi paese UE ed è indicata prima del pagamento.",
+        "Prezzi. Tutti i prezzi sono in euro e IVA inclusa. La spedizione è gratuita verso qualsiasi paese UE.",
         "Pagamento. Il pagamento è gestito in modo sicuro da Stripe con carta, Apple Pay o Google Pay. Non conserviamo mai i dati della tua carta.",
         "Contratto. Il contratto si conclude quando ricevi l'email di conferma dell'ordine. Se un prodotto non è più disponibile dopo l'acquisto, ti avvisiamo e ti rimborsiamo integralmente.",
         "Consegna. I nostri prodotti sono preparati e spediti dal nostro fornitore. Il tempo stimato è indicato su ogni prodotto (in giorni lavorativi) e in ogni caso consegniamo entro 30 giorni dall'acquisto. Alla spedizione riceverai un numero di tracciamento.",
