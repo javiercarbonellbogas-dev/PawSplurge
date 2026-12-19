@@ -410,21 +410,21 @@ window.PS_PRODUCTS = [
     "en": "Cream",
     "es": "Crema",
     "price": 52.9,
-    "image": "assets/p/1420647255421095936/v-1420647258050924544.webp"
+    "image": "assets/p/1420647255421095936/3.webp"
    },
    {
     "vid": "1420647258059313152",
     "en": "Grey",
     "es": "Gris",
     "price": 53.9,
-    "image": "assets/p/1420647255421095936/v-1420647258059313152.webp"
+    "image": "assets/p/1420647255421095936/1.webp"
    },
    {
     "vid": "1420647258071896064",
     "en": "Rust",
     "es": "Teja",
     "price": 52.9,
-    "image": "assets/p/1420647255421095936/v-1420647258071896064.webp"
+    "image": "assets/p/1420647255421095936/5.webp"
    }
   ],
   "days": "10–20",
@@ -765,27 +765,12 @@ window.PS_PRODUCTS = [
    "short": "Madera maciza y sisal, 45 cm",
    "desc": "Un poste de madera maciza revestido de sisal natural que se ajusta a la esquina de una pared o del sofá, de 45 cm de alto. Rascan donde les gusta, con una pieza que se integra en la casa."
   },
-  "variants": [
-   {
-    "vid": "1370016222548201472",
-    "en": "White",
-    "es": "Blanco",
-    "price": 68.9,
-    "image": "assets/p/1370016221034057728/v-1370016222548201472.webp"
-   },
-   {
-    "vid": "1370016222590144512",
-    "en": "Natural wood",
-    "es": "Madera natural",
-    "price": 68.9,
-    "image": "assets/p/1370016221034057728/v-1370016222590144512.webp"
-   }
-  ],
+  "variants": [],
   "days": "10–20",
   "link": "",
   "cj": {
    "pid": "1370016221034057728",
-   "vid": "1370016222548201472",
+   "vid": "1370016222590144512",
    "from": "CN",
    "logistic": "CJPacket Ordinary E"
   }
@@ -893,6 +878,126 @@ window.PS_PRODUCTS = [
    "vid": "1656918128984600576",
    "from": "CN",
    "logistic": "CJPacket Ordinary E"
+  }
+ },
+ {
+  "id": "pine-wall-steps",
+  "cat": "furniture",
+  "hero": false,
+  "price": 44.9,
+  "isNew": false,
+  "images": [
+   "assets/p/1392391838056452096/1.webp",
+   "assets/p/1392391838056452096/4.webp"
+  ],
+  "en": {
+   "name": "Pine wall steps",
+   "short": "Solid pine and sisal, set of four",
+   "desc": "Four solid-pine steps faced with sisal on a single wall mount, so your cat can climb up to shelves and bridges. Choose left- or right-facing to suit your wall."
+  },
+  "es": {
+   "name": "Escalera de pared de pino",
+   "short": "Pino macizo y sisal, cuatro peldaños",
+   "desc": "Cuatro peldaños de pino macizo revestidos de sisal en un único soporte de pared, para que tu gato suba a baldas y puentes. Elige la versión hacia la izquierda o hacia la derecha según tu pared."
+  },
+  "variants": [
+   {
+    "vid": "1392391839415406592",
+    "en": "Left-facing",
+    "es": "Hacia la izquierda",
+    "price": 44.9,
+    "image": "assets/p/1392391838056452096/v-1392391839415406592.webp"
+   },
+   {
+    "vid": "1392391839423795200",
+    "en": "Right-facing",
+    "es": "Hacia la derecha",
+    "price": 44.9,
+    "image": "assets/p/1392391838056452096/v-1392391839423795200.webp"
+   }
+  ],
+  "days": "10–20",
+  "link": "",
+  "cj": {
+   "pid": "1392391838056452096",
+   "vid": "1392391839415406592",
+   "from": "CN",
+   "logistic": "CJPacket Ordinary E"
+  }
+ },
+ {
+  "id": "wall-mounted-cat-perch",
+  "cat": "furniture",
+  "hero": false,
+  "price": 40.9,
+  "isNew": false,
+  "images": [
+   "assets/p/2503300754251601700/2.webp",
+   "assets/p/2503300754251601700/3.webp"
+  ],
+  "en": {
+   "name": "Wall-mounted cat perch",
+   "short": "Solid wood, 62 × 38 cm, plush pad",
+   "desc": "A solid-wood perch with a removable plush pad, 62 × 38 cm, that fixes to the wall beneath a window. A warm lookout where your cat can watch the world go by."
+  },
+  "es": {
+   "name": "Mirador de pared para gatos",
+   "short": "Madera maciza, 62 × 38 cm, cojín",
+   "desc": "Un mirador de madera maciza con cojín de peluche desenfundable, de 62 × 38 cm, que se fija a la pared bajo una ventana. Un balcón calentito desde el que tu gato ve pasar el mundo."
+  },
+  "variants": [],
+  "days": "10–20",
+  "link": "",
+  "cj": {
+   "pid": "2503300754251601700",
+   "vid": "2503300754251602400",
+   "from": "CN",
+   "logistic": "CJPacket Ordinary E"
+  }
+ },
+ {
+  "id": "window-sun-lounger",
+  "cat": "furniture",
+  "hero": false,
+  "price": 56.9,
+  "isNew": false,
+  "images": [
+   "assets/p/1389755079975899136/5.webp",
+   "assets/p/1389755079975899136/1.webp"
+  ],
+  "en": {
+   "name": "Window sun lounger",
+   "short": "Curved cradle, plush pad",
+   "desc": "A curved cradle that holds to the window with strong suction cups, lined with a soft plush pad. Your cat basks in the sun without taking up any floor space."
+  },
+  "es": {
+   "name": "Tumbona solar de ventana",
+   "short": "Cuna curva, cojín de peluche",
+   "desc": "Una cuna curva que se sujeta a la ventana con ventosas firmes y lleva un cojín de peluche suave. Tu gato toma el sol sin ocupar espacio en el suelo."
+  },
+  "variants": [
+   {
+    "vid": "1389755081339047936",
+    "en": "Grey",
+    "es": "Gris",
+    "price": 56.9,
+    "image": "assets/p/1389755079975899136/v-1389755081339047936.webp"
+   },
+   {
+    "vid": "1389755081372602368",
+    "en": "White",
+    "es": "Blanco",
+    "price": 56.9,
+    "image": "assets/p/1389755079975899136/v-1389755081372602368.webp"
+   }
+  ],
+  "days": "7–14",
+  "link": "",
+  "cj": {
+   "pid": "1389755079975899136",
+   "vid": "1389755081339047936",
+   "from": "CN",
+   "logistic": "CJPacket Eub"
   }
  },
  {

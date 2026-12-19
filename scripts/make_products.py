@@ -37,11 +37,14 @@ def price_of(cost_eur):
 # Per product (pid suffix): which CJ variants to offer and how to call them.
 # keep: substrings of the CJ variant key (others dropped); names: substring -> (en, es).
 VARIANTS = {
+    "452096": {"names": {"left": ("Left-facing", "Hacia la izquierda"), "right": ("Right-facing", "Hacia la derecha")}},
+    "601700": {"base": "62 X38cm", "keep": ["62 X38cm"]},
+    "899136": {"keep": ["Grey-flannel", "White-flannel"], "names": {"Grey": ("Grey", "Gris"), "White": ("White", "Blanco")}},
     "622720": {"base": "Pure beige-L", "keep": ["Pure beige-L", "Fruit green-L", "Orange-L"], "names": {"beige": ("Natural", "Natural"), "green": ("Sage", "Salvia"), "Orange": ("Ochre", "Ocre")}},
-    "057728": {"names": {"A": ("White", "Blanco"), "B": ("Natural wood", "Madera natural")}},
+    "057728": {"keep": ["B"], "names": {"B": ("Natural wood", "Madera natural")}},
     "570624": {"keep": ["C18"]},
     "016192": {"base": "Large Primary", "keep": ["Large Primary"]},
-    "095936": {"keep": ["Beige", "Grey", "Dark brown"], "names": {"Beige": ("Cream", "Crema"), "Grey": ("Grey", "Gris"), "Dark brown": ("Rust", "Teja")}},
+    "095936": {"vfile": {"Beige": 3, "Grey": 1, "Dark brown": 5}, "keep": ["Beige", "Grey", "Dark brown"], "names": {"Beige": ("Cream", "Crema"), "Grey": ("Grey", "Gris"), "Dark brown": ("Rust", "Teja")}},
     "491712": {"keep": ["BGrey Pink", "Bgray blue"], "names": {"Pink": ("Grey & blush", "Gris y rosa empolvado"), "blue": ("Grey & blue", "Gris y azul")}},
     "613300": {"base": "White Ribbon Wooden", "keep": ["White Ribbon Wooden", "Black Belt Wooden", "Khaki With Wooden"], "names": {"White": ("White", "Blanco"), "Black": ("Black", "Negro"), "Khaki": ("Sand", "Arena")}},
     "520896": {"noimg": ["Orange"], "names": {"Orange": ("Honey", "Miel"), "Green": ("Natural", "Natural")}},
@@ -126,7 +129,7 @@ FEATURED = {"home": ["125952", "613300", "908416", "146240"],
 
 # Hand-picked photos per product (file numbers in assets/p/<pid>/): only clean, on-brand shots.
 # Overrides the image order in store_copy.py.
-IMAGES = {"382336": [1, 2, 3, 4, 5], "5CAE33": [1, 2, 3], "864384": [1, 2], "378176": [2, 4], "520896": [2, 3, 4], "610500": [2, 3], "998464": [2, 3, 5], "427776": [1, 2, 4], "202816": [1, 2, 3, 4], "125952": [1, 5], "908416": [1, 4], "146240": [4, 5], "46A51E": [3, 4], "602400": [2, 3, 4], "508992": [2, 3], "628600": [3, 4, 5], "627800": [1, 2, 3, 4, 5], "622720": [1, 2, 4, 5], "554688": [1, 2, 3, 4], "057728": [2, 3, 5], "570624": [3], "016192": [3, 5], "095936": [1, 3, 5], "491712": [2, 1, 4], "613300": [4]}
+IMAGES = {"382336": [1, 2, 3, 4, 5], "5CAE33": [1, 2, 3], "864384": [1, 2], "378176": [2, 4], "520896": [2, 3, 4], "610500": [2, 3], "998464": [2, 3, 5], "427776": [1, 2, 4], "202816": [1, 2, 3, 4], "125952": [1, 5], "908416": [1, 4], "146240": [4, 5], "46A51E": [3, 4], "602400": [2, 3, 4], "508992": [2, 3], "628600": [3, 4, 5], "627800": [1, 2, 3, 4, 5], "622720": [1, 2, 4, 5], "554688": [1, 2, 3, 4], "057728": [2, 3, 5], "570624": [3], "016192": [3, 5], "095936": [1, 3, 5], "491712": [2, 1, 4], "613300": [4], "452096": [1, 4], "601700": [2, 3], "899136": [5, 1]}
 
 HERO = "382336"
 
@@ -176,6 +179,9 @@ def main():
                 vimg = f"assets/p/{p['pid']}/v-{v['vid']}.webp"
                 if any(k.lower() in raw.lower() for k in rule.get("noimg", [])):
                     vimg = "-"
+                for sub, n in rule.get("vfile", {}).items():
+                    if sub.lower() in raw.lower():
+                        vimg = f"assets/p/{p['pid']}/{n}.webp"
                 variants.append({"vid": v["vid"], "en": en, "es": es, "price": price_of(cost),
                                  "image": vimg if vimg != "-" and os.path.exists(os.path.join(ROOT, vimg)) else ""})
             imgs = p["images"]
