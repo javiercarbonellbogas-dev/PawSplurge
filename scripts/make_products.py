@@ -37,6 +37,14 @@ def price_of(cost_eur):
 # Per product (pid suffix): which CJ variants to offer and how to call them.
 # keep: substrings of the CJ variant key (others dropped); names: substring -> (en, es).
 VARIANTS = {
+    "622720": {"base": "Pure beige-L", "keep": ["Pure beige-L", "Fruit green-L", "Orange-L"], "names": {"beige": ("Natural", "Natural"), "green": ("Sage", "Salvia"), "Orange": ("Ochre", "Ocre")}},
+    "057728": {"names": {"A": ("White", "Blanco"), "B": ("Natural wood", "Madera natural")}},
+    "570624": {"keep": ["C18"]},
+    "016192": {"base": "Large Primary", "keep": ["Large Primary"]},
+    "095936": {"keep": ["Beige", "Grey", "Dark brown"], "names": {"Beige": ("Cream", "Crema"), "Grey": ("Grey", "Gris"), "Dark brown": ("Rust", "Teja")}},
+    "491712": {"keep": ["BGrey Pink", "Bgray blue"], "names": {"Pink": ("Grey & blush", "Gris y rosa empolvado"), "blue": ("Grey & blue", "Gris y azul")}},
+    "613300": {"base": "White Ribbon Wooden", "keep": ["White Ribbon Wooden", "Black Belt Wooden", "Khaki With Wooden"], "names": {"White": ("White", "Blanco"), "Black": ("Black", "Negro"), "Khaki": ("Sand", "Arena")}},
+    "520896": {"noimg": ["Orange"], "names": {"Orange": ("Honey", "Miel"), "Green": ("Natural", "Natural")}},
     "908416": {"keep": ["Gray", "Coffee"], "names": {"Gray": ("Grey", "Gris"), "Coffee": ("Coffee", "Café")}},
     "435584": {"keep": ["Small jumping platform"]},
     "229504": {"keep": ["110cm finished"]},
@@ -112,13 +120,13 @@ def days(aging):
 
 
 # Shown first in each category (and the first one is the category's cover photo).
-FEATURED = {"home": ["125952", "908416", "146240"],
-            "furniture": ["382336", "610500", "864384"], "walk": ["628600", "602400", "508992"],
+FEATURED = {"home": ["125952", "613300", "908416", "146240"],
+            "furniture": ["382336", "622720", "610500", "095936", "864384", "554688"], "walk": ["628600", "602400", "508992"],
             "gifts": ["627800"]}
 
 # Hand-picked photos per product (file numbers in assets/p/<pid>/): only clean, on-brand shots.
 # Overrides the image order in store_copy.py.
-IMAGES = {"382336": [1, 2, 3, 4, 5], "5CAE33": [1, 2, 3], "864384": [1, 2, 4, 5], "378176": [2, 4], "520896": [2, 3, 4], "610500": [2, 3], "998464": [2, 3, 5], "427776": [1, 2, 4], "428608": [3, 2, 4, 5], "202816": [1, 2, 3, 4], "125952": [1, 5], "908416": [1, 4], "146240": [4, 5], "46A51E": [3, 4], "602400": [2, 3, 4], "508992": [2, 3], "628600": [3, 4, 5], "627800": [1, 2, 3, 4, 5]}
+IMAGES = {"382336": [1, 2, 3, 4, 5], "5CAE33": [1, 2, 3], "864384": [1, 2], "378176": [2, 4], "520896": [2, 3, 4], "610500": [2, 3], "998464": [2, 3, 5], "427776": [1, 2, 4], "202816": [1, 2, 3, 4], "125952": [1, 5], "908416": [1, 4], "146240": [4, 5], "46A51E": [3, 4], "602400": [2, 3, 4], "508992": [2, 3], "628600": [3, 4, 5], "627800": [1, 2, 3, 4, 5], "622720": [1, 2, 4, 5], "554688": [1, 2, 3, 4], "057728": [2, 3, 5], "570624": [3], "016192": [3, 5], "095936": [1, 3, 5], "491712": [2, 1, 4], "613300": [4]}
 
 HERO = "382336"
 
@@ -139,7 +147,8 @@ def main():
             name_en, short_en, desc_en, name_es, short_es, desc_es, order = c
             fr = p["freight_to_es"][0]
             ship_usd = fr["price"]
-            v0 = p["variants"][0]
+            rule = VARIANTS.get(key, {})
+            v0 = next((v for v in p["variants"] if rule.get("base") and rule["base"].lower() in label(v).lower()), p["variants"][0])
             vs = [v for v in p["variants"] if v["price"] and abs(v["price"] - v0["price"]) <= 0.15 * v0["price"]]
             if p.get("variant_pick"):
                 vs = [v for v in vs if p["variant_pick"].lower().split("-")[-1] in (v.get("key") or "").lower()] or [v0]
@@ -165,8 +174,10 @@ def main():
                 seen.add(en.lower())
                 cost = (v["price"] + ship_usd) * USD_EUR
                 vimg = f"assets/p/{p['pid']}/v-{v['vid']}.webp"
+                if any(k.lower() in raw.lower() for k in rule.get("noimg", [])):
+                    vimg = "-"
                 variants.append({"vid": v["vid"], "en": en, "es": es, "price": price_of(cost),
-                                 "image": vimg if os.path.exists(os.path.join(ROOT, vimg)) else ""})
+                                 "image": vimg if vimg != "-" and os.path.exists(os.path.join(ROOT, vimg)) else ""})
             imgs = p["images"]
             order = IMAGES.get(key, order)
             if order:

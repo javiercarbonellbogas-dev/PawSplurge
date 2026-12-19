@@ -96,6 +96,57 @@ window.PS_PRODUCTS = [
   }
  },
  {
+  "id": "ceramic-bowl-in-a-wooden-stand",
+  "cat": "home",
+  "hero": false,
+  "price": 22.9,
+  "isNew": true,
+  "images": [
+   "assets/p/2502060131301613300/4.webp"
+  ],
+  "en": {
+   "name": "Ceramic bowl in a wooden stand",
+   "short": "Matte ceramic, 700 ml",
+   "desc": "A matte ceramic bowl, 700 ml, set in a solid-wood stand that raises it to a more comfortable height and keeps it from tipping. Simple enough to leave out in the kitchen."
+  },
+  "es": {
+   "name": "Cuenco de cerámica con soporte de madera",
+   "short": "Cerámica mate, 700 ml",
+   "desc": "Un cuenco de cerámica mate de 700 ml sobre un soporte de madera maciza que lo eleva a una altura más cómoda y evita que se vuelque. Tan sencillo que puede quedarse a la vista en la cocina."
+  },
+  "variants": [
+   {
+    "vid": "2502060131301614600",
+    "en": "White",
+    "es": "Blanco",
+    "price": 22.9,
+    "image": "assets/p/2502060131301613300/v-2502060131301614600.webp"
+   },
+   {
+    "vid": "2502060131301614900",
+    "en": "Black",
+    "es": "Negro",
+    "price": 22.9,
+    "image": "assets/p/2502060131301613300/v-2502060131301614900.webp"
+   },
+   {
+    "vid": "2502060131301615500",
+    "en": "Sand",
+    "es": "Arena",
+    "price": 22.9,
+    "image": "assets/p/2502060131301613300/v-2502060131301615500.webp"
+   }
+  ],
+  "days": "10–20",
+  "link": "",
+  "cj": {
+   "pid": "2502060131301613300",
+   "vid": "2502060131301614600",
+   "from": "CN",
+   "logistic": "CJPacket Ordinary E"
+  }
+ },
+ {
   "id": "hooded-plush-cave-bed",
   "cat": "home",
   "hero": false,
@@ -145,7 +196,7 @@ window.PS_PRODUCTS = [
   "cat": "home",
   "hero": false,
   "price": 45.9,
-  "isNew": true,
+  "isNew": false,
   "images": [
    "assets/p/1651788214971146240/4.webp",
    "assets/p/1651788214971146240/5.webp"
@@ -249,6 +300,60 @@ window.PS_PRODUCTS = [
   }
  },
  {
+  "id": "canvas-pine-teepee",
+  "cat": "furniture",
+  "hero": false,
+  "price": 96.9,
+  "isNew": true,
+  "images": [
+   "assets/p/1563081036366622720/1.webp",
+   "assets/p/1563081036366622720/2.webp",
+   "assets/p/1563081036366622720/4.webp",
+   "assets/p/1563081036366622720/5.webp"
+  ],
+  "en": {
+   "name": "Canvas & pine teepee",
+   "short": "Solid pine, washable canvas",
+   "desc": "A small teepee in solid pine with a removable, washable cotton canvas cover and a soft cushion, about 60 × 55 × 63 cm. A quiet retreat for cats and small dogs that sits calmly in any room."
+  },
+  "es": {
+   "name": "Tipi de lona y pino",
+   "short": "Pino macizo, lona lavable",
+   "desc": "Un pequeño tipi de pino macizo con funda de lona de algodón desenfundable y lavable y un cojín mullido, de unos 60 × 55 × 63 cm. Un refugio tranquilo para gatos y perros pequeños que queda bien en cualquier estancia."
+  },
+  "variants": [
+   {
+    "vid": "1563081036450508800",
+    "en": "Natural",
+    "es": "Natural",
+    "price": 98.9,
+    "image": "assets/p/1563081036366622720/v-1563081036450508800.webp"
+   },
+   {
+    "vid": "1563081036450508801",
+    "en": "Sage",
+    "es": "Salvia",
+    "price": 96.9,
+    "image": "assets/p/1563081036366622720/v-1563081036450508801.webp"
+   },
+   {
+    "vid": "1563081036454703104",
+    "en": "Ochre",
+    "es": "Ocre",
+    "price": 98.9,
+    "image": "assets/p/1563081036366622720/v-1563081036454703104.webp"
+   }
+  ],
+  "days": "10–20",
+  "link": "",
+  "cj": {
+   "pid": "1563081036366622720",
+   "vid": "1563081036450508800",
+   "from": "CN",
+   "logistic": "CJPacket Ordinary E"
+  }
+ },
+ {
   "id": "side-table-with-cat-den",
   "cat": "furniture",
   "hero": false,
@@ -279,16 +384,67 @@ window.PS_PRODUCTS = [
   }
  },
  {
+  "id": "teepee-on-wooden-legs",
+  "cat": "furniture",
+  "hero": false,
+  "price": 52.9,
+  "isNew": false,
+  "images": [
+   "assets/p/1420647255421095936/1.webp",
+   "assets/p/1420647255421095936/3.webp",
+   "assets/p/1420647255421095936/5.webp"
+  ],
+  "en": {
+   "name": "Teepee on wooden legs",
+   "short": "Raised canvas, 55 × 52 × 72 cm",
+   "desc": "A raised teepee on solid-wood legs with a soft cushion, about 55 × 52 × 72 cm. It keeps your cat off the cold floor and adds a calm, Scandinavian note to the room."
+  },
+  "es": {
+   "name": "Tipi con patas de madera",
+   "short": "Lona elevada, 55 × 52 × 72 cm",
+   "desc": "Un tipi elevado sobre patas de madera maciza con cojín mullido, de unos 55 × 52 × 72 cm. Aísla a tu gato del suelo frío y aporta un toque nórdico y sereno a la estancia."
+  },
+  "variants": [
+   {
+    "vid": "1420647258050924544",
+    "en": "Cream",
+    "es": "Crema",
+    "price": 52.9,
+    "image": "assets/p/1420647255421095936/v-1420647258050924544.webp"
+   },
+   {
+    "vid": "1420647258059313152",
+    "en": "Grey",
+    "es": "Gris",
+    "price": 53.9,
+    "image": "assets/p/1420647255421095936/v-1420647258059313152.webp"
+   },
+   {
+    "vid": "1420647258071896064",
+    "en": "Rust",
+    "es": "Teja",
+    "price": 52.9,
+    "image": "assets/p/1420647255421095936/v-1420647258071896064.webp"
+   }
+  ],
+  "days": "10–20",
+  "link": "",
+  "cj": {
+   "pid": "1420647255421095936",
+   "vid": "1420647258050924544",
+   "from": "CN",
+   "logistic": "CJPacket Ordinary E"
+  }
+ },
+ {
   "id": "floor-to-ceiling-climbing-column",
   "cat": "furniture",
   "hero": false,
   "price": 188.9,
-  "isNew": true,
+  "isNew": false,
   "images": [
    "assets/p/1604724115854864384/1.webp",
-   "assets/p/1604724115854864384/2.webp",
-   "assets/p/1604724115854864384/4.webp",
-   "assets/p/1604724115854864384/5.webp"
+   "assets/p/1604724115854864384/2.webp"
   ],
   "en": {
    "name": "Floor-to-ceiling climbing column",
@@ -321,6 +477,38 @@ window.PS_PRODUCTS = [
   "cj": {
    "pid": "1604724115854864384",
    "vid": "1604724115942944768",
+   "from": "CN",
+   "logistic": "CJPacket Ordinary E"
+  }
+ },
+ {
+  "id": "wall-mounted-sisal-scratcher",
+  "cat": "furniture",
+  "hero": false,
+  "price": 37.9,
+  "isNew": false,
+  "images": [
+   "assets/p/1728227391421554688/1.webp",
+   "assets/p/1728227391421554688/2.webp",
+   "assets/p/1728227391421554688/3.webp",
+   "assets/p/1728227391421554688/4.webp"
+  ],
+  "en": {
+   "name": "Wall-mounted sisal scratcher",
+   "short": "Wooden frame, 45 × 16 cm",
+   "desc": "A slim board of natural sisal in a wooden frame, 45 × 16 cm. Hang it on the wall or lay it on the floor: it saves your sofa and reads as a quiet piece of decor."
+  },
+  "es": {
+   "name": "Rascador de sisal de pared",
+   "short": "Marco de madera, 45 × 16 cm",
+   "desc": "Una tabla fina de sisal natural con marco de madera, de 45 × 16 cm. Cuélgala en la pared o déjala en el suelo: protege el sofá y queda como un detalle decorativo discreto."
+  },
+  "variants": [],
+  "days": "10–20",
+  "link": "",
+  "cj": {
+   "pid": "1728227391421554688",
+   "vid": "1728227391530606592",
    "from": "CN",
    "logistic": "CJPacket Ordinary E"
   }
@@ -425,15 +613,15 @@ window.PS_PRODUCTS = [
   "variants": [
    {
     "vid": "1839871492327624704",
-    "en": "Orange",
-    "es": "Naranja",
+    "en": "Honey",
+    "es": "Miel",
     "price": 33.9,
-    "image": "assets/p/1839871492109520896/v-1839871492327624704.webp"
+    "image": ""
    },
    {
     "vid": "1839871492327624705",
-    "en": "Green",
-    "es": "Verde",
+    "en": "Natural",
+    "es": "Natural",
     "price": 33.9,
     "image": "assets/p/1839871492109520896/v-1839871492327624705.webp"
    }
@@ -525,53 +713,6 @@ window.PS_PRODUCTS = [
   }
  },
  {
-  "id": "tall-tension-climbing-tower",
-  "cat": "furniture",
-  "hero": false,
-  "price": 272.9,
-  "isNew": false,
-  "images": [
-   "assets/p/1579025149599428608/3.webp",
-   "assets/p/1579025149599428608/2.webp",
-   "assets/p/1579025149599428608/4.webp",
-   "assets/p/1579025149599428608/5.webp"
-  ],
-  "en": {
-   "name": "Tall tension climbing tower",
-   "short": "Solid pine, ceiling-high",
-   "desc": "A ceiling-high column in solid pine with jumping boards and scratching posts, held by tension so there is no drilling. Very stable and easy to remove."
-  },
-  "es": {
-   "name": "Torre de escalada hasta el techo",
-   "short": "Pino macizo, a presión",
-   "desc": "Una columna de pino macizo hasta el techo con trampolines y postes rascadores, sujeta a presión, sin taladrar. Muy estable y fácil de quitar."
-  },
-  "variants": [
-   {
-    "vid": "1579025149645565952",
-    "en": "Style 1",
-    "es": "Modelo 1",
-    "price": 272.9,
-    "image": "assets/p/1579025149599428608/v-1579025149645565952.webp"
-   },
-   {
-    "vid": "1579025149649760256",
-    "en": "Style 2",
-    "es": "Modelo 2",
-    "price": 275.9,
-    "image": "assets/p/1579025149599428608/v-1579025149649760256.webp"
-   }
-  ],
-  "days": "10–20",
-  "link": "",
-  "cj": {
-   "pid": "1579025149599428608",
-   "vid": "1579025149645565952",
-   "from": "CN",
-   "logistic": "CJPacket Ordinary E"
-  }
- },
- {
   "id": "potted-plant-scratching-post",
   "cat": "furniture",
   "hero": false,
@@ -599,6 +740,157 @@ window.PS_PRODUCTS = [
   "cj": {
    "pid": "1491680793511202816",
    "vid": "1491680793624449024",
+   "from": "CN",
+   "logistic": "CJPacket Ordinary E"
+  }
+ },
+ {
+  "id": "corner-scratching-post",
+  "cat": "furniture",
+  "hero": false,
+  "price": 68.9,
+  "isNew": false,
+  "images": [
+   "assets/p/1370016221034057728/2.webp",
+   "assets/p/1370016221034057728/3.webp",
+   "assets/p/1370016221034057728/5.webp"
+  ],
+  "en": {
+   "name": "Corner scratching post",
+   "short": "Solid wood and sisal, 45 cm",
+   "desc": "A solid-wood post faced with natural sisal that fits snugly around the corner of a wall or sofa, 45 cm tall. Scratching where they want to, in a piece that blends into the room."
+  },
+  "es": {
+   "name": "Rascador de esquina",
+   "short": "Madera maciza y sisal, 45 cm",
+   "desc": "Un poste de madera maciza revestido de sisal natural que se ajusta a la esquina de una pared o del sofá, de 45 cm de alto. Rascan donde les gusta, con una pieza que se integra en la casa."
+  },
+  "variants": [
+   {
+    "vid": "1370016222548201472",
+    "en": "White",
+    "es": "Blanco",
+    "price": 68.9,
+    "image": "assets/p/1370016221034057728/v-1370016222548201472.webp"
+   },
+   {
+    "vid": "1370016222590144512",
+    "en": "Natural wood",
+    "es": "Madera natural",
+    "price": 68.9,
+    "image": "assets/p/1370016221034057728/v-1370016222590144512.webp"
+   }
+  ],
+  "days": "10–20",
+  "link": "",
+  "cj": {
+   "pid": "1370016221034057728",
+   "vid": "1370016222548201472",
+   "from": "CN",
+   "logistic": "CJPacket Ordinary E"
+  }
+ },
+ {
+  "id": "woven-sisal-scratcher-bowl",
+  "cat": "furniture",
+  "hero": false,
+  "price": 23.9,
+  "isNew": false,
+  "images": [
+   "assets/p/1385178726668570624/3.webp"
+  ],
+  "en": {
+   "name": "Woven sisal scratcher bowl",
+   "short": "Hand-woven natural sisal",
+   "desc": "A round, low bowl woven from natural sisal. Cats scratch the rim and curl up inside, so it works as scratcher and bed in one simple, natural piece."
+  },
+  "es": {
+   "name": "Cuenco rascador de sisal",
+   "short": "Sisal natural tejido a mano",
+   "desc": "Un cuenco redondo y bajo tejido en sisal natural. Los gatos rascan el borde y se acurrucan dentro: rascador y cama en una sola pieza, sencilla y natural."
+  },
+  "variants": [],
+  "days": "10–20",
+  "link": "",
+  "cj": {
+   "pid": "1385178726668570624",
+   "vid": "1385410975884251136",
+   "from": "CN",
+   "logistic": "CJPacket Ordinary E"
+  }
+ },
+ {
+  "id": "wooden-scratcher-lounger",
+  "cat": "furniture",
+  "hero": false,
+  "price": 30.9,
+  "isNew": false,
+  "images": [
+   "assets/p/1606859683179016192/3.webp",
+   "assets/p/1606859683179016192/5.webp"
+  ],
+  "en": {
+   "name": "Wooden scratcher lounger",
+   "short": "Solid wood, three positions",
+   "desc": "A solid-wood frame holding a curved corrugated board that sets at three angles: low lounger, ramp or upright scratcher. About 55 × 32 cm; replacement boards are easy to fit."
+  },
+  "es": {
+   "name": "Tumbona rascador de madera",
+   "short": "Madera maciza, tres posiciones",
+   "desc": "Una estructura de madera maciza con una tabla curva de cartón ondulado que se coloca en tres ángulos: tumbona baja, rampa o rascador vertical. Unos 55 × 32 cm; la tabla se cambia fácilmente."
+  },
+  "variants": [],
+  "days": "10–20",
+  "link": "",
+  "cj": {
+   "pid": "1606859683179016192",
+   "vid": "1606859683271290880",
+   "from": "CN",
+   "logistic": "CJPacket Ordinary E"
+  }
+ },
+ {
+  "id": "wooden-window-lounger",
+  "cat": "furniture",
+  "hero": false,
+  "price": 35.9,
+  "isNew": false,
+  "images": [
+   "assets/p/1656918128917491712/2.webp",
+   "assets/p/1656918128917491712/1.webp",
+   "assets/p/1656918128917491712/4.webp"
+  ],
+  "en": {
+   "name": "Wooden window lounger",
+   "short": "Solid wood, removable sling",
+   "desc": "A solid-wood cat lounger with a removable fabric sling. It rests on a wide windowsill, a shelf or the floor, so your cat gets the sunniest spot in the house."
+  },
+  "es": {
+   "name": "Tumbona de madera para ventana",
+   "short": "Madera maciza, tela desmontable",
+   "desc": "Una tumbona de madera maciza para gatos con hamaca de tela desmontable. Se apoya en un alféizar ancho, una balda o el suelo, para que tu gato tenga el rincón más soleado de la casa."
+  },
+  "variants": [
+   {
+    "vid": "1656918128984600576",
+    "en": "Grey & blush",
+    "es": "Gris y rosa empolvado",
+    "price": 35.9,
+    "image": "assets/p/1656918128917491712/v-1656918128984600576.webp"
+   },
+   {
+    "vid": "1656918129039126528",
+    "en": "Grey & blue",
+    "es": "Gris y azul",
+    "price": 35.9,
+    "image": "assets/p/1656918128917491712/v-1656918129039126528.webp"
+   }
+  ],
+  "days": "10–20",
+  "link": "",
+  "cj": {
+   "pid": "1656918128917491712",
+   "vid": "1656918128984600576",
    "from": "CN",
    "logistic": "CJPacket Ordinary E"
   }
