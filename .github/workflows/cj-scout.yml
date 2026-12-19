@@ -7,6 +7,7 @@ on:
     paths:
       - data/scout_queries.json
       - scripts/cj_scout.py
+      - .github/workflows/cj-scout.yml
 
 permissions:
   contents: write
@@ -31,6 +32,7 @@ jobs:
       - run: |
           git config user.name "PawSplurge bot"
           git config user.email "bot@users.noreply.github.com"
+          git checkout -b scout-results
           for f in data/scout data/scout_log.txt; do [ -e "$f" ] && git add "$f"; done
           git commit -m "CJ scout results" || exit 0
-          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
+          git push --force origin scout-results
