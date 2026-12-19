@@ -11,6 +11,7 @@
   OK 1563081036366622720 CN $14.16 +46.61 Pet Tent Cat Litter Removable And Washable Striped Canvas Solid Wood
     1869652404112084992: no freight to ES
   MISS {'pid': '1869652404112084992'}
+  HTTP 429 /product/query: {"code":1600200,"result":false,"message":"Too Many Requests, QPS limit is 1 time/1second","data":null,"requestId":"9f842510c2f643a4bd22adc1222fdd73","pointsInfo":{"total":0,"usedToday":0,"remaining":0},"success":false}
     2030146008849870850: no freight to ES
   MISS {'pid': '2030146008849870850'}
   OK 1728227391421554688 CN $7.8 +12.18 Sisal Hemp Mat Cat Scratch Board Hanging On Wall
@@ -18,6 +19,9 @@
   OK 1385178726668570624 CN $2.04 +10.58 Cat Litter, Cat Scratcher, Cat Supplies, Claw Sharpener, Cat Claw Plat
   OK 1606859683179016192 CN $2.28 +9.9 Deformation Cat Bed Vertical Corrugated Paper Grinding Claw Toy Replac
   OK 1420647255421095936 CN $14.33 +18.06 Cat Tent Bed Frame, Dog Bed, Pet Bed, Cat Bed
+  HTTP 429 /product/query: {"code":1600200,"result":false,"message":"Too Many Requests, QPS limit is 1 time/1second","data":null,"requestId":"5b50474650d54e61a5371cc564af393e","pointsInfo":{"total":0,"usedToday":0,"remaining":0},"success":false}
+  HTTP 429 /product/query: {"code":1600200,"result":false,"message":"Too Many Requests, QPS limit is 1 time/1second","data":null,"requestId":"eb2a22e5fcef47f4b45297700ce36b12","pointsInfo":{"total":0,"usedToday":0,"remaining":0},"success":false}
+  HTTP 429 /product/query: {"code":1600200,"result":false,"message":"Too Many Requests, QPS limit is 1 time/1second","data":null,"requestId":"b33b72356c5246aa859d089e8bc4ec70","pointsInfo":{"total":0,"usedToday":0,"remaining":0},"success":false}
     1869666458830524416: no freight to ES
   MISS {'pid': '1869666458830524416'}
   OK 1656918128917491712 CN $5.79 +12.87 Cat Bed Hanging Bed Balcony Window Glass Wood
@@ -36,4 +40,3 @@
   OK 2406120257011628600 CN $14.79 +13.96 Cat Backpack Portable Pet Carrying Case
   OK 2411020309271602400 CN $18.08 +19.55 Car Central Dog Car Seat Bed Portable Dog Carrier For Small Dogs And C
 == gifts
-  OK 2501160807321627800 CN $8.46 +3.24 Christmas 925 Sterling Silver Cute Pet Paw Print Bell Pendant
