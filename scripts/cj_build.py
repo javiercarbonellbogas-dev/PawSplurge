@@ -10,7 +10,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import cj_catalog as c
 
 EU = ["DE", "FR", "ES", "IT", "PL", "CZ", "NL", "BE", "HU"]
-WANT = 15
+WANT = 30
 
 
 def build(token, pid, query, used, want_variant=None):
@@ -66,6 +66,26 @@ def build(token, pid, query, used, want_variant=None):
     }
 
 
+def variant_images(out):
+    """Download each variant's own photo to assets/p/<pid>/v-<vid>.webp (skips ones already there)."""
+    for lst in out["cats"].values():
+        for r in lst:
+            for v in r["variants"]:
+                u = v.get("image")
+                if not u:
+                    continue
+                if u.startswith("//"):
+                    u = "https:" + u
+                dest = os.path.join(c.ROOT, "assets", "p", r["pid"], f"v-{v['vid']}.webp")
+                if os.path.exists(dest):
+                    continue
+                try:
+                    os.makedirs(os.path.dirname(dest), exist_ok=True)
+                    c.download(u, dest)
+                except Exception as e:
+                    c.log(f"    variant image fail {r['pid']} {v['vid']}: {e}")
+
+
 def main():
     picks = json.load(open(os.path.join(c.ROOT, "data", "cj_picks.json")))
     key = os.environ.get("CJ_API_KEY", "").strip()
@@ -118,6 +138,7 @@ def main():
 if __name__ == "__main__":
     try:
         o = main()
+        variant_images(o)
         json.dump(o, open(os.path.join(c.ROOT, "data", "cj_catalog.json"), "w"), ensure_ascii=False, indent=1)
     except Exception:
         c.log(traceback.format_exc())

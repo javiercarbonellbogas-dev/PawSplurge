@@ -37,6 +37,7 @@ def price_of(cost_eur):
 # Per product (pid suffix): which CJ variants to offer and how to call them.
 # keep: substrings of the CJ variant key (others dropped); names: substring -> (en, es).
 VARIANTS = {
+    "908416": {"keep": ["Gray", "Coffee"], "names": {"Gray": ("Grey", "Gris"), "Coffee": ("Coffee", "Café")}},
     "435584": {"keep": ["Small jumping platform"]},
     "229504": {"keep": ["110cm finished"]},
     "602900": {"keep": ["5XL"], "names": {"Dark Gray": ("Dark grey", "Gris oscuro"), "Light Gray": ("Light grey", "Gris claro"), "Khaki": ("Khaki", "Caqui")}},
@@ -51,10 +52,10 @@ VARIANTS = {
     "601200": {"keep": ["Hair Removal Gloves-1"]},
     "558848": {"names": {"Sanhua": ("Calico", "Tricolor"), "Tabby": ("Tabby", "Atigrado"), "Cows": ("Cow", "Vaca"), "Cat": ("Cat", "Gato"), "Dog": ("Dog", "Perro")}},
     "005824": {"names": {"Coffee Puppy": ("Coffee puppy", "Cachorro café"), "Love Puppy": ("Heart puppy", "Cachorro corazón")}},
-    "46A51E": {"keep": ["Pink", "Matcha", "Coffee"], "names": {"Pink": ("Pink", "Rosa"), "Matcha": ("Matcha", "Matcha"), "Coffee": ("Coffee", "Café")}},
+    "46A51E": {"keep": ["Pink", "Coffee"], "names": {"Pink": ("Pink", "Rosa"), "Matcha": ("Matcha", "Matcha"), "Coffee": ("Coffee", "Café")}},
     "748160": {"names": {"A": ("Black cat", "Gato negro"), "B": ("Dinosaur", "Dinosaurio"), "C": ("Giraffe", "Jirafa")}},
     "121D04": {"names": {"Silver moon ash": ("Silver grey", "Gris plata"), "Blue": ("Blue", "Azul"), "Khaki": ("Khaki", "Caqui"), "Black": ("Black", "Negro"), "Pink": ("Pink", "Rosa")}},
-    "427776": {"names": {"Paw Print Blue": ("Blue paws", "Azul con huellas"), "Paw Print Red": ("Red paws", "Rojo con huellas"), "Beige Lambswool": ("Beige fleece", "Beige borreguito"), "Blue Rabbit": ("Blue", "Azul"), "Beige Rabbit": ("Beige", "Beige")}},
+    "427776": {"keep": ["Blue Rabbit", "Beige Rabbit"], "drop": ["Paw"], "names": {"Paw Print Blue": ("Blue paws", "Azul con huellas"), "Paw Print Red": ("Red paws", "Rojo con huellas"), "Beige Lambswool": ("Beige fleece", "Beige borreguito"), "Blue Rabbit": ("Blue", "Azul"), "Beige Rabbit": ("Beige", "Beige")}},
     "707904": {"names": {"1 Style": ("Style 1", "Modelo 1"), "2 Style": ("Style 2", "Modelo 2"), "3 Style": ("Style 3", "Modelo 3")}},
     "428608": {"names": {"1 Style": ("Style 1", "Modelo 1"), "2 Style": ("Style 2", "Modelo 2")}},
     "864384": {"names": {"Style A": ("Style A", "Modelo A"), "Style B": ("Style B", "Modelo B")}},
@@ -111,9 +112,14 @@ def days(aging):
 
 
 # Shown first in each category (and the first one is the category's cover photo).
-FEATURED = {"play": ["774528", "604300", "503744"], "home": ["125952", "627600", "298944"],
-            "furniture": ["382336", "602900", "612000"], "walk": ["602400", "271808", "5AE312"],
-            "gifts": ["603000", "230592", "558848"]}
+FEATURED = {"home": ["125952", "908416", "146240"],
+            "furniture": ["382336", "610500", "864384"], "walk": ["628600", "602400", "508992"],
+            "gifts": ["627800"]}
+
+# Hand-picked photos per product (file numbers in assets/p/<pid>/): only clean, on-brand shots.
+# Overrides the image order in store_copy.py.
+IMAGES = {"382336": [1, 2, 3, 4, 5], "5CAE33": [1, 2, 3], "864384": [1, 2, 4, 5], "378176": [2, 4], "520896": [2, 3, 4], "610500": [2, 3], "998464": [2, 3, 5], "427776": [1, 2, 4], "428608": [3, 2, 4, 5], "202816": [1, 2, 3, 4], "125952": [1, 5], "908416": [1, 4], "146240": [4, 5], "46A51E": [3, 4], "602400": [2, 3, 4], "508992": [2, 3], "628600": [3, 4, 5], "627800": [1, 2, 3, 4, 5]}
+
 HERO = "382336"
 
 
@@ -141,6 +147,8 @@ def main():
             if rule.get("keep"):
                 vs = [v for v in p["variants"] if any(k.lower() in label(v).lower() for k in rule["keep"])
                       and abs(v["price"] - v0["price"]) <= 0.15 * v0["price"]] or [v0]
+            if rule.get("drop"):
+                vs = [v for v in vs if not any(k.lower() in label(v).lower() for k in rule["drop"])] or [v0]
             variants, seen = [], set()
             for v in vs[:12]:
                 raw = label(v)
@@ -156,8 +164,11 @@ def main():
                     continue
                 seen.add(en.lower())
                 cost = (v["price"] + ship_usd) * USD_EUR
-                variants.append({"vid": v["vid"], "en": en, "es": es, "price": price_of(cost)})
+                vimg = f"assets/p/{p['pid']}/v-{v['vid']}.webp"
+                variants.append({"vid": v["vid"], "en": en, "es": es, "price": price_of(cost),
+                                 "image": vimg if os.path.exists(os.path.join(ROOT, vimg)) else ""})
             imgs = p["images"]
+            order = IMAGES.get(key, order)
             if order:
                 imgs = [f"assets/p/{p['pid']}/{i}.webp" for i in order if os.path.exists(os.path.join(ROOT, "assets", "p", p["pid"], f"{i}.webp"))]
             out.append({

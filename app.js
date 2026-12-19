@@ -5,9 +5,9 @@
       empty_cart: "Your bag is empty.", subtotal: "Subtotal", ship_note: "Shipping €4.90 to any EU country. VAT included.",
       checkout: "Checkout", soon: "Checkout opens very soon. Your bag will be saved here.", pay_error: "We couldn\u2019t start the payment. Please try again in a moment or write to us.",
       unavailable: "This product isn't available to buy yet.", add: "Add to bag", added: "Added ♡", new_: "New", sample: "Sample",
-      hero_eyebrow: "New season", hero_h: "Little luxuries for the ones who share your home", hero_p: "Thoughtfully designed things for every animal in the family, chosen one by one.", hero_cta: "Shop new arrivals",
-      cats_h: "Shop by category", cats_p: "Everything they love, beautifully made.", all_h: "All products", items: "items", none: "No products match your search.",
-      s1: "Tracked shipping", s1b: "€4.90 to any EU country", s2: "14-day returns", s2b: "Easy and free of hassle", s3: "Secure payment", s3b: "Card, Apple Pay, Google Pay", s4: "Picked with care", s4b: "Only things we'd give our own",
+      hero_eyebrow: "Furniture & objects for pets", hero_h: "Designed for your home. Loved by them.", hero_p: "Pet furniture and objects in natural materials, chosen one by one to sit beautifully in a well-kept home.", hero_cta: "Discover the collection",
+      cats_h: "Shop by category", cats_p: "Pieces that belong in a well-designed home.", all_h: "All products", items: "items", none: "No products match your search.",
+      s1: "Tracked shipping", s1b: "€4.90 to any EU country", s2: "14-day returns", s2b: "Easy and free of hassle", s3: "Secure payment", s3b: "Card, Apple Pay, Google Pay", s4: "Picked with care", s4b: "Only pieces we'd have at home",
       d_ship: "Shipping & returns", d_ship_t: "Made to order by our supplier and delivered in {d} business days, with tracking, for €4.90. You can return it within 14 days.", eta: "Delivery: {d} business days", option: "Option", from: "from", d_vat: "Price", d_vat_t: "VAT included. No surprises at checkout.",
       f_about: "PawSplurge is a small online boutique of well-designed things for every animal in the family, and the people who love them.", f_shop: "Shop", f_help: "Help", terms: "Terms of sale", returns: "Returns", privacy: "Privacy", contact: "Contact", qty: "Quantity", back: "Shop",
       thanks_h: "Thank you for your order ♡", thanks_p: "We\u2019ve received your payment. You\u2019ll get a confirmation email shortly, and another one with tracking when your order ships.", legal_h: "Legal information", legal_upd: "Last updated:", legal: "Legal notice" },
@@ -15,9 +15,9 @@
       empty_cart: "Tu cesta está vacía.", subtotal: "Subtotal", ship_note: "Envío 4,90 € a cualquier país de la UE. IVA incluido.",
       checkout: "Finalizar compra", soon: "El pago se abre muy pronto. Tu cesta se queda guardada aquí.", pay_error: "No hemos podido iniciar el pago. Inténtalo de nuevo en un momento o escríbenos.",
       unavailable: "Este producto aún no se puede comprar.", add: "Añadir a la cesta", added: "Añadido ♡", new_: "Novedad", sample: "Ejemplo",
-      hero_eyebrow: "Nueva temporada", hero_h: "Pequeños lujos para quienes comparten tu casa", hero_p: "Cosas bonitas y bien pensadas para cualquier animal de la familia, elegidas una a una.", hero_cta: "Ver novedades",
-      cats_h: "Compra por categoría", cats_p: "Todo lo que les gusta, bien hecho.", all_h: "Todos los productos", items: "productos", none: "Ningún producto coincide con tu búsqueda.",
-      s1: "Envío con seguimiento", s1b: "4,90 € a cualquier país de la UE", s2: "Devolución en 14 días", s2b: "Fácil y sin complicaciones", s3: "Pago seguro", s3b: "Tarjeta, Apple Pay, Google Pay", s4: "Elegido con mimo", s4b: "Solo lo que regalaríamos a los nuestros",
+      hero_eyebrow: "Muebles y objetos para mascotas", hero_h: "Pensado para tu casa. Querido por ellos.", hero_p: "Muebles y objetos para mascotas en materiales naturales, elegidos uno a uno para lucir en una casa cuidada.", hero_cta: "Descubrir la colección",
+      cats_h: "Compra por categoría", cats_p: "Piezas que encajan en una casa bien diseñada.", all_h: "Todos los productos", items: "productos", none: "Ningún producto coincide con tu búsqueda.",
+      s1: "Envío con seguimiento", s1b: "4,90 € a cualquier país de la UE", s2: "Devolución en 14 días", s2b: "Fácil y sin complicaciones", s3: "Pago seguro", s3b: "Tarjeta, Apple Pay, Google Pay", s4: "Elegido con mimo", s4b: "Solo piezas que tendríamos en casa",
       d_ship: "Envío y devoluciones", d_ship_t: "Lo prepara nuestro proveedor y llega en {d} días hábiles, con seguimiento, por 4,90 €. Puedes devolverlo en 14 días.", eta: "Entrega: {d} días hábiles", option: "Opción", from: "desde", d_vat: "Precio", d_vat_t: "IVA incluido. Sin sorpresas al pagar.",
       f_about: "PawSplurge es una pequeña boutique online de cosas bien diseñadas para todos los animales de la casa y las personas que los quieren.", f_shop: "Tienda", f_help: "Ayuda", terms: "Condiciones de venta", returns: "Devoluciones", privacy: "Privacidad", contact: "Contacto", qty: "Cantidad", back: "Tienda",
       thanks_h: "Gracias por tu pedido ♡", thanks_p: "Hemos recibido tu pago. En breve te llegará un email de confirmación y otro con el seguimiento cuando salga tu pedido.", legal_h: "Información legal", legal_upd: "Última actualización:", legal: "Aviso legal" }
@@ -35,6 +35,7 @@
   var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
   var eur = function (n) { return new Intl.NumberFormat(L === "es" ? "es-ES" : "en-IE", { style: "currency", currency: "EUR" }).format(n); };
   var byId = function (id) { return PS_PRODUCTS.filter(function (p) { return p.id === id; })[0]; };
+  PS_CATS = PS_CATS.filter(function (c) { return PS_PRODUCTS.some(function (p) { return p.cat === c.id; }); });
   var catName = function (id) { var c = PS_CATS.filter(function (c) { return c.id === id; })[0]; return c ? c[L] : ""; };
   var pic = function (p, i) {
     var src = p.images && p.images[i || 0];
@@ -139,7 +140,7 @@
       '<h1>' + esc(d.name) + '</h1><div class="price" id="price">' + eur(p.price) + '</div><p class="desc">' + esc(d.desc) + '</p>' +
       (p.variants && p.variants.length ? '<div class="opts"><label for="opt">' + t("option") + '</label><select id="opt">' + p.variants.map(function (v) { return '<option value="' + esc(v.vid) + '">' + esc(v[L]) + (hasRange(p) ? ' — ' + eur(v.price) : '') + '</option>'; }).join("") + '</select></div>' : '') +
       (p.days ? '<p class="eta">' + t("eta").replace("{d}", p.days) + '</p>' : '') +
-      (p.sample ? '<p class="note" style="color:#b5838d">' + t("sample") + '</p>' : '') +
+      (p.sample ? '<p class="note" style="color:var(--rose)">' + t("sample") + '</p>' : '') +
       '<div><span class="qty"><button type="button" id="minus">−</button><input id="q" value="1" inputmode="numeric" aria-label="' + t("qty") + '"><button type="button" id="plus">+</button></span><button class="btn add" id="add" type="button">' + t("add") + '</button></div>' +
       '<div class="details"><details open><summary>' + t("d_ship") + '</summary><p>' + t("d_ship_t").replace("{d}", p.days || "7–20") + '</p></details><details><summary>' + t("d_vat") + '</summary><p>' + t("d_vat_t") + '</p></details></div>' +
       '</div></div></div>';
@@ -147,7 +148,15 @@
     document.getElementById("minus").onclick = function () { qi.value = Math.max(1, (+qi.value || 1) - 1); };
     document.getElementById("plus").onclick = function () { qi.value = Math.min(10, (+qi.value || 1) + 1); };
     var opt = document.getElementById("opt");
-    if (opt) opt.onchange = function () { document.getElementById("price").textContent = eur(priceOf(p, opt.value)); };
+    var showVariant = function () {
+      var v = variantOf(p, opt.value);
+      document.getElementById("price").textContent = eur(priceOf(p, opt.value));
+      if (v && v.image) {
+        document.getElementById("main").innerHTML = '<img class="img" src="' + esc(v.image) + '" alt="' + esc(d.name + " · " + v[L]) + '">';
+        root.querySelectorAll(".thumbs button").forEach(function (x) { x.classList.remove("on"); });
+      }
+    };
+    if (opt) opt.onchange = showVariant;
     document.getElementById("add").onclick = function () { addToCart(p.id, Math.max(1, Math.min(10, +qi.value || 1)), opt ? opt.value : ""); this.textContent = t("added"); };
     root.querySelectorAll(".thumbs button").forEach(function (b) { b.onclick = function () {
       root.querySelectorAll(".thumbs button").forEach(function (x) { x.classList.remove("on"); }); b.classList.add("on");
