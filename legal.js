@@ -4,7 +4,7 @@ window.PS_LEGAL = {
   business: {
     owner: "Francisco Javier Carbonell Bogas",
     nif: "51257281X",
-    address: "Calle Manuel Antón 21 [PENDIENTE: código postal y ciudad]",
+    address: "Calle Manuel Antón 21, 03004 Alicante (España)",
     email: "info@pawsplurge.com",
     registry: "",
     returns_address: "[PENDIENTE: dirección para devoluciones]"
