@@ -32,7 +32,7 @@ jobs:
       - run: |
           git config user.name "PawSplurge bot"
           git config user.email "bot@users.noreply.github.com"
-          git checkout -b scout-results
+          git checkout -b scout-${{ github.run_number }}
           for f in data/scout data/scout_log.txt; do [ -e "$f" ] && git add "$f"; done
           git commit -m "CJ scout results" || exit 0
-          git push --force origin scout-results
+          git push --force origin scout-${{ github.run_number }}
