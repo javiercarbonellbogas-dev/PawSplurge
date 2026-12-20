@@ -42,6 +42,13 @@ def main():
                 save(u if u.startswith("http") else "https:" + u, dest); files.append(f"{i:02d}.jpg")
             except Exception as e:
                 c.log(f"{pid} img {i}: {e}")
+        for v in d.get("variants") or []:
+            u = v.get("variantImage")
+            if u:
+                try:
+                    save(u if u.startswith("http") else "https:" + u, os.path.join(folder, f"v-{v.get('vid')}.jpg"))
+                except Exception as e:
+                    c.log(f"{pid} variant img {v.get('vid')}: {e}")
         vars_ = [{k: v.get(k) for k in ("vid", "variantKey", "variantSellPrice", "variantLength", "variantWidth", "variantHeight", "variantStandard", "variantWeight", "variantVolume")} for v in d.get("variants") or []]
         if pid in freight_pids:
             for v in vars_:
