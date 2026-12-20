@@ -1,7 +1,7 @@
 /* PawSplurge storefront: header, footer, i18n, catalogue, search, product page and cart. */
 (function () {
   var T = {
-    en: { announce: "14-day returns · Free shipping to all of Europe", nav_all: "Shop all", search: "Search", cart: "Your bag",
+    en: { dims: "Dimensions", announce: "14-day returns · Free shipping to all of Europe", nav_all: "Shop all", search: "Search", cart: "Your bag",
       empty_cart: "Your bag is empty.", subtotal: "Subtotal", ship_note: "Free shipping to any EU country. VAT included.",
       checkout: "Checkout", soon: "Checkout opens very soon. Your bag will be saved here.", pay_error: "We couldn\u2019t start the payment. Please try again in a moment or write to us.",
       unavailable: "This product isn't available to buy yet.", add: "Add to bag", added: "Added ♡", new_: "New", sample: "Sample",
@@ -11,7 +11,7 @@
       d_ship: "Shipping & returns", d_ship_t: "Made to order by our supplier and delivered in {d} business days, with free tracked shipping. You can return it within 14 days.", eta: "Delivery: {d} business days", option: "Option", from: "from", d_vat: "Price", d_vat_t: "VAT included. No surprises at checkout.",
       f_about: "PawSplurge is a small online boutique of well-designed things for every animal in the family, and the people who love them.", f_shop: "Shop", f_help: "Help", terms: "Terms of sale", returns: "Returns", privacy: "Privacy", contact: "Contact", qty: "Quantity", back: "Shop",
       thanks_h: "Thank you for your order ♡", thanks_p: "We\u2019ve received your payment. You\u2019ll get a confirmation email shortly, and another one with tracking when your order ships.", legal_h: "Legal information", legal_upd: "Last updated:", legal: "Legal notice" },
-    es: { announce: "Devoluciones en 14 días · Envío gratis a toda Europa", nav_all: "Ver todo", search: "Buscar", cart: "Tu cesta",
+    es: { dims: "Medidas", announce: "Devoluciones en 14 días · Envío gratis a toda Europa", nav_all: "Ver todo", search: "Buscar", cart: "Tu cesta",
       empty_cart: "Tu cesta está vacía.", subtotal: "Subtotal", ship_note: "Envío gratis a cualquier país de la UE. IVA incluido.",
       checkout: "Finalizar compra", soon: "El pago se abre muy pronto. Tu cesta se queda guardada aquí.", pay_error: "No hemos podido iniciar el pago. Inténtalo de nuevo en un momento o escríbenos.",
       unavailable: "Este producto aún no se puede comprar.", add: "Añadir a la cesta", added: "Añadido ♡", new_: "Novedad", sample: "Ejemplo",
@@ -21,7 +21,7 @@
       d_ship: "Envío y devoluciones", d_ship_t: "Lo prepara nuestro proveedor y llega en {d} días hábiles, con envío gratis y seguimiento. Puedes devolverlo en 14 días.", eta: "Entrega: {d} días hábiles", option: "Opción", from: "desde", d_vat: "Precio", d_vat_t: "IVA incluido. Sin sorpresas al pagar.",
       f_about: "PawSplurge es una pequeña boutique online de cosas bien diseñadas para todos los animales de la casa y las personas que los quieren.", f_shop: "Tienda", f_help: "Ayuda", terms: "Condiciones de venta", returns: "Devoluciones", privacy: "Privacidad", contact: "Contacto", qty: "Cantidad", back: "Tienda",
       thanks_h: "Gracias por tu pedido ♡", thanks_p: "Hemos recibido tu pago. En breve te llegará un email de confirmación y otro con el seguimiento cuando salga tu pedido.", legal_h: "Información legal", legal_upd: "Última actualización:", legal: "Aviso legal" },
-    fr: { announce: "Retours sous 14 jours · Livraison gratuite dans toute l'Europe", nav_all: "Tout voir", search: "Rechercher", cart: "Votre panier",
+    fr: { dims: "Dimensions", announce: "Retours sous 14 jours · Livraison gratuite dans toute l'Europe", nav_all: "Tout voir", search: "Rechercher", cart: "Votre panier",
       empty_cart: "Votre panier est vide.", subtotal: "Sous-total", ship_note: "Livraison gratuite vers tout pays de l'UE. TVA incluse.",
       checkout: "Passer commande", soon: "Le paiement ouvre très bientôt. Votre panier reste enregistré ici.", pay_error: "Nous n'avons pas pu lancer le paiement. Réessayez dans un instant ou écrivez-nous.",
       unavailable: "Ce produit n'est pas encore disponible à l'achat.", add: "Ajouter au panier", added: "Ajouté ♡", new_: "Nouveau", sample: "Exemple",
@@ -31,7 +31,7 @@
       d_ship: "Livraison et retours", d_ship_t: "Préparé par notre fournisseur et livré en {d} jours ouvrés, avec livraison suivie gratuite. Vous pouvez le retourner sous 14 jours.", eta: "Livraison : {d} jours ouvrés", option: "Option", from: "à partir de", d_vat: "Prix", d_vat_t: "TVA incluse. Aucune surprise au paiement.",
       f_about: "PawSplurge est une petite boutique en ligne d'objets bien pensés pour tous les animaux de la famille, et pour ceux qui les aiment.", f_shop: "Boutique", f_help: "Aide", terms: "Conditions de vente", returns: "Retours", privacy: "Confidentialité", contact: "Contact", qty: "Quantité", back: "Boutique",
       thanks_h: "Merci pour votre commande ♡", thanks_p: "Nous avons bien reçu votre paiement. Vous recevrez bientôt un e-mail de confirmation, puis un autre avec le suivi à l'expédition.", legal_h: "Informations légales", legal_upd: "Dernière mise à jour :", legal: "Mentions légales" },
-    de: { announce: "14 Tage Rückgabe · Kostenloser Versand in ganz Europa", nav_all: "Alle ansehen", search: "Suchen", cart: "Ihr Warenkorb",
+    de: { dims: "Maße", announce: "14 Tage Rückgabe · Kostenloser Versand in ganz Europa", nav_all: "Alle ansehen", search: "Suchen", cart: "Ihr Warenkorb",
       empty_cart: "Ihr Warenkorb ist leer.", subtotal: "Zwischensumme", ship_note: "Kostenloser Versand in jedes EU-Land. Inkl. MwSt.",
       checkout: "Zur Kasse", soon: "Die Kasse öffnet in Kürze. Ihr Warenkorb bleibt hier gespeichert.", pay_error: "Die Zahlung konnte nicht gestartet werden. Bitte versuchen Sie es gleich noch einmal oder schreiben Sie uns.",
       unavailable: "Dieses Produkt ist noch nicht erhältlich.", add: "In den Warenkorb", added: "Hinzugefügt ♡", new_: "Neu", sample: "Beispiel",
@@ -41,7 +41,7 @@
       d_ship: "Versand und Rückgabe", d_ship_t: "Von unserem Lieferanten vorbereitet und in {d} Werktagen kostenlos mit Sendungsverfolgung geliefert. Rückgabe innerhalb von 14 Tagen möglich.", eta: "Lieferung: {d} Werktage", option: "Option", from: "ab", d_vat: "Preis", d_vat_t: "Inkl. MwSt. Keine Überraschungen an der Kasse.",
       f_about: "PawSplurge ist eine kleine Online-Boutique mit gut gestalteten Dingen für alle Tiere der Familie und die Menschen, die sie lieben.", f_shop: "Shop", f_help: "Hilfe", terms: "AGB", returns: "Rückgabe", privacy: "Datenschutz", contact: "Kontakt", qty: "Menge", back: "Shop",
       thanks_h: "Danke für Ihre Bestellung ♡", thanks_p: "Wir haben Ihre Zahlung erhalten. Sie bekommen in Kürze eine Bestätigung per E-Mail und eine weitere mit der Sendungsverfolgung, sobald Ihre Bestellung versandt wird.", legal_h: "Rechtliche Informationen", legal_upd: "Zuletzt aktualisiert:", legal: "Impressum" },
-    it: { announce: "Reso entro 14 giorni · Spedizione gratuita in tutta Europa", nav_all: "Vedi tutto", search: "Cerca", cart: "Il tuo carrello",
+    it: { dims: "Misure", announce: "Reso entro 14 giorni · Spedizione gratuita in tutta Europa", nav_all: "Vedi tutto", search: "Cerca", cart: "Il tuo carrello",
       empty_cart: "Il tuo carrello è vuoto.", subtotal: "Subtotale", ship_note: "Spedizione gratuita in qualsiasi paese UE. IVA inclusa.",
       checkout: "Vai al pagamento", soon: "Il pagamento apre molto presto. Il carrello resta salvato qui.", pay_error: "Non siamo riusciti ad avviare il pagamento. Riprova tra un momento o scrivici.",
       unavailable: "Questo prodotto non è ancora acquistabile.", add: "Aggiungi al carrello", added: "Aggiunto ♡", new_: "Novità", sample: "Esempio",
@@ -139,9 +139,14 @@
       .catch(function () { err.textContent = t("pay_error"); err.hidden = false; b.disabled = false; b.style.opacity = ""; });
   }
 
+  function sizeOf(p, vid) {
+    var v = vid ? variantOf(p, vid) : null;
+    var s = (v && v.size) || p.size;
+    return s ? (typeof s === "string" ? s : (s[L] || s.en)) : "";
+  }
   function card(p) {
     return '<a class="prod" href="product.html?id=' + p.id + '"><div class="box">' + pic(p) + (p.isNew ? '<span class="badge">' + t("new_") + '</span>' : '') + '</div>' +
-      '<h3>' + esc(p[L].name) + '</h3><div class="meta">' + esc(p[L].short) + (p.sample ? ' · ' + t("sample") : '') + '</div><div class="price">' + (hasRange(p) ? t("from") + ' ' : '') + eur(p.price) + '</div></a>';
+      '<h3>' + esc(p[L].name) + '</h3><div class="meta">' + esc(p[L].short) + (p.sample ? ' · ' + t("sample") : '') + '</div>' + (p.size ? '<div class="meta dims">' + esc(sizeOf(p)) + '</div>' : '') + '<div class="price">' + (hasRange(p) ? t("from") + ' ' : '') + eur(p.price) + '</div></a>';
   }
 
   function homePage(root) {
@@ -174,6 +179,7 @@
       '<div><div class="crumbs"><a href="index.html#shop">' + t("back") + '</a> / <a href="index.html?cat=' + p.cat + '#shop">' + esc(catName(p.cat)) + '</a></div>' +
       '<h1>' + esc(d.name) + '</h1><div class="price" id="price">' + eur(p.price) + '</div><p class="desc">' + esc(d.desc) + '</p>' +
       (p.variants && p.variants.length ? '<div class="opts"><label for="opt">' + t("option") + '</label><select id="opt">' + p.variants.map(function (v) { return '<option value="' + esc(v.vid) + '">' + esc(v[L]) + (hasRange(p) ? ' — ' + eur(v.price) : '') + '</option>'; }).join("") + '</select></div>' : '') +
+      '<p class="eta dims" id="dims"' + (sizeOf(p, p.variants && p.variants[0] && p.variants[0].vid) ? '' : ' hidden') + '><b>' + t("dims") + ':</b> <span>' + esc(sizeOf(p, p.variants && p.variants[0] && p.variants[0].vid)) + '</span></p>' +
       (p.days ? '<p class="eta">' + t("eta").replace("{d}", p.days) + '</p>' : '') +
       (p.sample ? '<p class="note" style="color:var(--rose)">' + t("sample") + '</p>' : '') +
       '<div><span class="qty"><button type="button" id="minus">−</button><input id="q" value="1" inputmode="numeric" aria-label="' + t("qty") + '"><button type="button" id="plus">+</button></span><button class="btn add" id="add" type="button">' + t("add") + '</button></div>' +
@@ -186,6 +192,8 @@
     var showVariant = function () {
       var v = variantOf(p, opt.value);
       document.getElementById("price").textContent = eur(priceOf(p, opt.value));
+      var dz = sizeOf(p, opt.value), de = document.getElementById("dims");
+      de.hidden = !dz; de.querySelector("span").textContent = dz;
       if (v && v.image) {
         document.getElementById("main").innerHTML = '<img class="img" src="' + esc(v.image) + '" alt="' + esc(d.name + " · " + v[L]) + '">';
         root.querySelectorAll(".thumbs button").forEach(function (x) { x.classList.remove("on"); });
