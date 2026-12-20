@@ -1,0 +1,137 @@
+{
+ "1617790452378382336": {
+  "name": "Pet Bed Handmade Rattan Woven Pet Bed Sofa For Dogs",
+  "packing": "[\"Plastic bags\"]",
+  "gallery": 7,
+  "files": [
+   "00.jpg",
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg",
+   "07.jpg",
+   "08.jpg",
+   "09.jpg",
+   "10.jpg",
+   "11.jpg",
+   "12.jpg"
+  ],
+  "variants": [
+   {
+    "vid": "1617790452449685504",
+    "variantKey": "Trumpet",
+    "variantSellPrice": 58.07,
+    "variantLength": 840,
+    "variantWidth": 480,
+    "variantHeight": 420,
+    "variantStandard": "long=840,width=480,height=420",
+    "variantWeight": 6020.0,
+    "variantVolume": 169344000,
+    "freight_to_es": [
+     {
+      "name": "CJPacket Sensitive Oversize Line",
+      "price": 186.68,
+      "aging": "8-16"
+     },
+     {
+      "name": "CJPacket Ordinary E",
+      "price": 224.74,
+      "aging": "7-15"
+     },
+     {
+      "name": "CJPacket Ordinary",
+      "price": 235.01,
+      "aging": "4-8"
+     }
+    ]
+   },
+   {
+    "vid": "1617790452449685505",
+    "variantKey": "Large size",
+    "variantSellPrice": 72.59,
+    "variantLength": 1150,
+    "variantWidth": 600,
+    "variantHeight": 470,
+    "variantStandard": "long=1150,width=600,height=470",
+    "variantWeight": 7020.0,
+    "variantVolume": 324300000,
+    "freight_to_es": [
+     {
+      "name": "CJPacket Sensitive Oversize Line",
+      "price": 344.75,
+      "aging": "8-16"
+     },
+     {
+      "name": "CJPacket Ordinary E",
+      "price": 427.17,
+      "aging": "7-15"
+     },
+     {
+      "name": "CJPacket Ordinary",
+      "price": 446.96,
+      "aging": "4-8"
+     }
+    ]
+   },
+   {
+    "vid": "1617790452453879808",
+    "variantKey": "Circle",
+    "variantSellPrice": 61.29,
+    "variantLength": 750,
+    "variantWidth": 560,
+    "variantHeight": 410,
+    "variantStandard": "long=750,width=560,height=410",
+    "variantWeight": 6020.0,
+    "variantVolume": 172200000,
+    "freight_to_es": [
+     {
+      "name": "CJPacket Sensitive Oversize Line",
+      "price": 189.58,
+      "aging": "8-16"
+     },
+     {
+      "name": "CJPacket Ordinary E",
+      "price": 228.46,
+      "aging": "7-15"
+     },
+     {
+      "name": "CJPacket Ordinary",
+      "price": 238.91,
+      "aging": "4-8"
+     }
+    ]
+   },
+   {
+    "vid": "1617790452453879809",
+    "variantKey": "Square",
+    "variantSellPrice": 56.45,
+    "variantLength": 750,
+    "variantWidth": 560,
+    "variantHeight": 410,
+    "variantStandard": "long=750,width=560,height=410",
+    "variantWeight": 6020.0,
+    "variantVolume": 172200000,
+    "freight_to_es": [
+     {
+      "name": "CJPacket Sensitive Oversize Line",
+      "price": 189.58,
+      "aging": "8-16"
+     },
+     {
+      "name": "CJPacket Ordinary E",
+      "price": 228.46,
+      "aging": "7-15"
+     },
+     {
+      "name": "CJPacket Ordinary",
+      "price": 238.91,
+      "aging": "4-8"
+     }
+    ]
+   }
+  ],
+  "description": "Product information: \n Material: rattan\nProduct category: Pet nest\n Product Size: \n Small pet bed: length 79 * depth 43 * height 37cm;\nLarge pet bed: length 110 * depth 55 * height 42cm;\nRound pet bed 70 * 60 * 30cm;\nSquare pet bed 70 * 51 * 36cm\n Packing list: \n Pet bed ×1"
+ }
+}
