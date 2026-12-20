@@ -33,6 +33,7 @@ LOOKBACK_DAYS = 7
 STORE_TAG = "pawsplurge"
 DEFAULT_LOGISTIC = os.environ.get("CJ_DEFAULT_LOGISTIC", "CJPacket Ordinary")
 DEFAULT_FROM = os.environ.get("CJ_DEFAULT_FROM", "CN")
+IOSS_LIMIT_CENTS = 15000
 PAY_WITH_BALANCE = os.environ.get("CJ_PAY_WITH_BALANCE", "").lower() == "true"
 
 
@@ -145,6 +146,10 @@ def build_order(session, items):
         "logisticName": logistics.pop(),
         "fromCountryCode": from_codes.pop(),
         "payType": 2 if PAY_WITH_BALANCE else 3,
+        # EU import VAT: CJ's IOSS covers parcels up to EUR 150, so the customer pays nothing on delivery.
+        # Above that IOSS cannot be used (EU rule) and the parcel goes without it.
+        **({"iossType": 3, "iossNumber": "CJ-IOSS"} if (session.get("amount_total") or 0) <= IOSS_LIMIT_CENTS
+           else {"iossType": 1}),
         "remark": "PawSplurge",
         "products": products,
     }
