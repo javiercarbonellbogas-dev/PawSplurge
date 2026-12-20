@@ -146,7 +146,7 @@
   }
   function card(p) {
     return '<a class="prod" href="product.html?id=' + p.id + '"><div class="box">' + pic(p) + (p.isNew ? '<span class="badge">' + t("new_") + '</span>' : '') + '</div>' +
-      '<h3>' + esc(p[L].name) + '</h3><div class="meta">' + esc(p[L].short) + (p.sample ? ' · ' + t("sample") : '') + '</div>' + (p.size ? '<div class="meta dims">' + esc(sizeOf(p)) + '</div>' : '') + '<div class="price">' + (hasRange(p) ? t("from") + ' ' : '') + eur(p.price) + '</div></a>';
+      '<h3>' + esc(p[L].name) + '</h3><div class="meta">' + esc(p[L].short) + (p.sample ? ' · ' + t("sample") : '') + '</div><div class="price">' + (hasRange(p) ? t("from") + ' ' : '') + eur(p.price) + '</div></a>';
   }
 
   function homePage(root) {
