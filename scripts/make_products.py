@@ -47,14 +47,87 @@ def price_of(cost_eur):
     return math.ceil(p + 0.1) - 0.10 + 5
 
 
+# Real measurements (from CJ size charts and product photos). A string is used as is in every
+# language (decimal point becomes a comma outside English); a dict gives one text per language.
+# "v" maps a variant-label substring to its own measurement.
+def _w(en, es, fr, de, it):
+    return {"en": en, "es": es, "fr": fr, "de": de, "it": it}
+
+
+DIMS = {
+    "125952": {"all": "50 × 50 × 23 / 60 × 60 × 27 cm", "v": {"60x60x27": "60 × 60 × 27 cm", "50x50x23": "50 × 50 × 23 cm"}},
+    "613300": "Ø 15.5 × 5.8 cm · 700 ml",
+    "908416": {"all": "Ø 40 / 50 / 60 cm", "v": {"40cm": "Ø 40 cm", "50cm": "Ø 50 cm", "60cm": "Ø 60 cm"}},
+    "46A51E": _w("126 cm long · bed 55 cm wide · 27 cm high", "126 cm de largo · cama de 55 cm de ancho · 27 cm de alto",
+                 "126 cm de long · lit de 55 cm de large · 27 cm de haut", "126 cm lang · Bett 55 cm breit · 27 cm hoch",
+                 "126 cm di lunghezza · letto largo 55 cm · alto 27 cm"),
+    "257089": {"all": "68 × 52 × 40 / 82 × 63 × 41 / 114 × 88 × 52 cm",
+               "v": {"White-S": "68 × 52 × 40 cm", "White-M": "82 × 63 × 41 cm", "White-L": "114 × 88 × 52 cm"}},
+    "368960": {"all": "45 × 30 → 80 × 60 cm", "v": {"-S": "45 × 30 × 6 cm", "-M": "55 × 40 × 7 cm", "-L": "65 × 50 × 8 cm", "-XL": "80 × 60 × 9 cm"}},
+    "382336": "79 × 43 × 37 cm",
+    "622720": "60 × 55 × 63 cm",
+    "610500": "Ø 40 × 42.5 cm",
+    "095936": "55 × 52.5 × 72 cm",
+    "864384": _w("255–265 cm high · base 40 × 40 cm", "255–265 cm de alto · base de 40 × 40 cm", "255–265 cm de haut · base 40 × 40 cm",
+                 "255–265 cm hoch · Sockel 40 × 40 cm", "alta 255–265 cm · base 40 × 40 cm"),
+    "554688": "45 × 16 cm",
+    "5CAE33": _w("90 cm long", "90 cm de largo", "90 cm de long", "90 cm lang", "90 cm di lunghezza"),
+    "378176": _w("Bed 56.5 × 30 cm", "Cama de 56,5 × 30 cm", "Couchage 56,5 × 30 cm", "Liegefläche 56,5 × 30 cm", "Seduta 56,5 × 30 cm"),
+    "520896": "Ø 40 × 22 cm",
+    "998464": _w("85 cm high · Ø 30 cm", "85 cm de alto · Ø 30 cm", "85 cm de haut · Ø 30 cm", "85 cm hoch · Ø 30 cm", "alta 85 cm · Ø 30 cm"),
+    "427776": "68 × 35 × 33 cm",
+    "057728": _w("45 cm high", "45 cm de alto", "45 cm de haut", "45 cm hoch", "alto 45 cm"),
+    "570624": "Ø 50 cm",
+    "016192": "55 × 32.5 × 13 cm",
+    "491712": "47 × 38 × 21 cm",
+    "601700": "62 × 38 cm",
+    "576896": "52 × 47 × 50 cm",
+    "602400": "45 × 26 × 23 cm",
+    "226816": {"all": _w("Neck 26.5–55 cm", "Cuello 26,5–55 cm", "Cou 26,5–55 cm", "Hals 26,5–55 cm", "Collo 26,5–55 cm"),
+               "v": {"-S": _w("Neck 26.5–36 cm", "Cuello 26,5–36 cm", "Cou 26,5–36 cm", "Hals 26,5–36 cm", "Collo 26,5–36 cm"),
+                     "-M": _w("Neck 31–45 cm", "Cuello 31–45 cm", "Cou 31–45 cm", "Hals 31–45 cm", "Collo 31–45 cm"),
+                     "-L": _w("Neck 41.5–55 cm", "Cuello 41,5–55 cm", "Cou 41,5–55 cm", "Hals 41,5–55 cm", "Collo 41,5–55 cm")}},
+    "157824": {"all": _w("Chest 22–90 cm", "Pecho 22–90 cm", "Poitrail 22–90 cm", "Brust 22–90 cm", "Torace 22–90 cm"),
+               "v": {"Strap-S": _w("Neck 19–29 cm · chest 22–35 cm", "Cuello 19–29 cm · pecho 22–35 cm", "Cou 19–29 cm · poitrail 22–35 cm", "Hals 19–29 cm · Brust 22–35 cm", "Collo 19–29 cm · torace 22–35 cm"),
+                     "Strap-M": _w("Neck 27–41 cm · chest 31–59 cm", "Cuello 27–41 cm · pecho 31–59 cm", "Cou 27–41 cm · poitrail 31–59 cm", "Hals 27–41 cm · Brust 31–59 cm", "Collo 27–41 cm · torace 31–59 cm"),
+                     "Strap-L": _w("Neck 35–55 cm · chest 40–75 cm", "Cuello 35–55 cm · pecho 40–75 cm", "Cou 35–55 cm · poitrail 40–75 cm", "Hals 35–55 cm · Brust 40–75 cm", "Collo 35–55 cm · torace 40–75 cm"),
+                     "Strap-XL": _w("Neck 42–70 cm · chest 49–90 cm", "Cuello 42–70 cm · pecho 49–90 cm", "Cou 42–70 cm · poitrail 49–90 cm", "Hals 42–70 cm · Brust 49–90 cm", "Collo 42–70 cm · torace 49–90 cm")}},
+    "604000": _w("Open 21 × 23.5 cm · folded 6.7 × 10 cm", "Abierta 21 × 23,5 cm · plegada 6,7 × 10 cm", "Ouverte 21 × 23,5 cm · pliée 6,7 × 10 cm",
+                 "Offen 21 × 23,5 cm · gefaltet 6,7 × 10 cm", "Aperto 21 × 23,5 cm · chiuso 6,7 × 10 cm"),
+}
+# Pieces we can't confirm the size of: kept out of the shop until the supplier gives measurements.
+VFREIGHT = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "variant_freight.json")))
+HIDE = {"202816", "452096", "899136", "628600"}
+
+
+def _loc(x):
+    if isinstance(x, dict):
+        return x
+    return {lg: (x if lg == "en" else x.replace(".", ",")) for lg in ("en", "es", "fr", "de", "it")}
+
+
+def dims_of(key, label=None):
+    d = DIMS.get(key)
+    if d is None:
+        return None
+    if isinstance(d, dict) and "v" in d:
+        if label is None:
+            return _loc(d["all"])
+        for sub, val in d["v"].items():
+            if sub.lower() in label.lower() or (sub.startswith("-") and label.lower().endswith(sub.lower())):
+                return _loc(val)
+        return None
+    return _loc(d) if label is None else None
+
+
 # Per product (pid suffix): which CJ variants to offer and how to call them.
 # keep: substrings of the CJ variant key (others dropped); names: substring -> (en, es).
 VARIANTS = {
     "226816": {"sort": ["Black-S", "Black-M", "Black-L", "Orange-S", "Orange-M", "Orange-L", "Army Green-S", "Army Green-M", "Army Green-L"], "base": "Black-M", "keep": ["Black-", "Army Green-", "Orange-"], "vfile": {"Black": 3, "Army Green": 1, "Orange": 2}, "names": {"Black-S": ("Black · S", "Negro · S"), "Black-M": ("Black · M", "Negro · M"), "Black-L": ("Black · L", "Negro · L"), "Army Green-S": ("Olive · S", "Oliva · S"), "Army Green-M": ("Olive · M", "Oliva · M"), "Army Green-L": ("Olive · L", "Oliva · L"), "Orange-S": ("Cognac · S", "Coñac · S"), "Orange-M": ("Cognac · M", "Coñac · M"), "Orange-L": ("Cognac · L", "Coñac · L")}},
     "157824": {"base": "Strap-M", "keep": ["Strap-"], "noimg": ["Strap"], "names": {"Strap-S": ("S", "S"), "Strap-M": ("M", "M"), "Strap-L": ("L", "L"), "Strap-XL": ("XL", "XL")}},
     "604000": {"vfile": {"Leather Brown": 3, "Army Green": 4, "Black": 5}, "names": {"Leather Brown": ("Brown", "Marrón"), "Army Green": ("Olive", "Oliva"), "Black": ("Black", "Negro")}},
-    "257089": {"base": "White-S", "keep": ["White-S"], "names": {"White-S": ("Ivory", "Marfil")}},
-    "368960": {"base": "High Grade Gray-L", "keep": ["High Grade Gray-L", "Kaki Brown-L"], "vfile": {"Gray": 2, "Kaki": 3}, "names": {"Gray": ("Grey", "Gris"), "Kaki": ("Sand", "Arena")}},
+    "257089": {"base": "White-S", "keep": ["White-S", "White-M", "White-L"], "anyprice": True, "vfile": {"White-S": 2, "White-M": 3, "White-L": 4}, "names": {"White-S": ("Small", "Pequeña"), "White-M": ("Medium", "Mediana"), "White-L": ("Large", "Grande")}},
+    "368960": {"base": "High Grade Gray-S", "keep": ["High Grade Gray-S", "High Grade Gray-M", "High Grade Gray-L", "High Grade Gray-XL", "Kaki Brown-S", "Kaki Brown-M", "Kaki Brown-L", "Kaki Brown-XL"], "sort": ["High Grade Gray-S", "High Grade Gray-M", "High Grade Gray-L", "High Grade Gray-XL", "Kaki Brown-S", "Kaki Brown-M", "Kaki Brown-L", "Kaki Brown-XL"], "anyprice": True, "vfile": {"Gray": 2, "Kaki": 3}, "names": {"High Grade Gray-S": ("Grey · S", "Gris · S"), "High Grade Gray-M": ("Grey · M", "Gris · M"), "High Grade Gray-L": ("Grey · L", "Gris · L"), "High Grade Gray-XL": ("Grey · XL", "Gris · XL"), "Kaki Brown-S": ("Sand · S", "Arena · S"), "Kaki Brown-M": ("Sand · M", "Arena · M"), "Kaki Brown-L": ("Sand · L", "Arena · L"), "Kaki Brown-XL": ("Sand · XL", "Arena · XL")}},
     "576896": {"sort": ["Beige", "Gray", "Yellow"], "base": "Beige", "keep": ["Beige", "Gray", "Yellow"], "vfile": {"Beige": 1, "Gray": 5, "Yellow": 2}, "names": {"Beige": ("Cream", "Crema"), "Gray": ("Grey", "Gris"), "Yellow": ("Mustard", "Mostaza")}},
     "452096": {"names": {"left": ("Left-facing", "Hacia la izquierda"), "right": ("Right-facing", "Hacia la derecha")}},
     "601700": {"base": "62 X38cm", "keep": ["62 X38cm"]},
@@ -67,7 +140,7 @@ VARIANTS = {
     "491712": {"keep": ["BGrey Pink", "Bgray blue"], "names": {"Pink": ("Grey & blush", "Gris y rosa empolvado"), "blue": ("Grey & blue", "Gris y azul")}},
     "613300": {"base": "White Ribbon Wooden", "keep": ["White Ribbon Wooden", "Black Belt Wooden", "Khaki With Wooden"], "names": {"White": ("White", "Blanco"), "Black": ("Black", "Negro"), "Khaki": ("Sand", "Arena")}},
     "520896": {"noimg": ["Orange"], "names": {"Orange": ("Honey", "Miel"), "Green": ("Natural", "Natural")}},
-    "908416": {"keep": ["Gray", "Coffee"], "names": {"Gray": ("Grey", "Gris"), "Coffee": ("Coffee", "Café")}},
+    "908416": {"base": "Gray-40cm", "keep": ["Gray-", "Coffee-"], "anyprice": True, "sort": ["Gray-40cm", "Gray-50cm", "Gray-60cm", "Coffee-40cm", "Coffee-50cm", "Coffee-60cm"], "names": {"Gray-40cm": ("Grey · Ø 40 cm", "Gris · Ø 40 cm"), "Gray-50cm": ("Grey · Ø 50 cm", "Gris · Ø 50 cm"), "Gray-60cm": ("Grey · Ø 60 cm", "Gris · Ø 60 cm"), "Coffee-40cm": ("Coffee · Ø 40 cm", "Café · Ø 40 cm"), "Coffee-50cm": ("Coffee · Ø 50 cm", "Café · Ø 50 cm"), "Coffee-60cm": ("Coffee · Ø 60 cm", "Café · Ø 60 cm")}},
     "435584": {"keep": ["Small jumping platform"]},
     "229504": {"keep": ["110cm finished"]},
     "602900": {"keep": ["5XL"], "names": {"Dark Gray": ("Dark grey", "Gris oscuro"), "Light Gray": ("Light grey", "Gris claro"), "Khaki": ("Khaki", "Caqui")}},
@@ -148,7 +221,7 @@ FEATURED = {"home": ["125952", "613300", "908416", "146240"],
 
 # Hand-picked photos per product (file numbers in assets/p/<pid>/): only clean, on-brand shots.
 # Overrides the image order in store_copy.py.
-IMAGES = {"226816": [2, 1, 3], "157824": [4, 2], "604000": [3, 2, 4, 5], "257089": [1, 3, 4, 2, 5], "368960": [2, 3, 4], "576896": [1, 5, 2, 3], "382336": [1, 2, 3, 4, 5], "5CAE33": [1, 2, 3], "864384": [1, 2], "378176": [2, 4], "520896": [2, 3, 4], "610500": [2, 3], "998464": [2, 3, 5], "427776": [1, 2, 4], "202816": [1, 2, 3, 4], "125952": [1, 5], "908416": [1, 4], "146240": [4, 5], "46A51E": [3, 4], "602400": [2, 3, 4], "508992": [2, 3], "628600": [3, 4, 5], "627800": [1, 2, 3, 4, 5], "622720": [1, 2, 4, 5], "554688": [1, 2, 3, 4], "057728": [2, 3, 5], "570624": [3], "016192": [3, 5], "095936": [1, 3, 5], "491712": [2, 1, 4], "613300": [4], "452096": [1, 4], "601700": [2, 3], "899136": [5, 1]}
+IMAGES = {"226816": [2, 1, 3], "157824": [4, 2], "604000": [3, 2, 4, 5], "257089": [3, 4, 2, 6], "368960": [2, 3, 4], "576896": [1, 5, 2, 3], "382336": [1, 2, 3, 4, 5], "5CAE33": [1, 2, 3], "864384": [1, 2], "378176": [2, 4], "520896": [2, 3, 4], "610500": [2, 3], "998464": [2, 3, 5], "427776": [1, 2, 4], "202816": [1, 2, 3, 4], "125952": [1, 5], "908416": [1, 4], "146240": [4, 5], "46A51E": [3, 4], "602400": [2, 3, 4], "508992": [2, 3], "628600": [3, 4, 5], "627800": [1, 2, 3, 4, 5], "622720": [1, 2, 4, 5], "554688": [1, 2, 3, 4], "057728": [2, 3, 5], "570624": [3], "016192": [3, 5], "095936": [1, 3, 5], "491712": [2, 1, 4], "613300": [4], "452096": [1, 4], "601700": [2, 3], "899136": [5, 1]}
 
 HERO = "382336"
 
@@ -162,6 +235,8 @@ def main():
         items = sorted(items, key=lambda p: feat.index(p["pid"][-6:]) if p["pid"][-6:] in feat else 99)
         for n, p in enumerate(items):
             key = p["pid"][-6:]
+            if key in HIDE:
+                continue
             c = COPY.get(key)
             if not c:
                 missing.append((cat, key, p["name_cj"][:50]))
@@ -177,7 +252,7 @@ def main():
             rule = VARIANTS.get(key, {})
             if rule.get("keep"):
                 vs = [v for v in p["variants"] if any(k.lower() in label(v).lower() for k in rule["keep"])
-                      and abs(v["price"] - v0["price"]) <= 0.15 * v0["price"]] or [v0]
+                      and (rule.get("anyprice") or abs(v["price"] - v0["price"]) <= 0.15 * v0["price"])] or [v0]
             if rule.get("drop"):
                 vs = [v for v in vs if not any(k.lower() in label(v).lower() for k in rule["drop"])] or [v0]
             if rule.get("sort"):
@@ -196,15 +271,26 @@ def main():
                 if en.lower() in seen:
                     continue
                 seen.add(en.lower())
-                cost = (v["price"] + ship_usd) * USD_EUR
+                cost = (v["price"] + VFREIGHT.get(v["vid"], ship_usd)) * USD_EUR
                 vimg = f"assets/p/{p['pid']}/v-{v['vid']}.webp"
                 if any(k.lower() in raw.lower() for k in rule.get("noimg", [])):
                     vimg = "-"
                 for sub, n in rule.get("vfile", {}).items():
                     if sub.lower() in raw.lower():
                         vimg = f"assets/p/{p['pid']}/{n}.webp"
-                variants.append({"vid": v["vid"], "en": en, "es": es, "price": price_of(cost),
+                variants.append({"vid": v["vid"], "en": en, "es": es, "price": price_of(cost), "size": dims_of(key, raw),
                                  "image": vimg if vimg != "-" and os.path.exists(os.path.join(ROOT, vimg)) else ""})
+            if rule.get("anyprice") and len(variants) > 1:
+                # Same size costs the same in every colour; a smaller size never costs more than a bigger one.
+                sz = lambda v: v["en"].split(" · ")[-1]
+                top = {}
+                for v in variants:
+                    top[sz(v)] = max(top.get(sz(v), 0), v["price"])
+                order_sz = list(dict.fromkeys(sz(v) for v in variants))
+                for i in range(len(order_sz) - 2, -1, -1):
+                    top[order_sz[i]] = min(top[order_sz[i]], top[order_sz[i + 1]])
+                for v in variants:
+                    v["price"] = top[sz(v)]
             imgs = p["images"]
             order = IMAGES.get(key, order)
             if order:
@@ -215,6 +301,7 @@ def main():
                 "en": {"name": name_en, "short": short_en, "desc": desc_en},
                 "es": {"name": name_es, "short": short_es, "desc": desc_es},
                 "variants": variants if len(variants) > 1 else [],
+                "size": dims_of(key),
                 "days": days(fr.get("aging")), "link": "",
                 "cj": {"pid": p["pid"], "vid": variants[0]["vid"], "from": p["from"], "logistic": fr["name"]},
             })

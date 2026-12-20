@@ -27,9 +27,9 @@ I18N = {
   "it": ("Letto divano bouclé", "Tessuto effetto bouclé, con schienale", "Un letto basso a forma di divano in tessuto effetto bouclé avorio, con uno schienale in schiuma per appoggiarsi. Fatto per stare accanto ai tuoi mobili, non nascosto in un angolo."),
 },
 "368960": {
-  "fr": ("Lit coussin minimaliste", "Housse déperlante, grande taille", "Un lit coussin rectangulaire aux lignes épurées, avec une housse déperlante et anti-poils dans des tons doux. Facile à essuyer et discret dans toute la pièce."),
-  "de": ("Minimalistisches Kissenbett", "Wasserabweisender Bezug, groß", "Ein schlichtes rechteckiges Kissenbett mit wasser- und haarabweisendem Bezug in gedeckten Tönen. Leicht abzuwischen und unauffällig in jedem Raum."),
-  "it": ("Cuscino letto minimal", "Fodera idrorepellente, taglia grande", "Un cuscino letto rettangolare dalle linee pulite, con fodera idrorepellente e antipelo in toni tenui. Facile da pulire e discreto in ogni stanza."),
+  "fr": ("Lit coussin minimaliste", "Housse déperlante, quatre tailles", "Un lit coussin rectangulaire aux lignes épurées, avec une housse déperlante et anti-poils dans des tons doux. Facile à essuyer et discret dans toute la pièce."),
+  "de": ("Minimalistisches Kissenbett", "Wasserabweisender Bezug, vier Größen", "Ein schlichtes rechteckiges Kissenbett mit wasser- und haarabweisendem Bezug in gedeckten Tönen. Leicht abzuwischen und unauffällig in jedem Raum."),
+  "it": ("Cuscino letto minimal", "Fodera idrorepellente, quattro taglie", "Un cuscino letto rettangolare dalle linee pulite, con fodera idrorepellente e antipelo in toni tenui. Facile da pulire e discreto in ogni stanza."),
 },
 "576896": {
   "fr": ("Maisonnette en bois", "Bois massif, 52 × 47 × 50 cm", "Une petite maison en bois massif avec un toit en tissu doux et une fenêtre ronde, 52 × 47 × 50 cm. Un coin calme et à lui pour un chat ou un petit chien."),
@@ -42,9 +42,9 @@ I18N = {
   "it": ("Ciotola in ceramica con supporto in legno", "Ceramica opaca, 700 ml", "Una ciotola in ceramica opaca da 700 ml su un supporto in legno massello che la solleva a un'altezza più comoda e ne evita il ribaltamento. Abbastanza sobria da restare in vista in cucina."),
 },
 "908416": {
-  "fr": ("Lit grotte en peluche à capuche", "Fausse fourrure douce, 40 cm", "Un lit rond en fausse fourrure douce avec une capuche sous laquelle se blottir. Il enveloppe votre chat ou petit chien de chaleur."),
-  "de": ("Plüsch-Höhlenbett mit Haube", "Weiches Kunstfell, 40 cm", "Ein rundes Bett aus weichem Kunstfell mit einer Haube zum Hineinkuscheln. Hüllt Ihre Katze oder Ihren kleinen Hund in Wärme."),
-  "it": ("Cuccia in peluche con cappuccio", "Pelliccia sintetica morbida, 40 cm", "Una cuccia rotonda in morbida pelliccia sintetica con un cappuccio sotto cui rifugiarsi. Avvolge il tuo gatto o il tuo cane di piccola taglia nel calore."),
+  "fr": ("Lit grotte en peluche à capuche", "Fausse fourrure douce, trois tailles", "Un lit rond en fausse fourrure douce avec une capuche sous laquelle se blottir. Il enveloppe votre chat ou petit chien de chaleur."),
+  "de": ("Plüsch-Höhlenbett mit Haube", "Weiches Kunstfell, drei Größen", "Ein rundes Bett aus weichem Kunstfell mit einer Haube zum Hineinkuscheln. Hüllt Ihre Katze oder Ihren kleinen Hund in Wärme."),
+  "it": ("Cuccia in peluche con cappuccio", "Pelliccia sintetica morbida, tre misure", "Una cuccia rotonda in morbida pelliccia sintetica con un cappuccio sotto cui rifugiarsi. Avvolge il tuo gatto o il tuo cane di piccola taglia nel calore."),
 },
 "146240": {
   "fr": ("Fontaine en acier inoxydable", "Acier 304, pompe silencieuse, prise UE", "Une fontaine à eau en acier inoxydable 304 avec pompe silencieuse et filtre. L'eau qui coule incite chats et chiens à boire davantage. Prise UE."),
@@ -52,9 +52,9 @@ I18N = {
   "it": ("Fontanella in acciaio inox", "Acciaio 304, pompa silenziosa, spina UE", "Una fontanella in acciaio inox 304 con pompa silenziosa e filtro. L'acqua corrente invoglia cani e gatti a bere di più. Spina UE."),
 },
 "46A51E": {
-  "fr": ("Lit tunnel avec jouets", "45 × 50 × 22 cm, lavable", "Un tunnel douillet relié à un lit rembourré, avec des jouets suspendus. Lavable, 45 × 50 × 22 cm."),
-  "de": ("Tunnelbett mit Spielzeug", "45 × 50 × 22 cm, waschbar", "Ein gemütlicher Tunnel mit gepolstertem Bett und hängendem Spielzeug. Waschbar, 45 × 50 × 22 cm."),
-  "it": ("Cuccia tunnel con giochi", "45 × 50 × 22 cm, lavabile", "Un tunnel accogliente unito a un letto imbottito, con giochi pendenti. Lavabile, 45 × 50 × 22 cm."),
+  "fr": ("Lit tunnel avec jouets", "Deux tunnels, lavable", "Un tunnel douillet relié à un lit rembourré, avec des jouets suspendus. Lavable."),
+  "de": ("Tunnelbett mit Spielzeug", "Zwei Tunnel, waschbar", "Ein gemütlicher Tunnel mit gepolstertem Bett und hängendem Spielzeug. Waschbar."),
+  "it": ("Cuccia tunnel con giochi", "Due tunnel, lavabile", "Un tunnel accogliente unito a un letto imbottito, con giochi pendenti. Lavabile."),
 },
 "382336": {
   "fr": ("Canapé en rotin tressé main", "Fait main, 79 × 43 cm", "Un canapé pour animaux en rotin tressé à la main (79 × 43 × 37 cm), qui ressemble à un vrai meuble de salon. Ajoutez votre coussin et ce sera leur place préférée."),

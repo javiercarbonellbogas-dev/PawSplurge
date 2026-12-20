@@ -6,7 +6,7 @@ window.PS_PRODUCTS = [
   "id": "felt-donut-cave",
   "cat": "home",
   "hero": false,
-  "price": 56.9,
+  "price": 47.9,
   "isNew": true,
   "images": [
    "assets/p/1572797129872125952/1.webp",
@@ -28,6 +28,13 @@ window.PS_PRODUCTS = [
     "en": "Pink · 60×60×27 cm",
     "es": "Rosa · 60×60×27 cm",
     "price": 57.9,
+    "size": {
+     "en": "60 × 60 × 27 cm",
+     "es": "60 × 60 × 27 cm",
+     "fr": "60 × 60 × 27 cm",
+     "de": "60 × 60 × 27 cm",
+     "it": "60 × 60 × 27 cm"
+    },
     "image": "assets/p/1572797129872125952/v-1572797129943429120.webp",
     "fr": "Rose · 60×60×27 cm",
     "de": "Rosa · 60×60×27 cm",
@@ -37,7 +44,14 @@ window.PS_PRODUCTS = [
     "vid": "1572797129947623424",
     "en": "Pink · 50×50×23 cm",
     "es": "Rosa · 50×50×23 cm",
-    "price": 56.9,
+    "price": 47.9,
+    "size": {
+     "en": "50 × 50 × 23 cm",
+     "es": "50 × 50 × 23 cm",
+     "fr": "50 × 50 × 23 cm",
+     "de": "50 × 50 × 23 cm",
+     "it": "50 × 50 × 23 cm"
+    },
     "image": "assets/p/1572797129872125952/v-1572797129947623424.webp",
     "fr": "Rose · 50×50×23 cm",
     "de": "Rosa · 50×50×23 cm",
@@ -48,6 +62,13 @@ window.PS_PRODUCTS = [
     "en": "Light Grey · 60×60×27 cm",
     "es": "Gris claro · 60×60×27 cm",
     "price": 57.9,
+    "size": {
+     "en": "60 × 60 × 27 cm",
+     "es": "60 × 60 × 27 cm",
+     "fr": "60 × 60 × 27 cm",
+     "de": "60 × 60 × 27 cm",
+     "it": "60 × 60 × 27 cm"
+    },
     "image": "assets/p/1572797129872125952/v-1572797129947623425.webp",
     "fr": "Gris clair · 60×60×27 cm",
     "de": "Hellgrau · 60×60×27 cm",
@@ -57,7 +78,14 @@ window.PS_PRODUCTS = [
     "vid": "1572797129947623426",
     "en": "Light Grey · 50×50×23 cm",
     "es": "Gris claro · 50×50×23 cm",
-    "price": 56.9,
+    "price": 47.9,
+    "size": {
+     "en": "50 × 50 × 23 cm",
+     "es": "50 × 50 × 23 cm",
+     "fr": "50 × 50 × 23 cm",
+     "de": "50 × 50 × 23 cm",
+     "it": "50 × 50 × 23 cm"
+    },
     "image": "assets/p/1572797129872125952/v-1572797129947623426.webp",
     "fr": "Gris clair · 50×50×23 cm",
     "de": "Hellgrau · 50×50×23 cm",
@@ -68,6 +96,13 @@ window.PS_PRODUCTS = [
     "en": "Dark Grey · 60×60×27 cm",
     "es": "Gris oscuro · 60×60×27 cm",
     "price": 57.9,
+    "size": {
+     "en": "60 × 60 × 27 cm",
+     "es": "60 × 60 × 27 cm",
+     "fr": "60 × 60 × 27 cm",
+     "de": "60 × 60 × 27 cm",
+     "it": "60 × 60 × 27 cm"
+    },
     "image": "assets/p/1572797129872125952/v-1572797129951817728.webp",
     "fr": "Gris foncé · 60×60×27 cm",
     "de": "Dunkelgrau · 60×60×27 cm",
@@ -77,7 +112,14 @@ window.PS_PRODUCTS = [
     "vid": "1572797129951817729",
     "en": "Dark Grey · 50×50×23 cm",
     "es": "Gris oscuro · 50×50×23 cm",
-    "price": 56.9,
+    "price": 47.9,
+    "size": {
+     "en": "50 × 50 × 23 cm",
+     "es": "50 × 50 × 23 cm",
+     "fr": "50 × 50 × 23 cm",
+     "de": "50 × 50 × 23 cm",
+     "it": "50 × 50 × 23 cm"
+    },
     "image": "assets/p/1572797129872125952/v-1572797129951817729.webp",
     "fr": "Gris foncé · 50×50×23 cm",
     "de": "Dunkelgrau · 50×50×23 cm",
@@ -88,6 +130,13 @@ window.PS_PRODUCTS = [
     "en": "Sky Blue · 60×60×27 cm",
     "es": "Azul cielo · 60×60×27 cm",
     "price": 57.9,
+    "size": {
+     "en": "60 × 60 × 27 cm",
+     "es": "60 × 60 × 27 cm",
+     "fr": "60 × 60 × 27 cm",
+     "de": "60 × 60 × 27 cm",
+     "it": "60 × 60 × 27 cm"
+    },
     "image": "assets/p/1572797129872125952/v-1572797129951817730.webp",
     "fr": "Bleu ciel · 60×60×27 cm",
     "de": "Himmelblau · 60×60×27 cm",
@@ -97,13 +146,27 @@ window.PS_PRODUCTS = [
     "vid": "1572797129951817731",
     "en": "Sky Blue · 50×50×23 cm",
     "es": "Azul cielo · 50×50×23 cm",
-    "price": 56.9,
+    "price": 47.9,
+    "size": {
+     "en": "50 × 50 × 23 cm",
+     "es": "50 × 50 × 23 cm",
+     "fr": "50 × 50 × 23 cm",
+     "de": "50 × 50 × 23 cm",
+     "it": "50 × 50 × 23 cm"
+    },
     "image": "assets/p/1572797129872125952/v-1572797129951817731.webp",
     "fr": "Bleu ciel · 50×50×23 cm",
     "de": "Himmelblau · 50×50×23 cm",
     "it": "Azzurro · 50×50×23 cm"
    }
   ],
+  "size": {
+   "en": "50 × 50 × 23 / 60 × 60 × 27 cm",
+   "es": "50 × 50 × 23 / 60 × 60 × 27 cm",
+   "fr": "50 × 50 × 23 / 60 × 60 × 27 cm",
+   "de": "50 × 50 × 23 / 60 × 60 × 27 cm",
+   "it": "50 × 50 × 23 / 60 × 60 × 27 cm"
+  },
   "days": "7–14",
   "link": "",
   "cj": {
@@ -153,6 +216,7 @@ window.PS_PRODUCTS = [
     "en": "White",
     "es": "Blanco",
     "price": 27.9,
+    "size": null,
     "image": "assets/p/2502060131301613300/v-2502060131301614600.webp",
     "fr": "Blanc",
     "de": "Weiß",
@@ -163,6 +227,7 @@ window.PS_PRODUCTS = [
     "en": "Black",
     "es": "Negro",
     "price": 27.9,
+    "size": null,
     "image": "assets/p/2502060131301613300/v-2502060131301614900.webp",
     "fr": "Noir",
     "de": "Schwarz",
@@ -173,12 +238,20 @@ window.PS_PRODUCTS = [
     "en": "Sand",
     "es": "Arena",
     "price": 27.9,
+    "size": null,
     "image": "assets/p/2502060131301613300/v-2502060131301615500.webp",
     "fr": "Sable",
     "de": "Sand",
     "it": "Sabbia"
    }
   ],
+  "size": {
+   "en": "Ø 15.5 × 5.8 cm · 700 ml",
+   "es": "Ø 15,5 × 5,8 cm · 700 ml",
+   "fr": "Ø 15,5 × 5,8 cm · 700 ml",
+   "de": "Ø 15,5 × 5,8 cm · 700 ml",
+   "it": "Ø 15,5 × 5,8 cm · 700 ml"
+  },
   "days": "10–20",
   "link": "",
   "cj": {
@@ -215,36 +288,125 @@ window.PS_PRODUCTS = [
   ],
   "en": {
    "name": "Hooded plush cave bed",
-   "short": "Soft faux fur, 40 cm",
+   "short": "Soft faux fur, three sizes",
    "desc": "A round bed in soft faux fur with a hood to burrow under. Wraps your cat or small dog in warmth."
   },
   "es": {
    "name": "Cama cueva de peluche",
-   "short": "Pelo sintético suave, 40 cm",
+   "short": "Pelo sintético suave, tres tallas",
    "desc": "Una cama redonda de pelo sintético suave con capucha para acurrucarse debajo. Envuelve a tu gato o perro pequeño en calor."
   },
   "variants": [
    {
     "vid": "1824408892676657152",
-    "en": "Grey",
-    "es": "Gris",
+    "en": "Grey · Ø 40 cm",
+    "es": "Gris · Ø 40 cm",
     "price": 52.9,
+    "size": {
+     "en": "Ø 40 cm",
+     "es": "Ø 40 cm",
+     "fr": "Ø 40 cm",
+     "de": "Ø 40 cm",
+     "it": "Ø 40 cm"
+    },
     "image": "assets/p/1824408892638908416/v-1824408892676657152.webp",
-    "fr": "Gris",
-    "de": "Grau",
-    "it": "Grigio"
+    "fr": "Gris · Ø 40 cm",
+    "de": "Grau · Ø 40 cm",
+    "it": "Grigio · Ø 40 cm"
+   },
+   {
+    "vid": "1824408892676657153",
+    "en": "Grey · Ø 50 cm",
+    "es": "Gris · Ø 50 cm",
+    "price": 53.9,
+    "size": {
+     "en": "Ø 50 cm",
+     "es": "Ø 50 cm",
+     "fr": "Ø 50 cm",
+     "de": "Ø 50 cm",
+     "it": "Ø 50 cm"
+    },
+    "image": "assets/p/1824408892638908416/v-1824408892676657153.webp",
+    "fr": "Gris · Ø 50 cm",
+    "de": "Grau · Ø 50 cm",
+    "it": "Grigio · Ø 50 cm"
+   },
+   {
+    "vid": "1824408892676657154",
+    "en": "Grey · Ø 60 cm",
+    "es": "Gris · Ø 60 cm",
+    "price": 63.9,
+    "size": {
+     "en": "Ø 60 cm",
+     "es": "Ø 60 cm",
+     "fr": "Ø 60 cm",
+     "de": "Ø 60 cm",
+     "it": "Ø 60 cm"
+    },
+    "image": "assets/p/1824408892638908416/v-1824408892676657154.webp",
+    "fr": "Gris · Ø 60 cm",
+    "de": "Grau · Ø 60 cm",
+    "it": "Grigio · Ø 60 cm"
    },
    {
     "vid": "1824408892676657167",
-    "en": "Coffee",
-    "es": "Café",
+    "en": "Coffee · Ø 40 cm",
+    "es": "Café · Ø 40 cm",
     "price": 52.9,
+    "size": {
+     "en": "Ø 40 cm",
+     "es": "Ø 40 cm",
+     "fr": "Ø 40 cm",
+     "de": "Ø 40 cm",
+     "it": "Ø 40 cm"
+    },
     "image": "assets/p/1824408892638908416/v-1824408892676657167.webp",
-    "fr": "Café",
-    "de": "Kaffee",
-    "it": "Caffè"
+    "fr": "Café · Ø 40 cm",
+    "de": "Kaffee · Ø 40 cm",
+    "it": "Caffè · Ø 40 cm"
+   },
+   {
+    "vid": "1824408892676657168",
+    "en": "Coffee · Ø 50 cm",
+    "es": "Café · Ø 50 cm",
+    "price": 53.9,
+    "size": {
+     "en": "Ø 50 cm",
+     "es": "Ø 50 cm",
+     "fr": "Ø 50 cm",
+     "de": "Ø 50 cm",
+     "it": "Ø 50 cm"
+    },
+    "image": "assets/p/1824408892638908416/v-1824408892676657168.webp",
+    "fr": "Café · Ø 50 cm",
+    "de": "Kaffee · Ø 50 cm",
+    "it": "Caffè · Ø 50 cm"
+   },
+   {
+    "vid": "1824408892676657169",
+    "en": "Coffee · Ø 60 cm",
+    "es": "Café · Ø 60 cm",
+    "price": 63.9,
+    "size": {
+     "en": "Ø 60 cm",
+     "es": "Ø 60 cm",
+     "fr": "Ø 60 cm",
+     "de": "Ø 60 cm",
+     "it": "Ø 60 cm"
+    },
+    "image": "assets/p/1824408892638908416/v-1824408892676657169.webp",
+    "fr": "Café · Ø 60 cm",
+    "de": "Kaffee · Ø 60 cm",
+    "it": "Caffè · Ø 60 cm"
    }
   ],
+  "size": {
+   "en": "Ø 40 / 50 / 60 cm",
+   "es": "Ø 40 / 50 / 60 cm",
+   "fr": "Ø 40 / 50 / 60 cm",
+   "de": "Ø 40 / 50 / 60 cm",
+   "it": "Ø 40 / 50 / 60 cm"
+  },
   "days": "8–15",
   "link": "",
   "cj": {
@@ -255,17 +417,17 @@ window.PS_PRODUCTS = [
   },
   "fr": {
    "name": "Lit grotte en peluche à capuche",
-   "short": "Fausse fourrure douce, 40 cm",
+   "short": "Fausse fourrure douce, trois tailles",
    "desc": "Un lit rond en fausse fourrure douce avec une capuche sous laquelle se blottir. Il enveloppe votre chat ou petit chien de chaleur."
   },
   "de": {
    "name": "Plüsch-Höhlenbett mit Haube",
-   "short": "Weiches Kunstfell, 40 cm",
+   "short": "Weiches Kunstfell, drei Größen",
    "desc": "Ein rundes Bett aus weichem Kunstfell mit einer Haube zum Hineinkuscheln. Hüllt Ihre Katze oder Ihren kleinen Hund in Wärme."
   },
   "it": {
    "name": "Cuccia in peluche con cappuccio",
-   "short": "Pelliccia sintetica morbida, 40 cm",
+   "short": "Pelliccia sintetica morbida, tre misure",
    "desc": "Una cuccia rotonda in morbida pelliccia sintetica con un cappuccio sotto cui rifugiarsi. Avvolge il tuo gatto o il tuo cane di piccola taglia nel calore."
   }
  },
@@ -290,6 +452,7 @@ window.PS_PRODUCTS = [
    "desc": "Una fuente de agua de acero inoxidable 304 con bomba silenciosa y filtro. El agua en movimiento anima a gatos y perros a beber más. Enchufe europeo."
   },
   "variants": [],
+  "size": null,
   "days": "8–16",
   "link": "",
   "cj": {
@@ -326,13 +489,13 @@ window.PS_PRODUCTS = [
   ],
   "en": {
    "name": "Tunnel bed with toys",
-   "short": "45 × 50 × 22 cm, washable",
-   "desc": "A cosy tunnel joined to a padded bed, with dangling toys. Washable, 45 × 50 × 22 cm."
+   "short": "Two tunnels, washable",
+   "desc": "A cosy tunnel joined to a padded bed, with dangling toys. Washable."
   },
   "es": {
    "name": "Túnel con cama",
-   "short": "45 × 50 × 22 cm, lavable",
-   "desc": "Un túnel acogedor unido a una cama acolchada, con juguetes colgantes. Lavable, 45 × 50 × 22 cm."
+   "short": "Dos túneles, lavable",
+   "desc": "Un túnel acogedor unido a una cama acolchada, con juguetes colgantes. Lavable."
   },
   "variants": [
    {
@@ -340,6 +503,7 @@ window.PS_PRODUCTS = [
     "en": "Pink",
     "es": "Rosa",
     "price": 65.9,
+    "size": null,
     "image": "assets/p/A9F1E481-B52C-40F2-AC1B-C3F9EC46A51E/v-1424239270926880768.webp",
     "fr": "Rose",
     "de": "Rosa",
@@ -350,12 +514,20 @@ window.PS_PRODUCTS = [
     "en": "Coffee",
     "es": "Café",
     "price": 65.9,
+    "size": null,
     "image": "assets/p/A9F1E481-B52C-40F2-AC1B-C3F9EC46A51E/v-E2021626-C7C3-4288-A5EF-18F5C0796F33.webp",
     "fr": "Café",
     "de": "Kaffee",
     "it": "Caffè"
    }
   ],
+  "size": {
+   "en": "126 cm long · bed 55 cm wide · 27 cm high",
+   "es": "126 cm de largo · cama de 55 cm de ancho · 27 cm de alto",
+   "fr": "126 cm de long · lit de 55 cm de large · 27 cm de haut",
+   "de": "126 cm lang · Bett 55 cm breit · 27 cm hoch",
+   "it": "126 cm di lunghezza · letto largo 55 cm · alto 27 cm"
+  },
   "days": "7–14",
   "link": "",
   "cj": {
@@ -366,18 +538,18 @@ window.PS_PRODUCTS = [
   },
   "fr": {
    "name": "Lit tunnel avec jouets",
-   "short": "45 × 50 × 22 cm, lavable",
-   "desc": "Un tunnel douillet relié à un lit rembourré, avec des jouets suspendus. Lavable, 45 × 50 × 22 cm."
+   "short": "Deux tunnels, lavable",
+   "desc": "Un tunnel douillet relié à un lit rembourré, avec des jouets suspendus. Lavable."
   },
   "de": {
    "name": "Tunnelbett mit Spielzeug",
-   "short": "45 × 50 × 22 cm, waschbar",
-   "desc": "Ein gemütlicher Tunnel mit gepolstertem Bett und hängendem Spielzeug. Waschbar, 45 × 50 × 22 cm."
+   "short": "Zwei Tunnel, waschbar",
+   "desc": "Ein gemütlicher Tunnel mit gepolstertem Bett und hängendem Spielzeug. Waschbar."
   },
   "it": {
    "name": "Cuccia tunnel con giochi",
-   "short": "45 × 50 × 22 cm, lavabile",
-   "desc": "Un tunnel accogliente unito a un letto imbottito, con giochi pendenti. Lavabile, 45 × 50 × 22 cm."
+   "short": "Due tunnel, lavabile",
+   "desc": "Un tunnel accogliente unito a un letto imbottito, con giochi pendenti. Lavabile."
   }
  },
  {
@@ -387,11 +559,10 @@ window.PS_PRODUCTS = [
   "price": 108.9,
   "isNew": false,
   "images": [
-   "assets/p/1988908540311257089/1.webp",
    "assets/p/1988908540311257089/3.webp",
    "assets/p/1988908540311257089/4.webp",
    "assets/p/1988908540311257089/2.webp",
-   "assets/p/1988908540311257089/5.webp"
+   "assets/p/1988908540311257089/6.webp"
   ],
   "en": {
    "name": "Bouclé sofa bed",
@@ -403,7 +574,66 @@ window.PS_PRODUCTS = [
    "short": "Tejido efecto bouclé, con respaldo",
    "desc": "Una cama tipo sofá baja, en tejido efecto bouclé marfil, con un respaldo de espuma firme en el que apoyarse. Pensada para estar junto a tus muebles, no escondida en un rincón."
   },
-  "variants": [],
+  "variants": [
+   {
+    "vid": "1988908540453863426",
+    "en": "Small",
+    "es": "Pequeña",
+    "price": 108.9,
+    "size": {
+     "en": "68 × 52 × 40 cm",
+     "es": "68 × 52 × 40 cm",
+     "fr": "68 × 52 × 40 cm",
+     "de": "68 × 52 × 40 cm",
+     "it": "68 × 52 × 40 cm"
+    },
+    "image": "assets/p/1988908540311257089/2.webp",
+    "fr": "Small",
+    "de": "Small",
+    "it": "Small"
+   },
+   {
+    "vid": "1988908540453863427",
+    "en": "Medium",
+    "es": "Mediana",
+    "price": 147.9,
+    "size": {
+     "en": "82 × 63 × 41 cm",
+     "es": "82 × 63 × 41 cm",
+     "fr": "82 × 63 × 41 cm",
+     "de": "82 × 63 × 41 cm",
+     "it": "82 × 63 × 41 cm"
+    },
+    "image": "assets/p/1988908540311257089/3.webp",
+    "fr": "Medium",
+    "de": "Medium",
+    "it": "Medium"
+   },
+   {
+    "vid": "1988908540453863428",
+    "en": "Large",
+    "es": "Grande",
+    "price": 234.9,
+    "size": {
+     "en": "114 × 88 × 52 cm",
+     "es": "114 × 88 × 52 cm",
+     "fr": "114 × 88 × 52 cm",
+     "de": "114 × 88 × 52 cm",
+     "it": "114 × 88 × 52 cm"
+    },
+    "image": "assets/p/1988908540311257089/4.webp",
+    "fr": "Large",
+    "de": "Large",
+    "it": "Large"
+   }
+  ],
+  "size": {
+   "en": "68 × 52 × 40 / 82 × 63 × 41 / 114 × 88 × 52 cm",
+   "es": "68 × 52 × 40 / 82 × 63 × 41 / 114 × 88 × 52 cm",
+   "fr": "68 × 52 × 40 / 82 × 63 × 41 / 114 × 88 × 52 cm",
+   "de": "68 × 52 × 40 / 82 × 63 × 41 / 114 × 88 × 52 cm",
+   "it": "68 × 52 × 40 / 82 × 63 × 41 / 114 × 88 × 52 cm"
+  },
   "days": "10–20",
   "link": "",
   "cj": {
@@ -432,7 +662,7 @@ window.PS_PRODUCTS = [
   "id": "minimal-cushion-bed",
   "cat": "home",
   "hero": false,
-  "price": 28.9,
+  "price": 29.9,
   "isNew": false,
   "images": [
    "assets/p/1699679785955368960/2.webp",
@@ -441,57 +671,180 @@ window.PS_PRODUCTS = [
   ],
   "en": {
    "name": "Minimal cushion bed",
-   "short": "Water-resistant cover, large",
+   "short": "Water-resistant cover, four sizes",
    "desc": "A clean-lined rectangular cushion bed with a water-resistant, hair-resistant cover in muted tones. Easy to wipe and quiet in any room."
   },
   "es": {
    "name": "Cama cojín minimalista",
-   "short": "Funda repelente al agua, talla grande",
+   "short": "Funda repelente al agua, cuatro tallas",
    "desc": "Una cama cojín rectangular de líneas limpias, con funda repelente al agua y al pelo en tonos suaves. Fácil de limpiar y discreta en cualquier habitación."
   },
   "variants": [
    {
-    "vid": "1699679788476145664",
-    "en": "Grey",
-    "es": "Gris",
-    "price": 28.9,
+    "vid": "1699679786047643648",
+    "en": "Grey · S",
+    "es": "Gris · S",
+    "price": 29.9,
+    "size": {
+     "en": "45 × 30 × 6 cm",
+     "es": "45 × 30 × 6 cm",
+     "fr": "45 × 30 × 6 cm",
+     "de": "45 × 30 × 6 cm",
+     "it": "45 × 30 × 6 cm"
+    },
     "image": "assets/p/1699679785955368960/2.webp",
-    "fr": "Gris",
-    "de": "Grau",
-    "it": "Grigio"
+    "fr": "Gris · S",
+    "de": "Grau · S",
+    "it": "Grigio · S"
+   },
+   {
+    "vid": "1699679788404842496",
+    "en": "Grey · M",
+    "es": "Gris · M",
+    "price": 29.9,
+    "size": {
+     "en": "55 × 40 × 7 cm",
+     "es": "55 × 40 × 7 cm",
+     "fr": "55 × 40 × 7 cm",
+     "de": "55 × 40 × 7 cm",
+     "it": "55 × 40 × 7 cm"
+    },
+    "image": "assets/p/1699679785955368960/2.webp",
+    "fr": "Gris · M",
+    "de": "Grau · M",
+    "it": "Grigio · M"
+   },
+   {
+    "vid": "1699679788476145664",
+    "en": "Grey · L",
+    "es": "Gris · L",
+    "price": 38.9,
+    "size": {
+     "en": "65 × 50 × 8 cm",
+     "es": "65 × 50 × 8 cm",
+     "fr": "65 × 50 × 8 cm",
+     "de": "65 × 50 × 8 cm",
+     "it": "65 × 50 × 8 cm"
+    },
+    "image": "assets/p/1699679785955368960/2.webp",
+    "fr": "Gris · L",
+    "de": "Grau · L",
+    "it": "Grigio · L"
+   },
+   {
+    "vid": "1699679788539060224",
+    "en": "Grey · XL",
+    "es": "Gris · XL",
+    "price": 52.9,
+    "size": {
+     "en": "80 × 60 × 9 cm",
+     "es": "80 × 60 × 9 cm",
+     "fr": "80 × 60 × 9 cm",
+     "de": "80 × 60 × 9 cm",
+     "it": "80 × 60 × 9 cm"
+    },
+    "image": "assets/p/1699679785955368960/2.webp",
+    "fr": "Gris · XL",
+    "de": "Grau · XL",
+    "it": "Grigio · XL"
+   },
+   {
+    "vid": "1699679788597780480",
+    "en": "Sand · S",
+    "es": "Arena · S",
+    "price": 29.9,
+    "size": {
+     "en": "45 × 30 × 6 cm",
+     "es": "45 × 30 × 6 cm",
+     "fr": "45 × 30 × 6 cm",
+     "de": "45 × 30 × 6 cm",
+     "it": "45 × 30 × 6 cm"
+    },
+    "image": "assets/p/1699679785955368960/3.webp",
+    "fr": "Sable · S",
+    "de": "Sand · S",
+    "it": "Sabbia · S"
+   },
+   {
+    "vid": "1699679788660695040",
+    "en": "Sand · M",
+    "es": "Arena · M",
+    "price": 29.9,
+    "size": {
+     "en": "55 × 40 × 7 cm",
+     "es": "55 × 40 × 7 cm",
+     "fr": "55 × 40 × 7 cm",
+     "de": "55 × 40 × 7 cm",
+     "it": "55 × 40 × 7 cm"
+    },
+    "image": "assets/p/1699679785955368960/3.webp",
+    "fr": "Sable · M",
+    "de": "Sand · M",
+    "it": "Sabbia · M"
    },
    {
     "vid": "1699679788723609600",
-    "en": "Sand",
-    "es": "Arena",
-    "price": 28.9,
+    "en": "Sand · L",
+    "es": "Arena · L",
+    "price": 38.9,
+    "size": {
+     "en": "65 × 50 × 8 cm",
+     "es": "65 × 50 × 8 cm",
+     "fr": "65 × 50 × 8 cm",
+     "de": "65 × 50 × 8 cm",
+     "it": "65 × 50 × 8 cm"
+    },
     "image": "assets/p/1699679785955368960/3.webp",
-    "fr": "Sable",
-    "de": "Sand",
-    "it": "Sabbia"
+    "fr": "Sable · L",
+    "de": "Sand · L",
+    "it": "Sabbia · L"
+   },
+   {
+    "vid": "1699679788786524160",
+    "en": "Sand · XL",
+    "es": "Arena · XL",
+    "price": 52.9,
+    "size": {
+     "en": "80 × 60 × 9 cm",
+     "es": "80 × 60 × 9 cm",
+     "fr": "80 × 60 × 9 cm",
+     "de": "80 × 60 × 9 cm",
+     "it": "80 × 60 × 9 cm"
+    },
+    "image": "assets/p/1699679785955368960/3.webp",
+    "fr": "Sable · XL",
+    "de": "Sand · XL",
+    "it": "Sabbia · XL"
    }
   ],
+  "size": {
+   "en": "45 × 30 → 80 × 60 cm",
+   "es": "45 × 30 → 80 × 60 cm",
+   "fr": "45 × 30 → 80 × 60 cm",
+   "de": "45 × 30 → 80 × 60 cm",
+   "it": "45 × 30 → 80 × 60 cm"
+  },
   "days": "10–20",
   "link": "",
   "cj": {
    "pid": "1699679785955368960",
-   "vid": "1699679788476145664",
+   "vid": "1699679786047643648",
    "from": "CN",
    "logistic": "CJPacket Ordinary E"
   },
   "fr": {
    "name": "Lit coussin minimaliste",
-   "short": "Housse déperlante, grande taille",
+   "short": "Housse déperlante, quatre tailles",
    "desc": "Un lit coussin rectangulaire aux lignes épurées, avec une housse déperlante et anti-poils dans des tons doux. Facile à essuyer et discret dans toute la pièce."
   },
   "de": {
    "name": "Minimalistisches Kissenbett",
-   "short": "Wasserabweisender Bezug, groß",
+   "short": "Wasserabweisender Bezug, vier Größen",
    "desc": "Ein schlichtes rechteckiges Kissenbett mit wasser- und haarabweisendem Bezug in gedeckten Tönen. Leicht abzuwischen und unauffällig in jedem Raum."
   },
   "it": {
    "name": "Cuscino letto minimal",
-   "short": "Fodera idrorepellente, taglia grande",
+   "short": "Fodera idrorepellente, quattro taglie",
    "desc": "Un cuscino letto rettangolare dalle linee pulite, con fodera idrorepellente e antipelo in toni tenui. Facile da pulire e discreto in ogni stanza."
   }
  },
@@ -519,6 +872,13 @@ window.PS_PRODUCTS = [
    "desc": "Un sofá de ratán tejido a mano (79 × 43 × 37 cm) que parece un mueble más del salón. Añade un cojín y será su rincón favorito."
   },
   "variants": [],
+  "size": {
+   "en": "79 × 43 × 37 cm",
+   "es": "79 × 43 × 37 cm",
+   "fr": "79 × 43 × 37 cm",
+   "de": "79 × 43 × 37 cm",
+   "it": "79 × 43 × 37 cm"
+  },
   "days": "11–21",
   "link": "",
   "cj": {
@@ -571,6 +931,7 @@ window.PS_PRODUCTS = [
     "en": "Natural",
     "es": "Natural",
     "price": 103.9,
+    "size": null,
     "image": "assets/p/1563081036366622720/v-1563081036450508800.webp",
     "fr": "Naturel",
     "de": "Natur",
@@ -581,6 +942,7 @@ window.PS_PRODUCTS = [
     "en": "Sage",
     "es": "Salvia",
     "price": 101.9,
+    "size": null,
     "image": "assets/p/1563081036366622720/v-1563081036450508801.webp",
     "fr": "Sauge",
     "de": "Salbei",
@@ -591,12 +953,20 @@ window.PS_PRODUCTS = [
     "en": "Ochre",
     "es": "Ocre",
     "price": 103.9,
+    "size": null,
     "image": "assets/p/1563081036366622720/v-1563081036454703104.webp",
     "fr": "Ocre",
     "de": "Ocker",
     "it": "Ocra"
    }
   ],
+  "size": {
+   "en": "60 × 55 × 63 cm",
+   "es": "60 × 55 × 63 cm",
+   "fr": "60 × 55 × 63 cm",
+   "de": "60 × 55 × 63 cm",
+   "it": "60 × 55 × 63 cm"
+  },
   "days": "10–20",
   "link": "",
   "cj": {
@@ -642,6 +1012,13 @@ window.PS_PRODUCTS = [
    "desc": "Una mesita auxiliar redonda cuya base es una guarida forrada de cuerda para rascar, con un cojín mullido dentro. El tablero aguanta hasta 150 kg."
   },
   "variants": [],
+  "size": {
+   "en": "Ø 40 × 42.5 cm",
+   "es": "Ø 40 × 42,5 cm",
+   "fr": "Ø 40 × 42,5 cm",
+   "de": "Ø 40 × 42,5 cm",
+   "it": "Ø 40 × 42,5 cm"
+  },
   "days": "10–20",
   "link": "",
   "cj": {
@@ -693,6 +1070,7 @@ window.PS_PRODUCTS = [
     "en": "Cream",
     "es": "Crema",
     "price": 57.9,
+    "size": null,
     "image": "assets/p/1420647255421095936/3.webp",
     "fr": "Crème",
     "de": "Creme",
@@ -703,6 +1081,7 @@ window.PS_PRODUCTS = [
     "en": "Grey",
     "es": "Gris",
     "price": 58.9,
+    "size": null,
     "image": "assets/p/1420647255421095936/1.webp",
     "fr": "Gris",
     "de": "Grau",
@@ -713,12 +1092,20 @@ window.PS_PRODUCTS = [
     "en": "Rust",
     "es": "Teja",
     "price": 57.9,
+    "size": null,
     "image": "assets/p/1420647255421095936/5.webp",
     "fr": "Rouille",
     "de": "Rost",
     "it": "Ruggine"
    }
   ],
+  "size": {
+   "en": "55 × 52.5 × 72 cm",
+   "es": "55 × 52,5 × 72 cm",
+   "fr": "55 × 52,5 × 72 cm",
+   "de": "55 × 52,5 × 72 cm",
+   "it": "55 × 52,5 × 72 cm"
+  },
   "days": "10–20",
   "link": "",
   "cj": {
@@ -769,6 +1156,7 @@ window.PS_PRODUCTS = [
     "en": "Style A",
     "es": "Modelo A",
     "price": 194.9,
+    "size": null,
     "image": "assets/p/1604724115854864384/v-1604724115942944768.webp",
     "fr": "Modèle A",
     "de": "Modell A",
@@ -779,12 +1167,20 @@ window.PS_PRODUCTS = [
     "en": "Style B",
     "es": "Modelo B",
     "price": 193.9,
+    "size": null,
     "image": "assets/p/1604724115854864384/v-1604724115947139072.webp",
     "fr": "Modèle B",
     "de": "Modell B",
     "it": "Modello B"
    }
   ],
+  "size": {
+   "en": "255–265 cm high · base 40 × 40 cm",
+   "es": "255–265 cm de alto · base de 40 × 40 cm",
+   "fr": "255–265 cm de haut · base 40 × 40 cm",
+   "de": "255–265 cm hoch · Sockel 40 × 40 cm",
+   "it": "alta 255–265 cm · base 40 × 40 cm"
+  },
   "days": "10–20",
   "link": "",
   "cj": {
@@ -832,6 +1228,13 @@ window.PS_PRODUCTS = [
    "desc": "Una tabla fina de sisal natural con marco de madera, de 45 × 16 cm. Cuélgala en la pared o déjala en el suelo: protege el sofá y queda como un detalle decorativo discreto."
   },
   "variants": [],
+  "size": {
+   "en": "45 × 16 cm",
+   "es": "45 × 16 cm",
+   "fr": "45 × 16 cm",
+   "de": "45 × 16 cm",
+   "it": "45 × 16 cm"
+  },
   "days": "10–20",
   "link": "",
   "cj": {
@@ -878,6 +1281,13 @@ window.PS_PRODUCTS = [
    "desc": "Un puente de pino y sisal que se monta en la pared, de 90 cm con soportes incluidos. Convierte una pared vacía en un paseo para tu gato."
   },
   "variants": [],
+  "size": {
+   "en": "90 cm long",
+   "es": "90 cm de largo",
+   "fr": "90 cm de long",
+   "de": "90 cm lang",
+   "it": "90 cm di lunghezza"
+  },
   "days": "10–20",
   "link": "",
   "cj": {
@@ -928,6 +1338,7 @@ window.PS_PRODUCTS = [
     "en": "Grey",
     "es": "Gris",
     "price": 46.9,
+    "size": null,
     "image": "assets/p/1397013413267378176/v-1397013414689247232.webp",
     "fr": "Gris",
     "de": "Grau",
@@ -938,12 +1349,20 @@ window.PS_PRODUCTS = [
     "en": "Blue",
     "es": "Azul",
     "price": 46.9,
+    "size": null,
     "image": "assets/p/1397013413267378176/v-1397013414739578880.webp",
     "fr": "Bleu",
     "de": "Blau",
     "it": "Blu"
    }
   ],
+  "size": {
+   "en": "Bed 56.5 × 30 cm",
+   "es": "Cama de 56,5 × 30 cm",
+   "fr": "Couchage 56,5 × 30 cm",
+   "de": "Liegefläche 56,5 × 30 cm",
+   "it": "Seduta 56,5 × 30 cm"
+  },
   "days": "10–20",
   "link": "",
   "cj": {
@@ -995,6 +1414,7 @@ window.PS_PRODUCTS = [
     "en": "Honey",
     "es": "Miel",
     "price": 38.9,
+    "size": null,
     "image": "",
     "fr": "Miel",
     "de": "Honig",
@@ -1005,12 +1425,20 @@ window.PS_PRODUCTS = [
     "en": "Natural",
     "es": "Natural",
     "price": 38.9,
+    "size": null,
     "image": "assets/p/1839871492109520896/v-1839871492327624705.webp",
     "fr": "Naturel",
     "de": "Natur",
     "it": "Naturale"
    }
   ],
+  "size": {
+   "en": "Ø 40 × 22 cm",
+   "es": "Ø 40 × 22 cm",
+   "fr": "Ø 40 × 22 cm",
+   "de": "Ø 40 × 22 cm",
+   "it": "Ø 40 × 22 cm"
+  },
   "days": "7–14",
   "link": "",
   "cj": {
@@ -1057,6 +1485,13 @@ window.PS_PRODUCTS = [
    "desc": "Una hamaca de macramé anudada a mano que cuelga de un gancho en el techo. Decoración bohemia que tu gato sí usará."
   },
   "variants": [],
+  "size": {
+   "en": "85 cm high · Ø 30 cm",
+   "es": "85 cm de alto · Ø 30 cm",
+   "fr": "85 cm de haut · Ø 30 cm",
+   "de": "85 cm hoch · Ø 30 cm",
+   "it": "alta 85 cm · Ø 30 cm"
+  },
   "days": "10–20",
   "link": "",
   "cj": {
@@ -1108,6 +1543,7 @@ window.PS_PRODUCTS = [
     "en": "Blue",
     "es": "Azul",
     "price": 88.9,
+    "size": null,
     "image": "assets/p/1720269250180427776/v-1720269250272702464.webp",
     "fr": "Bleu",
     "de": "Blau",
@@ -1118,12 +1554,20 @@ window.PS_PRODUCTS = [
     "en": "Beige",
     "es": "Beige",
     "price": 88.9,
+    "size": null,
     "image": "assets/p/1720269250180427776/v-1720269250419503104.webp",
     "fr": "Beige",
     "de": "Beige",
     "it": "Beige"
    }
   ],
+  "size": {
+   "en": "68 × 35 × 33 cm",
+   "es": "68 × 35 × 33 cm",
+   "fr": "68 × 35 × 33 cm",
+   "de": "68 × 35 × 33 cm",
+   "it": "68 × 35 × 33 cm"
+  },
   "days": "10–20",
   "link": "",
   "cj": {
@@ -1149,53 +1593,6 @@ window.PS_PRODUCTS = [
   }
  },
  {
-  "id": "potted-plant-scratching-post",
-  "cat": "furniture",
-  "hero": false,
-  "price": 83.9,
-  "isNew": false,
-  "images": [
-   "assets/p/1491680793511202816/1.webp",
-   "assets/p/1491680793511202816/2.webp",
-   "assets/p/1491680793511202816/3.webp",
-   "assets/p/1491680793511202816/4.webp"
-  ],
-  "en": {
-   "name": "Potted-plant scratching post",
-   "short": "Sisal, looks like a plant",
-   "desc": "A sisal scratching post disguised as a potted plant. It blends into your decor while saving your sofa."
-  },
-  "es": {
-   "name": "Rascador maceta",
-   "short": "Sisal, parece una planta",
-   "desc": "Un rascador de sisal disfrazado de planta en maceta. Se integra en la decoración y salva tu sofá."
-  },
-  "variants": [],
-  "days": "10–20",
-  "link": "",
-  "cj": {
-   "pid": "1491680793511202816",
-   "vid": "1491680793624449024",
-   "from": "CN",
-   "logistic": "CJPacket Ordinary E"
-  },
-  "fr": {
-   "name": "Griffoir plante en pot",
-   "short": "Sisal, allure de plante",
-   "desc": "Un griffoir en sisal déguisé en plante en pot. Il se fond dans votre déco tout en épargnant votre canapé."
-  },
-  "de": {
-   "name": "Kratzbaum im Topfpflanzen-Look",
-   "short": "Sisal, sieht aus wie eine Pflanze",
-   "desc": "Ein Sisal-Kratzstamm, getarnt als Topfpflanze. Fügt sich in Ihre Einrichtung ein und schont Ihr Sofa."
-  },
-  "it": {
-   "name": "Tiragraffi a forma di pianta",
-   "short": "Sisal, sembra una pianta",
-   "desc": "Un tiragraffi in sisal travestito da pianta in vaso. Si mimetizza con l'arredo e salva il divano."
-  }
- },
- {
   "id": "corner-scratching-post",
   "cat": "furniture",
   "hero": false,
@@ -1217,6 +1614,13 @@ window.PS_PRODUCTS = [
    "desc": "Un poste de madera maciza revestido de sisal natural que se ajusta a la esquina de una pared o del sofá, de 45 cm de alto. Rascan donde les gusta, con una pieza que se integra en la casa."
   },
   "variants": [],
+  "size": {
+   "en": "45 cm high",
+   "es": "45 cm de alto",
+   "fr": "45 cm de haut",
+   "de": "45 cm hoch",
+   "it": "alto 45 cm"
+  },
   "days": "10–20",
   "link": "",
   "cj": {
@@ -1261,6 +1665,13 @@ window.PS_PRODUCTS = [
    "desc": "Un cuenco redondo y bajo tejido en sisal natural. Los gatos rascan el borde y se acurrucan dentro: rascador y cama en una sola pieza, sencilla y natural."
   },
   "variants": [],
+  "size": {
+   "en": "Ø 50 cm",
+   "es": "Ø 50 cm",
+   "fr": "Ø 50 cm",
+   "de": "Ø 50 cm",
+   "it": "Ø 50 cm"
+  },
   "days": "10–20",
   "link": "",
   "cj": {
@@ -1306,6 +1717,13 @@ window.PS_PRODUCTS = [
    "desc": "Una estructura de madera maciza con una tabla curva de cartón ondulado que se coloca en tres ángulos: tumbona baja, rampa o rascador vertical. Unos 55 × 32 cm; la tabla se cambia fácilmente."
   },
   "variants": [],
+  "size": {
+   "en": "55 × 32.5 × 13 cm",
+   "es": "55 × 32,5 × 13 cm",
+   "fr": "55 × 32,5 × 13 cm",
+   "de": "55 × 32,5 × 13 cm",
+   "it": "55 × 32,5 × 13 cm"
+  },
   "days": "10–20",
   "link": "",
   "cj": {
@@ -1357,6 +1775,7 @@ window.PS_PRODUCTS = [
     "en": "Grey & blush",
     "es": "Gris y rosa empolvado",
     "price": 40.9,
+    "size": null,
     "image": "assets/p/1656918128917491712/v-1656918128984600576.webp",
     "fr": "Gris et rose poudré",
     "de": "Grau und Puderrosa",
@@ -1367,12 +1786,20 @@ window.PS_PRODUCTS = [
     "en": "Grey & blue",
     "es": "Gris y azul",
     "price": 40.9,
+    "size": null,
     "image": "assets/p/1656918128917491712/v-1656918129039126528.webp",
     "fr": "Gris et bleu",
     "de": "Grau und Blau",
     "it": "Grigio e blu"
    }
   ],
+  "size": {
+   "en": "47 × 38 × 21 cm",
+   "es": "47 × 38 × 21 cm",
+   "fr": "47 × 38 × 21 cm",
+   "de": "47 × 38 × 21 cm",
+   "it": "47 × 38 × 21 cm"
+  },
   "days": "10–20",
   "link": "",
   "cj": {
@@ -1398,72 +1825,6 @@ window.PS_PRODUCTS = [
   }
  },
  {
-  "id": "pine-wall-steps",
-  "cat": "furniture",
-  "hero": false,
-  "price": 49.9,
-  "isNew": false,
-  "images": [
-   "assets/p/1392391838056452096/1.webp",
-   "assets/p/1392391838056452096/4.webp"
-  ],
-  "en": {
-   "name": "Pine wall steps",
-   "short": "Solid pine and sisal, set of four",
-   "desc": "Four solid-pine steps faced with sisal on a single wall mount, so your cat can climb up to shelves and bridges. Choose left- or right-facing to suit your wall."
-  },
-  "es": {
-   "name": "Escalera de pared de pino",
-   "short": "Pino macizo y sisal, cuatro peldaños",
-   "desc": "Cuatro peldaños de pino macizo revestidos de sisal en un único soporte de pared, para que tu gato suba a baldas y puentes. Elige la versión hacia la izquierda o hacia la derecha según tu pared."
-  },
-  "variants": [
-   {
-    "vid": "1392391839415406592",
-    "en": "Left-facing",
-    "es": "Hacia la izquierda",
-    "price": 49.9,
-    "image": "assets/p/1392391838056452096/v-1392391839415406592.webp",
-    "fr": "Vers la gauche",
-    "de": "Linksläufig",
-    "it": "Verso sinistra"
-   },
-   {
-    "vid": "1392391839423795200",
-    "en": "Right-facing",
-    "es": "Hacia la derecha",
-    "price": 49.9,
-    "image": "assets/p/1392391838056452096/v-1392391839423795200.webp",
-    "fr": "Vers la droite",
-    "de": "Rechtsläufig",
-    "it": "Verso destra"
-   }
-  ],
-  "days": "10–20",
-  "link": "",
-  "cj": {
-   "pid": "1392391838056452096",
-   "vid": "1392391839415406592",
-   "from": "CN",
-   "logistic": "CJPacket Ordinary E"
-  },
-  "fr": {
-   "name": "Escalier mural en pin",
-   "short": "Pin massif et sisal, quatre marches",
-   "desc": "Quatre marches en pin massif revêtues de sisal sur une seule fixation murale, pour que votre chat grimpe jusqu'aux étagères et ponts. Version gauche ou droite selon votre mur."
-  },
-  "de": {
-   "name": "Wandtreppe aus Kiefer",
-   "short": "Massive Kiefer und Sisal, vier Stufen",
-   "desc": "Vier Stufen aus massiver Kiefer mit Sisal an einer einzigen Wandhalterung, damit Ihre Katze zu Regalen und Brücken hinaufklettern kann. Links- oder rechtsläufig, passend zu Ihrer Wand."
-  },
-  "it": {
-   "name": "Scaletta da parete in pino",
-   "short": "Pino massello e sisal, quattro gradini",
-   "desc": "Quattro gradini in pino massello rivestiti di sisal su un unico supporto a parete, per far salire il gatto fino a mensole e ponti. Versione sinistra o destra in base alla parete."
-  }
- },
- {
   "id": "wall-mounted-cat-perch",
   "cat": "furniture",
   "hero": false,
@@ -1484,6 +1845,13 @@ window.PS_PRODUCTS = [
    "desc": "Un mirador de madera maciza con cojín de peluche desenfundable, de 62 × 38 cm, que se fija a la pared bajo una ventana. Un balcón calentito desde el que tu gato ve pasar el mundo."
   },
   "variants": [],
+  "size": {
+   "en": "62 × 38 cm",
+   "es": "62 × 38 cm",
+   "fr": "62 × 38 cm",
+   "de": "62 × 38 cm",
+   "it": "62 × 38 cm"
+  },
   "days": "10–20",
   "link": "",
   "cj": {
@@ -1506,72 +1874,6 @@ window.PS_PRODUCTS = [
    "name": "Mensola da parete per gatti",
    "short": "Legno massello, 62 × 38 cm, cuscino",
    "desc": "Una mensola in legno massello con cuscino in peluche sfoderabile, 62 × 38 cm, da fissare alla parete sotto una finestra. Un belvedere caldo da cui il gatto guarda il mondo passare."
-  }
- },
- {
-  "id": "window-sun-lounger",
-  "cat": "furniture",
-  "hero": false,
-  "price": 61.9,
-  "isNew": false,
-  "images": [
-   "assets/p/1389755079975899136/5.webp",
-   "assets/p/1389755079975899136/1.webp"
-  ],
-  "en": {
-   "name": "Window sun lounger",
-   "short": "Curved cradle, plush pad",
-   "desc": "A curved cradle that holds to the window with strong suction cups, lined with a soft plush pad. Your cat basks in the sun without taking up any floor space."
-  },
-  "es": {
-   "name": "Tumbona solar de ventana",
-   "short": "Cuna curva, cojín de peluche",
-   "desc": "Una cuna curva que se sujeta a la ventana con ventosas firmes y lleva un cojín de peluche suave. Tu gato toma el sol sin ocupar espacio en el suelo."
-  },
-  "variants": [
-   {
-    "vid": "1389755081339047936",
-    "en": "Grey",
-    "es": "Gris",
-    "price": 61.9,
-    "image": "assets/p/1389755079975899136/v-1389755081339047936.webp",
-    "fr": "Gris",
-    "de": "Grau",
-    "it": "Grigio"
-   },
-   {
-    "vid": "1389755081372602368",
-    "en": "White",
-    "es": "Blanco",
-    "price": 61.9,
-    "image": "assets/p/1389755079975899136/v-1389755081372602368.webp",
-    "fr": "Blanc",
-    "de": "Weiß",
-    "it": "Bianco"
-   }
-  ],
-  "days": "7–14",
-  "link": "",
-  "cj": {
-   "pid": "1389755079975899136",
-   "vid": "1389755081339047936",
-   "from": "CN",
-   "logistic": "CJPacket Eub"
-  },
-  "fr": {
-   "name": "Transat solaire de fenêtre",
-   "short": "Berceau incurvé, coussin peluche",
-   "desc": "Un berceau incurvé qui tient à la vitre grâce à de solides ventouses, garni d'un coussin en peluche doux. Votre chat se dore au soleil sans prendre de place au sol."
-  },
-  "de": {
-   "name": "Sonnenliege fürs Fenster",
-   "short": "Gebogene Wiege, Plüschkissen",
-   "desc": "Eine gebogene Liege, die mit starken Saugnäpfen am Fenster hält, mit weichem Plüschkissen. Ihre Katze sonnt sich, ohne Platz auf dem Boden zu beanspruchen."
-  },
-  "it": {
-   "name": "Sdraio solare da finestra",
-   "short": "Culla curva, cuscino in peluche",
-   "desc": "Una culla curva che si fissa al vetro con robuste ventose, foderata da un morbido cuscino in peluche. Il gatto prende il sole senza occupare spazio sul pavimento."
   }
  },
  {
@@ -1602,6 +1904,7 @@ window.PS_PRODUCTS = [
     "en": "Cream",
     "es": "Crema",
     "price": 84.9,
+    "size": null,
     "image": "assets/p/1723249618810576896/1.webp",
     "fr": "Crème",
     "de": "Creme",
@@ -1612,6 +1915,7 @@ window.PS_PRODUCTS = [
     "en": "Grey",
     "es": "Gris",
     "price": 84.9,
+    "size": null,
     "image": "assets/p/1723249618810576896/5.webp",
     "fr": "Gris",
     "de": "Grau",
@@ -1622,12 +1926,20 @@ window.PS_PRODUCTS = [
     "en": "Mustard",
     "es": "Mostaza",
     "price": 84.9,
+    "size": null,
     "image": "assets/p/1723249618810576896/2.webp",
     "fr": "Moutarde",
     "de": "Senf",
     "it": "Senape"
    }
   ],
+  "size": {
+   "en": "52 × 47 × 50 cm",
+   "es": "52 × 47 × 50 cm",
+   "fr": "52 × 47 × 50 cm",
+   "de": "52 × 47 × 50 cm",
+   "it": "52 × 47 × 50 cm"
+  },
   "days": "10–20",
   "link": "",
   "cj": {
@@ -1650,52 +1962,6 @@ window.PS_PRODUCTS = [
    "name": "Casetta in legno",
    "short": "Legno massello, 52 × 47 × 50 cm",
    "desc": "Una casetta in legno massello con tetto in tessuto morbido e finestra rotonda, 52 × 47 × 50 cm. Un angolo tranquillo e tutto suo per un gatto o un cane piccolo."
-  }
- },
- {
-  "id": "quilted-pet-backpack",
-  "cat": "walk",
-  "hero": false,
-  "price": 51.9,
-  "isNew": true,
-  "images": [
-   "assets/p/2406120257011628600/3.webp",
-   "assets/p/2406120257011628600/4.webp",
-   "assets/p/2406120257011628600/5.webp"
-  ],
-  "en": {
-   "name": "Quilted pet backpack",
-   "short": "With window and curtain",
-   "desc": "A quilted backpack carrier with a mesh window and a curtain for when your pet wants privacy. Reinforced so it doesn't collapse."
-  },
-  "es": {
-   "name": "Mochila acolchada para mascotas",
-   "short": "Con ventana y cortina",
-   "desc": "Una mochila de transporte acolchada con ventana de malla y cortina para cuando tu mascota quiere intimidad. Reforzada para que no se hunda."
-  },
-  "variants": [],
-  "days": "10–20",
-  "link": "",
-  "cj": {
-   "pid": "2406120257011628600",
-   "vid": "2406140238441610700",
-   "from": "CN",
-   "logistic": "CJPacket Ordinary E"
-  },
-  "fr": {
-   "name": "Sac à dos matelassé pour animaux",
-   "short": "Avec fenêtre et rideau",
-   "desc": "Un sac à dos de transport matelassé avec fenêtre en maille et un rideau pour quand votre animal veut de l'intimité. Renforcé pour ne pas s'affaisser."
-  },
-  "de": {
-   "name": "Gesteppter Haustier-Rucksack",
-   "short": "Mit Fenster und Vorhang",
-   "desc": "Ein gesteppter Transportrucksack mit Netzfenster und Vorhang, wenn Ihr Tier Ruhe möchte. Verstärkt, damit er nicht in sich zusammenfällt."
-  },
-  "it": {
-   "name": "Zaino trapuntato per animali",
-   "short": "Con finestra e tendina",
-   "desc": "Uno zaino trasportino trapuntato con finestra in rete e una tendina per quando il tuo animale vuole privacy. Rinforzato per non afflosciarsi."
   }
  },
  {
@@ -1725,6 +1991,7 @@ window.PS_PRODUCTS = [
     "en": "Beige",
     "es": "Beige",
     "price": 66.9,
+    "size": null,
     "image": "assets/p/2411020309271602400/v-2411020309271602600.webp",
     "fr": "Beige",
     "de": "Beige",
@@ -1735,12 +2002,20 @@ window.PS_PRODUCTS = [
     "en": "Gray",
     "es": "Gris",
     "price": 66.9,
+    "size": null,
     "image": "assets/p/2411020309271602400/v-2411020309271602700.webp",
     "fr": "Gris",
     "de": "Grau",
     "it": "Grigio"
    }
   ],
+  "size": {
+   "en": "45 × 26 × 23 cm",
+   "es": "45 × 26 × 23 cm",
+   "fr": "45 × 26 × 23 cm",
+   "de": "45 × 26 × 23 cm",
+   "it": "45 × 26 × 23 cm"
+  },
   "days": "10–20",
   "link": "",
   "cj": {
@@ -1786,6 +2061,7 @@ window.PS_PRODUCTS = [
    "desc": "Una correa extensible con mango ergonómico y bloqueo antideslizante, que da libertad a tu perro sin perder el control."
   },
   "variants": [],
+  "size": null,
   "days": "8–15",
   "link": "",
   "cj": {
@@ -1837,6 +2113,13 @@ window.PS_PRODUCTS = [
     "en": "Black · S",
     "es": "Negro · S",
     "price": 28.9,
+    "size": {
+     "en": "Neck 26.5–36 cm",
+     "es": "Cuello 26,5–36 cm",
+     "fr": "Cou 26,5–36 cm",
+     "de": "Hals 26,5–36 cm",
+     "it": "Collo 26,5–36 cm"
+    },
     "image": "assets/p/1506862833064226816/3.webp",
     "fr": "Noir · S",
     "de": "Schwarz · S",
@@ -1847,6 +2130,13 @@ window.PS_PRODUCTS = [
     "en": "Black · M",
     "es": "Negro · M",
     "price": 29.9,
+    "size": {
+     "en": "Neck 31–45 cm",
+     "es": "Cuello 31–45 cm",
+     "fr": "Cou 31–45 cm",
+     "de": "Hals 31–45 cm",
+     "it": "Collo 31–45 cm"
+    },
     "image": "assets/p/1506862833064226816/3.webp",
     "fr": "Noir · M",
     "de": "Schwarz · M",
@@ -1857,6 +2147,13 @@ window.PS_PRODUCTS = [
     "en": "Black · L",
     "es": "Negro · L",
     "price": 30.9,
+    "size": {
+     "en": "Neck 41.5–55 cm",
+     "es": "Cuello 41,5–55 cm",
+     "fr": "Cou 41,5–55 cm",
+     "de": "Hals 41,5–55 cm",
+     "it": "Collo 41,5–55 cm"
+    },
     "image": "assets/p/1506862833064226816/3.webp",
     "fr": "Noir · L",
     "de": "Schwarz · L",
@@ -1867,6 +2164,13 @@ window.PS_PRODUCTS = [
     "en": "Cognac · S",
     "es": "Coñac · S",
     "price": 28.9,
+    "size": {
+     "en": "Neck 26.5–36 cm",
+     "es": "Cuello 26,5–36 cm",
+     "fr": "Cou 26,5–36 cm",
+     "de": "Hals 26,5–36 cm",
+     "it": "Collo 26,5–36 cm"
+    },
     "image": "assets/p/1506862833064226816/2.webp",
     "fr": "Cognac · S",
     "de": "Cognac · S",
@@ -1877,6 +2181,13 @@ window.PS_PRODUCTS = [
     "en": "Cognac · M",
     "es": "Coñac · M",
     "price": 29.9,
+    "size": {
+     "en": "Neck 31–45 cm",
+     "es": "Cuello 31–45 cm",
+     "fr": "Cou 31–45 cm",
+     "de": "Hals 31–45 cm",
+     "it": "Collo 31–45 cm"
+    },
     "image": "assets/p/1506862833064226816/2.webp",
     "fr": "Cognac · M",
     "de": "Cognac · M",
@@ -1887,6 +2198,13 @@ window.PS_PRODUCTS = [
     "en": "Cognac · L",
     "es": "Coñac · L",
     "price": 30.9,
+    "size": {
+     "en": "Neck 41.5–55 cm",
+     "es": "Cuello 41,5–55 cm",
+     "fr": "Cou 41,5–55 cm",
+     "de": "Hals 41,5–55 cm",
+     "it": "Collo 41,5–55 cm"
+    },
     "image": "assets/p/1506862833064226816/2.webp",
     "fr": "Cognac · L",
     "de": "Cognac · L",
@@ -1897,6 +2215,13 @@ window.PS_PRODUCTS = [
     "en": "Olive · S",
     "es": "Oliva · S",
     "price": 28.9,
+    "size": {
+     "en": "Neck 26.5–36 cm",
+     "es": "Cuello 26,5–36 cm",
+     "fr": "Cou 26,5–36 cm",
+     "de": "Hals 26,5–36 cm",
+     "it": "Collo 26,5–36 cm"
+    },
     "image": "assets/p/1506862833064226816/1.webp",
     "fr": "Olive · S",
     "de": "Oliv · S",
@@ -1907,6 +2232,13 @@ window.PS_PRODUCTS = [
     "en": "Olive · M",
     "es": "Oliva · M",
     "price": 29.9,
+    "size": {
+     "en": "Neck 31–45 cm",
+     "es": "Cuello 31–45 cm",
+     "fr": "Cou 31–45 cm",
+     "de": "Hals 31–45 cm",
+     "it": "Collo 31–45 cm"
+    },
     "image": "assets/p/1506862833064226816/1.webp",
     "fr": "Olive · M",
     "de": "Oliv · M",
@@ -1917,12 +2249,26 @@ window.PS_PRODUCTS = [
     "en": "Olive · L",
     "es": "Oliva · L",
     "price": 30.9,
+    "size": {
+     "en": "Neck 41.5–55 cm",
+     "es": "Cuello 41,5–55 cm",
+     "fr": "Cou 41,5–55 cm",
+     "de": "Hals 41,5–55 cm",
+     "it": "Collo 41,5–55 cm"
+    },
     "image": "assets/p/1506862833064226816/1.webp",
     "fr": "Olive · L",
     "de": "Oliv · L",
     "it": "Oliva · L"
    }
   ],
+  "size": {
+   "en": "Neck 26.5–55 cm",
+   "es": "Cuello 26,5–55 cm",
+   "fr": "Cou 26,5–55 cm",
+   "de": "Hals 26,5–55 cm",
+   "it": "Collo 26,5–55 cm"
+  },
   "days": "7–13",
   "link": "",
   "cj": {
@@ -1973,6 +2319,13 @@ window.PS_PRODUCTS = [
     "en": "S",
     "es": "S",
     "price": 28.9,
+    "size": {
+     "en": "Neck 19–29 cm · chest 22–35 cm",
+     "es": "Cuello 19–29 cm · pecho 22–35 cm",
+     "fr": "Cou 19–29 cm · poitrail 22–35 cm",
+     "de": "Hals 19–29 cm · Brust 22–35 cm",
+     "it": "Collo 19–29 cm · torace 22–35 cm"
+    },
     "image": "",
     "fr": "S",
     "de": "S",
@@ -1983,6 +2336,13 @@ window.PS_PRODUCTS = [
     "en": "M",
     "es": "M",
     "price": 28.9,
+    "size": {
+     "en": "Neck 27–41 cm · chest 31–59 cm",
+     "es": "Cuello 27–41 cm · pecho 31–59 cm",
+     "fr": "Cou 27–41 cm · poitrail 31–59 cm",
+     "de": "Hals 27–41 cm · Brust 31–59 cm",
+     "it": "Collo 27–41 cm · torace 31–59 cm"
+    },
     "image": "",
     "fr": "M",
     "de": "M",
@@ -1993,6 +2353,13 @@ window.PS_PRODUCTS = [
     "en": "L",
     "es": "L",
     "price": 28.9,
+    "size": {
+     "en": "Neck 35–55 cm · chest 40–75 cm",
+     "es": "Cuello 35–55 cm · pecho 40–75 cm",
+     "fr": "Cou 35–55 cm · poitrail 40–75 cm",
+     "de": "Hals 35–55 cm · Brust 40–75 cm",
+     "it": "Collo 35–55 cm · torace 40–75 cm"
+    },
     "image": "",
     "fr": "L",
     "de": "L",
@@ -2003,12 +2370,26 @@ window.PS_PRODUCTS = [
     "en": "XL",
     "es": "XL",
     "price": 28.9,
+    "size": {
+     "en": "Neck 42–70 cm · chest 49–90 cm",
+     "es": "Cuello 42–70 cm · pecho 49–90 cm",
+     "fr": "Cou 42–70 cm · poitrail 49–90 cm",
+     "de": "Hals 42–70 cm · Brust 49–90 cm",
+     "it": "Collo 42–70 cm · torace 49–90 cm"
+    },
     "image": "",
     "fr": "XL",
     "de": "XL",
     "it": "XL"
    }
   ],
+  "size": {
+   "en": "Chest 22–90 cm",
+   "es": "Pecho 22–90 cm",
+   "fr": "Poitrail 22–90 cm",
+   "de": "Brust 22–90 cm",
+   "it": "Torace 22–90 cm"
+  },
   "days": "10–20",
   "link": "",
   "cj": {
@@ -2061,6 +2442,7 @@ window.PS_PRODUCTS = [
     "en": "Brown",
     "es": "Marrón",
     "price": 27.9,
+    "size": null,
     "image": "assets/p/2611261008351604000/3.webp",
     "fr": "Marron",
     "de": "Braun",
@@ -2071,6 +2453,7 @@ window.PS_PRODUCTS = [
     "en": "Olive",
     "es": "Oliva",
     "price": 27.9,
+    "size": null,
     "image": "assets/p/2611261008351604000/4.webp",
     "fr": "Olive",
     "de": "Oliv",
@@ -2081,12 +2464,20 @@ window.PS_PRODUCTS = [
     "en": "Black",
     "es": "Negro",
     "price": 27.9,
+    "size": null,
     "image": "assets/p/2611261008351604000/5.webp",
     "fr": "Noir",
     "de": "Schwarz",
     "it": "Nero"
    }
   ],
+  "size": {
+   "en": "Open 21 × 23.5 cm · folded 6.7 × 10 cm",
+   "es": "Abierta 21 × 23,5 cm · plegada 6,7 × 10 cm",
+   "fr": "Ouverte 21 × 23,5 cm · pliée 6,7 × 10 cm",
+   "de": "Offen 21 × 23,5 cm · gefaltet 6,7 × 10 cm",
+   "it": "Aperto 21 × 23,5 cm · chiuso 6,7 × 10 cm"
+  },
   "days": "10–20",
   "link": "",
   "cj": {
