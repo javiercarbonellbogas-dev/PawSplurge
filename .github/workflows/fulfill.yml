@@ -26,6 +26,7 @@ jobs:
           STRIPE_API_KEY: ${{ secrets.STRIPE_API_KEY }}
           CJ_API_KEY: ${{ secrets.CJ_API_KEY }}
           CJ_LIVE_ORDERS: ${{ vars.CJ_LIVE_ORDERS }}
+          CJ_PAY_WITH_BALANCE: ${{ vars.CJ_PAY_WITH_BALANCE }}
         run: python scripts/fulfill.py
       - name: Save processed orders
         if: always()

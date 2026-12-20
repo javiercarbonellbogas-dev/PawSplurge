@@ -3,8 +3,9 @@
 
 Runs on GitHub Actions every 15 minutes:
 1. Reads completed, paid Stripe Checkout Sessions created by the store's Payment Links.
-2. For each session not yet processed, creates the order in CJdropshipping and pays it
-   with the CJ account balance (payType=2).
+2. For each session not yet processed, creates the order in CJdropshipping. With the repository
+   variable CJ_PAY_WITH_BALANCE=true it is also paid with the CJ wallet (payType=2); otherwise it is
+   only created (payType=3) and waits in MyCJ to be paid by card or PayPal.
 3. Records the session in data/processed.json so it is never sent twice. CJ also treats
    orderNumber (= Stripe session id) as idempotent: resubmitting returns the existing order.
 
@@ -32,6 +33,7 @@ LOOKBACK_DAYS = 7
 STORE_TAG = "pawsplurge"
 DEFAULT_LOGISTIC = os.environ.get("CJ_DEFAULT_LOGISTIC", "CJPacket Ordinary")
 DEFAULT_FROM = os.environ.get("CJ_DEFAULT_FROM", "CN")
+PAY_WITH_BALANCE = os.environ.get("CJ_PAY_WITH_BALANCE", "").lower() == "true"
 
 
 def die(msg):
@@ -142,7 +144,7 @@ def build_order(session, items):
         "email": cust.get("email") or "",
         "logisticName": logistics.pop(),
         "fromCountryCode": from_codes.pop(),
-        "payType": 2,
+        "payType": 2 if PAY_WITH_BALANCE else 3,
         "remark": "PawSplurge",
         "products": products,
     }
@@ -159,7 +161,8 @@ def main():
     live_orders = os.environ.get("CJ_LIVE_ORDERS", "").lower() == "true"
     # Real CJ orders (which spend CJ balance) only when the repo variable CJ_LIVE_ORDERS is "true".
     dry_run = not live_orders
-    print(f"Stripe mode: {'TEST' if test_mode else 'LIVE'}; CJ orders: {'DRY RUN' if dry_run else 'REAL'}")
+    print(f"Stripe mode: {'TEST' if test_mode else 'LIVE'}; CJ orders: {'DRY RUN' if dry_run else 'REAL'}; "
+          f"CJ payment: {'wallet balance' if PAY_WITH_BALANCE else 'created only, pay in MyCJ'}")
 
     state = load_state()
     done = state.setdefault("processed", {})
