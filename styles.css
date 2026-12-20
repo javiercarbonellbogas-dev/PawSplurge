@@ -125,3 +125,12 @@ button{font:inherit;cursor:pointer}
 .legal p{line-height:1.7;margin:0 0 12px;color:#3d3838}
 
 .note.big{color:var(--rose);font-weight:500}
+/* sections that are also .wrap keep their side margins (.sec resets padding) */
+.sec.wrap{padding-left:28px;padding-right:28px}
+@media (max-width:600px){
+.wrap,.sec.wrap{padding-left:20px;padding-right:20px}
+.grid{gap:36px 16px}
+.prod h3{font-size:14px;line-height:1.35;margin-top:12px}
+.prod .meta{font-size:12px}
+.cats{gap:14px}
+}
