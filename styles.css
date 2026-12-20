@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Inter:wght@400;500;600&display=swap");
 :root{--bg:#fff;--soft:#f4f0ea;--ink:#1f1d1b;--mut:#76706a;--line:#e8e2da;--rose:#8c7462;--rosebg:#efe9e1}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 "Inter",system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
@@ -19,7 +19,7 @@ button{font:inherit;cursor:pointer}
 .nav a{padding:6px 0;border-bottom:1px solid transparent}
 .nav a:hover,.nav a.on{border-color:var(--ink)}
 .brand{font-family:"Cormorant Garamond",Georgia,serif;font-size:30px;font-weight:600;letter-spacing:.02em}
-.brand em{font-style:italic;color:var(--rose)}
+.brand em{font-style:italic;font-weight:500;color:var(--rose)}
 .tools{display:flex;justify-content:flex-end;align-items:center;gap:18px}
 .search{display:flex;align-items:center;border-bottom:1px solid var(--line);gap:6px}
 .search input{border:0;outline:0;font:inherit;width:150px;padding:6px 0;background:none}
@@ -134,3 +134,5 @@ button{font:inherit;cursor:pointer}
 .prod .meta{font-size:12px}
 .cats{gap:14px}
 }
+
+.brand{display:inline-flex;align-items:flex-start;gap:.07em}.brand .paw{width:.34em;height:.34em;margin-top:.05em;fill:var(--rose);flex:none}
