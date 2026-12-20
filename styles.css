@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&family=Pinyon+Script&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap");
 :root{--bg:#fff;--soft:#f4f0ea;--ink:#1f1d1b;--mut:#76706a;--line:#e8e2da;--rose:#8c7462;--rosebg:#efe9e1}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 "Inter",system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
@@ -34,7 +34,6 @@ button{font:inherit;cursor:pointer}
 .hero .txt{display:flex;flex-direction:column;justify-content:center;padding:60px 8%}
 .eyebrow{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--rose);margin-bottom:14px}
 .hero h1{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;font-size:clamp(42px,5vw,68px);line-height:1.04;margin:0 0 18px}
-.hero h1 .sw{font-family:"Pinyon Script","Cormorant Garamond",serif;font-weight:400;font-size:1.3em;line-height:0;margin-right:-.06em}
 .hero p{color:var(--mut);font-size:16px;max-width:420px;margin:0 0 30px}
 .btn{display:inline-block;background:var(--ink);color:#fff;padding:15px 34px;font-size:13px;letter-spacing:.1em;text-transform:uppercase;border:0}
 .btn.light{background:#fff;color:var(--ink);border:1px solid var(--ink)}
