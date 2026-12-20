@@ -123,3 +123,5 @@ button{font:inherit;cursor:pointer}
 .legal section{padding-top:24px;scroll-margin-top:120px}
 .legal h2{font-size:22px;margin:0 0 10px}
 .legal p{line-height:1.7;margin:0 0 12px;color:#3d3838}
+
+.note.big{color:var(--rose);font-weight:500}
