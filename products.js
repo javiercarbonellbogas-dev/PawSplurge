@@ -863,12 +863,12 @@ window.PS_PRODUCTS = [
   ],
   "en": {
    "name": "Handwoven rattan dog sofa",
-   "short": "Handmade, 79 × 43 cm",
+   "short": "Handmade",
    "desc": "A handwoven rattan pet sofa (79 × 43 × 37 cm) that looks like real living-room furniture. Add your own cushion and it becomes their favourite spot."
   },
   "es": {
    "name": "Sofá de ratán tejido a mano",
-   "short": "Hecho a mano, 79 × 43 cm",
+   "short": "Hecho a mano",
    "desc": "Un sofá de ratán tejido a mano (79 × 43 × 37 cm) que parece un mueble más del salón. Añade un cojín y será su rincón favorito."
   },
   "variants": [],
@@ -889,17 +889,17 @@ window.PS_PRODUCTS = [
   },
   "fr": {
    "name": "Canapé en rotin tressé main",
-   "short": "Fait main, 79 × 43 cm",
+   "short": "Fait main",
    "desc": "Un canapé pour animaux en rotin tressé à la main (79 × 43 × 37 cm), qui ressemble à un vrai meuble de salon. Ajoutez votre coussin et ce sera leur place préférée."
   },
   "de": {
    "name": "Handgeflochtenes Rattan-Hundesofa",
-   "short": "Handgemacht, 79 × 43 cm",
+   "short": "Handgemacht",
    "desc": "Ein handgeflochtenes Rattansofa für Haustiere (79 × 43 × 37 cm), das wie ein echtes Wohnzimmermöbel aussieht. Mit einem eigenen Kissen wird es zu ihrem Lieblingsplatz."
   },
   "it": {
    "name": "Divanetto in rattan intrecciato a mano",
-   "short": "Fatto a mano, 79 × 43 cm",
+   "short": "Fatto a mano",
    "desc": "Un divanetto per animali in rattan intrecciato a mano (79 × 43 × 37 cm) che sembra un vero mobile da salotto. Aggiungi un cuscino e diventerà il loro posto preferito."
   }
  },
@@ -1056,12 +1056,12 @@ window.PS_PRODUCTS = [
   ],
   "en": {
    "name": "Teepee on wooden legs",
-   "short": "Raised canvas, 55 × 52 × 72 cm",
+   "short": "Raised canvas",
    "desc": "A raised teepee on solid-wood legs with a soft cushion, about 55 × 52 × 72 cm. It keeps your cat off the cold floor and adds a calm, Scandinavian note to the room."
   },
   "es": {
    "name": "Tipi con patas de madera",
-   "short": "Lona elevada, 55 × 52 × 72 cm",
+   "short": "Lona elevada",
    "desc": "Un tipi elevado sobre patas de madera maciza con cojín mullido, de unos 55 × 52 × 72 cm. Aísla a tu gato del suelo frío y aporta un toque nórdico y sereno a la estancia."
   },
   "variants": [
@@ -1116,17 +1116,17 @@ window.PS_PRODUCTS = [
   },
   "fr": {
    "name": "Tipi sur pieds en bois",
-   "short": "Toile surélevée, 55 × 52 × 72 cm",
+   "short": "Toile surélevée",
    "desc": "Un tipi surélevé sur pieds en bois massif avec coussin moelleux, environ 55 × 52 × 72 cm. Il isole votre chat du sol froid et apporte une note scandinave et sereine à la pièce."
   },
   "de": {
    "name": "Tipi auf Holzbeinen",
-   "short": "Erhöhter Canvas, 55 × 52 × 72 cm",
+   "short": "Erhöhter Canvas",
    "desc": "Ein erhöhtes Tipi auf Beinen aus Massivholz mit weichem Kissen, etwa 55 × 52 × 72 cm. Hält Ihre Katze vom kalten Boden fern und bringt eine ruhige, skandinavische Note in den Raum."
   },
   "it": {
    "name": "Tepee con gambe in legno",
-   "short": "Tela rialzata, 55 × 52 × 72 cm",
+   "short": "Tela rialzata",
    "desc": "Un tepee rialzato su gambe in legno massello con cuscino morbido, circa 55 × 52 × 72 cm. Tiene il gatto lontano dal pavimento freddo e dà alla stanza un tocco nordico e sereno."
   }
  },
@@ -1219,12 +1219,12 @@ window.PS_PRODUCTS = [
   ],
   "en": {
    "name": "Wall-mounted sisal scratcher",
-   "short": "Wooden frame, 45 × 16 cm",
+   "short": "Wooden frame",
    "desc": "A slim board of natural sisal in a wooden frame, 45 × 16 cm. Hang it on the wall or lay it on the floor: it saves your sofa and reads as a quiet piece of decor."
   },
   "es": {
    "name": "Rascador de sisal de pared",
-   "short": "Marco de madera, 45 × 16 cm",
+   "short": "Marco de madera",
    "desc": "Una tabla fina de sisal natural con marco de madera, de 45 × 16 cm. Cuélgala en la pared o déjala en el suelo: protege el sofá y queda como un detalle decorativo discreto."
   },
   "variants": [],
@@ -1245,17 +1245,17 @@ window.PS_PRODUCTS = [
   },
   "fr": {
    "name": "Griffoir mural en sisal",
-   "short": "Cadre en bois, 45 × 16 cm",
+   "short": "Cadre en bois",
    "desc": "Une fine planche de sisal naturel dans un cadre en bois, 45 × 16 cm. À accrocher au mur ou à poser au sol : il protège votre canapé et se lit comme un discret élément de décoration."
   },
   "de": {
    "name": "Sisal-Kratzbrett für die Wand",
-   "short": "Holzrahmen, 45 × 16 cm",
+   "short": "Holzrahmen",
    "desc": "Ein schmales Brett aus Natursisal im Holzrahmen, 45 × 16 cm. An die Wand hängen oder auf den Boden legen: Es schont Ihr Sofa und wirkt wie ein dezentes Deko-Element."
   },
   "it": {
    "name": "Tiragraffi da parete in sisal",
-   "short": "Cornice in legno, 45 × 16 cm",
+   "short": "Cornice in legno",
    "desc": "Una sottile tavola di sisal naturale con cornice in legno, 45 × 16 cm. Da appendere al muro o appoggiare a terra: salva il divano e sembra un discreto elemento d'arredo."
   }
  },
@@ -1272,12 +1272,12 @@ window.PS_PRODUCTS = [
   ],
   "en": {
    "name": "Pine wall bridge",
-   "short": "90 cm, pine and sisal",
+   "short": "Pine and sisal",
    "desc": "A wall-mounted bridge in pine with sisal, 90 cm long including brackets. Turns any bare wall into a walkway for your cat."
   },
   "es": {
    "name": "Puente de pared de pino",
-   "short": "90 cm, pino y sisal",
+   "short": "Pino y sisal",
    "desc": "Un puente de pino y sisal que se monta en la pared, de 90 cm con soportes incluidos. Convierte una pared vacía en un paseo para tu gato."
   },
   "variants": [],
@@ -1298,17 +1298,17 @@ window.PS_PRODUCTS = [
   },
   "fr": {
    "name": "Pont mural en pin",
-   "short": "90 cm, pin et sisal",
+   "short": "Pin et sisal",
    "desc": "Un pont mural en pin et sisal de 90 cm, supports compris. Il transforme n'importe quel mur nu en passerelle pour votre chat."
   },
   "de": {
    "name": "Wandbrücke aus Kiefer",
-   "short": "90 cm, Kiefer und Sisal",
+   "short": "Kiefer und Sisal",
    "desc": "Eine Wandbrücke aus Kiefer und Sisal, 90 cm lang inklusive Halterungen. Verwandelt jede leere Wand in einen Laufsteg für Ihre Katze."
   },
   "it": {
    "name": "Ponte da parete in pino",
-   "short": "90 cm, pino e sisal",
+   "short": "Pino e sisal",
    "desc": "Un ponte da parete in pino e sisal lungo 90 cm, staffe incluse. Trasforma qualsiasi parete spoglia in una passerella per il tuo gatto."
   }
  },
@@ -1529,12 +1529,12 @@ window.PS_PRODUCTS = [
   ],
   "en": {
    "name": "Pet steps with hideaway",
-   "short": "68 × 35 × 33 cm, plush",
+   "short": "Plush",
    "desc": "Soft steps that help small dogs and cats reach the bed or sofa, with a hidden den underneath. 68 × 35 × 33 cm."
   },
   "es": {
    "name": "Escalera con escondite",
-   "short": "68 × 35 × 33 cm, de peluche",
+   "short": "De peluche",
    "desc": "Una escalera mullida para que perros pequeños y gatos suban a la cama o al sofá, con una guarida escondida debajo. 68 × 35 × 33 cm."
   },
   "variants": [
@@ -1578,17 +1578,17 @@ window.PS_PRODUCTS = [
   },
   "fr": {
    "name": "Escalier pour animaux avec cachette",
-   "short": "68 × 35 × 33 cm, peluche",
+   "short": "Peluche",
    "desc": "Des marches douces qui aident petits chiens et chats à monter sur le lit ou le canapé, avec une niche cachée en dessous. 68 × 35 × 33 cm."
   },
   "de": {
    "name": "Haustiertreppe mit Versteck",
-   "short": "68 × 35 × 33 cm, Plüsch",
+   "short": "Plüsch",
    "desc": "Weiche Stufen, die kleinen Hunden und Katzen aufs Bett oder Sofa helfen, mit einer versteckten Höhle darunter. 68 × 35 × 33 cm."
   },
   "it": {
    "name": "Scaletta per animali con rifugio",
-   "short": "68 × 35 × 33 cm, peluche",
+   "short": "Peluche",
    "desc": "Gradini morbidi che aiutano cani piccoli e gatti a salire sul letto o sul divano, con una cuccia nascosta sotto. 68 × 35 × 33 cm."
   }
  },
@@ -1605,12 +1605,12 @@ window.PS_PRODUCTS = [
   ],
   "en": {
    "name": "Corner scratching post",
-   "short": "Solid wood and sisal, 45 cm",
+   "short": "Solid wood and sisal",
    "desc": "A solid-wood post faced with natural sisal that fits snugly around the corner of a wall or sofa, 45 cm tall. Scratching where they want to, in a piece that blends into the room."
   },
   "es": {
    "name": "Rascador de esquina",
-   "short": "Madera maciza y sisal, 45 cm",
+   "short": "Madera maciza y sisal",
    "desc": "Un poste de madera maciza revestido de sisal natural que se ajusta a la esquina de una pared o del sofá, de 45 cm de alto. Rascan donde les gusta, con una pieza que se integra en la casa."
   },
   "variants": [],
@@ -1631,17 +1631,17 @@ window.PS_PRODUCTS = [
   },
   "fr": {
    "name": "Griffoir d'angle",
-   "short": "Bois massif et sisal, 45 cm",
+   "short": "Bois massif et sisal",
    "desc": "Un poteau en bois massif revêtu de sisal naturel qui épouse l'angle d'un mur ou d'un canapé, 45 cm de haut. Ils griffent là où ils veulent, avec une pièce qui se fond dans la pièce."
   },
   "de": {
    "name": "Eck-Kratzbrett",
-   "short": "Massivholz und Sisal, 45 cm",
+   "short": "Massivholz und Sisal",
    "desc": "Ein Pfosten aus Massivholz mit Natursisal, der sich passgenau um Wand- oder Sofaecken legt, 45 cm hoch. Kratzen, wo sie wollen – mit einem Stück, das sich in den Raum einfügt."
   },
   "it": {
    "name": "Tiragraffi angolare",
-   "short": "Legno massello e sisal, 45 cm",
+   "short": "Legno massello e sisal",
    "desc": "Un montante in legno massello rivestito di sisal naturale che si adatta all'angolo di una parete o del divano, alto 45 cm. Graffiano dove vogliono, con un pezzo che si integra nella stanza."
   }
  },
@@ -1836,12 +1836,12 @@ window.PS_PRODUCTS = [
   ],
   "en": {
    "name": "Wall-mounted cat perch",
-   "short": "Solid wood, 62 × 38 cm, plush pad",
+   "short": "Solid wood, plush pad",
    "desc": "A solid-wood perch with a removable plush pad, 62 × 38 cm, that fixes to the wall beneath a window. A warm lookout where your cat can watch the world go by."
   },
   "es": {
    "name": "Mirador de pared para gatos",
-   "short": "Madera maciza, 62 × 38 cm, cojín",
+   "short": "Madera maciza, cojín",
    "desc": "Un mirador de madera maciza con cojín de peluche desenfundable, de 62 × 38 cm, que se fija a la pared bajo una ventana. Un balcón calentito desde el que tu gato ve pasar el mundo."
   },
   "variants": [],
@@ -1862,17 +1862,17 @@ window.PS_PRODUCTS = [
   },
   "fr": {
    "name": "Perchoir mural pour chat",
-   "short": "Bois massif, 62 × 38 cm, coussin",
+   "short": "Bois massif, coussin",
    "desc": "Un perchoir en bois massif avec coussin en peluche amovible, 62 × 38 cm, qui se fixe au mur sous une fenêtre. Un belvédère chaleureux d'où votre chat regarde le monde passer."
   },
   "de": {
    "name": "Katzen-Wandliege",
-   "short": "Massivholz, 62 × 38 cm, Plüschkissen",
+   "short": "Massivholz, Plüschkissen",
    "desc": "Eine Liegefläche aus Massivholz mit abnehmbarem Plüschkissen, 62 × 38 cm, die unter einem Fenster an der Wand befestigt wird. Ein warmer Aussichtsplatz, von dem aus Ihre Katze die Welt beobachtet."
   },
   "it": {
    "name": "Mensola da parete per gatti",
-   "short": "Legno massello, 62 × 38 cm, cuscino",
+   "short": "Legno massello, cuscino",
    "desc": "Una mensola in legno massello con cuscino in peluche sfoderabile, 62 × 38 cm, da fissare alla parete sotto una finestra. Un belvedere caldo da cui il gatto guarda il mondo passare."
   }
  },
@@ -1890,12 +1890,12 @@ window.PS_PRODUCTS = [
   ],
   "en": {
    "name": "Wooden house",
-   "short": "Solid wood, 52 × 47 × 50 cm",
+   "short": "Solid wood",
    "desc": "A little house in solid wood with a soft fabric roof and a round window, 52 × 47 × 50 cm. A calm, private corner for a cat or small dog."
   },
   "es": {
    "name": "Casita de madera",
-   "short": "Madera maciza, 52 × 47 × 50 cm",
+   "short": "Madera maciza",
    "desc": "Una casita de madera maciza con tejado de tela suave y ventana redonda, de 52 × 47 × 50 cm. Un rincón tranquilo y propio para un gato o un perro pequeño."
   },
   "variants": [
@@ -1950,17 +1950,17 @@ window.PS_PRODUCTS = [
   },
   "fr": {
    "name": "Maisonnette en bois",
-   "short": "Bois massif, 52 × 47 × 50 cm",
+   "short": "Bois massif",
    "desc": "Une petite maison en bois massif avec un toit en tissu doux et une fenêtre ronde, 52 × 47 × 50 cm. Un coin calme et à lui pour un chat ou un petit chien."
   },
   "de": {
    "name": "Holzhäuschen",
-   "short": "Massivholz, 52 × 47 × 50 cm",
+   "short": "Massivholz",
    "desc": "Ein kleines Haus aus Massivholz mit weichem Stoffdach und rundem Fenster, 52 × 47 × 50 cm. Eine ruhige, eigene Ecke für Katze oder kleinen Hund."
   },
   "it": {
    "name": "Casetta in legno",
-   "short": "Legno massello, 52 × 47 × 50 cm",
+   "short": "Legno massello",
    "desc": "Una casetta in legno massello con tetto in tessuto morbido e finestra rotonda, 52 × 47 × 50 cm. Un angolo tranquillo e tutto suo per un gatto o un cane piccolo."
   }
  },

@@ -315,6 +315,15 @@ def main():
         for v in x["variants"]:
             for i, lg in enumerate(LANGS):
                 v[lg] = vlabel(v["en"], i)
+    # The measurement line now shows sizes, so drop them from the subtitle.
+    dim_re = re.compile(r"(,\s*)?\b\d[\d.,]*(\s*[×x]\s*\d[\d.,]*){0,2}\s*cm\b(\s*,\s*)?")
+    for x in out:
+        if not x.get("size"):
+            continue
+        for lg in ("en", "es") + tuple(LANGS):
+            sh = x[lg]["short"]
+            new = dim_re.sub(lambda m: ", " if (m.group(1) and m.group(3)) else "", sh).strip(" ,")
+            x[lg]["short"] = new[:1].upper() + new[1:] if new else sh
     ids = [x["id"] for x in out]
     assert len(ids) == len(set(ids)), "duplicate ids"
     CAT_ROWS = [("play", "Play", "Juego"), ("home", "Home & Rest", "Casa y descanso"), ("furniture", "Furniture", "Mobiliario"),
