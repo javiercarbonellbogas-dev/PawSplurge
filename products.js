@@ -588,9 +588,9 @@ window.PS_PRODUCTS = [
      "it": "68 × 52 × 40 cm"
     },
     "image": "assets/p/1988908540311257089/2.webp",
-    "fr": "Small",
-    "de": "Small",
-    "it": "Small"
+    "fr": "Petit",
+    "de": "Klein",
+    "it": "Piccolo"
    },
    {
     "vid": "1988908540453863427",
@@ -605,9 +605,9 @@ window.PS_PRODUCTS = [
      "it": "82 × 63 × 41 cm"
     },
     "image": "assets/p/1988908540311257089/3.webp",
-    "fr": "Medium",
-    "de": "Medium",
-    "it": "Medium"
+    "fr": "Moyen",
+    "de": "Mittel",
+    "it": "Medio"
    },
    {
     "vid": "1988908540453863428",
@@ -622,9 +622,9 @@ window.PS_PRODUCTS = [
      "it": "114 × 88 × 52 cm"
     },
     "image": "assets/p/1988908540311257089/4.webp",
-    "fr": "Large",
-    "de": "Large",
-    "it": "Large"
+    "fr": "Grand",
+    "de": "Groß",
+    "it": "Grande"
    }
   ],
   "size": {
@@ -853,31 +853,100 @@ window.PS_PRODUCTS = [
   "cat": "furniture",
   "hero": true,
   "price": 357.9,
-  "isNew": true,
+  "isNew": false,
   "images": [
-   "assets/p/1617790452378382336/1.webp",
    "assets/p/1617790452378382336/2.webp",
-   "assets/p/1617790452378382336/3.webp",
    "assets/p/1617790452378382336/4.webp",
-   "assets/p/1617790452378382336/5.webp"
+   "assets/p/1617790452378382336/6.webp",
+   "assets/p/1617790452378382336/5.webp",
+   "assets/p/1617790452378382336/7.webp"
   ],
   "en": {
    "name": "Handwoven rattan dog sofa",
-   "short": "Handmade",
-   "desc": "A handwoven rattan pet sofa (79 × 43 × 37 cm) that looks like real living-room furniture. Add your own cushion and it becomes their favourite spot."
+   "short": "Handmade, four models",
+   "desc": "A handwoven rattan pet sofa that looks like real living-room furniture, in four models: small, square, round and large. Each photo shows its model; add your own cushion and it becomes their favourite spot."
   },
   "es": {
    "name": "Sofá de ratán tejido a mano",
-   "short": "Hecho a mano",
-   "desc": "Un sofá de ratán tejido a mano (79 × 43 × 37 cm) que parece un mueble más del salón. Añade un cojín y será su rincón favorito."
+   "short": "Hecho a mano, cuatro modelos",
+   "desc": "Un sofá de ratán tejido a mano que parece un mueble más del salón, en cuatro modelos: pequeño, cuadrado, redondo y grande. Cada foto muestra su modelo; añade un cojín y será su rincón favorito."
   },
-  "variants": [],
+  "variants": [
+   {
+    "vid": "1617790452449685504",
+    "en": "Small · 79 × 43 cm",
+    "es": "Pequeño · 79 × 43 cm",
+    "price": 357.9,
+    "size": {
+     "en": "79 × 43 × 37 cm",
+     "es": "79 × 43 × 37 cm",
+     "fr": "79 × 43 × 37 cm",
+     "de": "79 × 43 × 37 cm",
+     "it": "79 × 43 × 37 cm"
+    },
+    "image": "assets/p/1617790452378382336/2.webp",
+    "fr": "Petit · 79 × 43 cm",
+    "de": "Klein · 79 × 43 cm",
+    "it": "Piccolo · 79 × 43 cm"
+   },
+   {
+    "vid": "1617790452453879809",
+    "en": "Square · 70 × 51 cm",
+    "es": "Cuadrado · 70 × 51 cm",
+    "price": 359.9,
+    "size": {
+     "en": "70 × 51 × 36 cm",
+     "es": "70 × 51 × 36 cm",
+     "fr": "70 × 51 × 36 cm",
+     "de": "70 × 51 × 36 cm",
+     "it": "70 × 51 × 36 cm"
+    },
+    "image": "assets/p/1617790452378382336/5.webp",
+    "fr": "Carré · 70 × 51 cm",
+    "de": "Eckig · 70 × 51 cm",
+    "it": "Quadrato · 70 × 51 cm"
+   },
+   {
+    "vid": "1617790452453879808",
+    "en": "Round · 70 × 60 cm",
+    "es": "Redondo · 70 × 60 cm",
+    "price": 366.9,
+    "size": {
+     "en": "70 × 60 × 30 cm",
+     "es": "70 × 60 × 30 cm",
+     "fr": "70 × 60 × 30 cm",
+     "de": "70 × 60 × 30 cm",
+     "it": "70 × 60 × 30 cm"
+    },
+    "image": "assets/p/1617790452378382336/6.webp",
+    "fr": "Rond · 70 × 60 cm",
+    "de": "Rund · 70 × 60 cm",
+    "it": "Rotondo · 70 × 60 cm"
+   },
+   {
+    "vid": "1617790452449685505",
+    "en": "Large · 110 × 55 cm",
+    "es": "Grande · 110 × 55 cm",
+    "price": 606.9,
+    "size": {
+     "en": "110 × 55 × 42 cm",
+     "es": "110 × 55 × 42 cm",
+     "fr": "110 × 55 × 42 cm",
+     "de": "110 × 55 × 42 cm",
+     "it": "110 × 55 × 42 cm"
+    },
+    "image": "assets/p/1617790452378382336/4.webp",
+    "fr": "Grand · 110 × 55 cm",
+    "de": "Groß · 110 × 55 cm",
+    "it": "Grande · 110 × 55 cm"
+   }
+  ],
   "size": {
-   "en": "79 × 43 × 37 cm",
-   "es": "79 × 43 × 37 cm",
-   "fr": "79 × 43 × 37 cm",
-   "de": "79 × 43 × 37 cm",
-   "it": "79 × 43 × 37 cm"
+   "en": "79 × 43 × 37 / 70 × 51 × 36 / 70 × 60 × 30 / 110 × 55 × 42 cm",
+   "es": "79 × 43 × 37 / 70 × 51 × 36 / 70 × 60 × 30 / 110 × 55 × 42 cm",
+   "fr": "79 × 43 × 37 / 70 × 51 × 36 / 70 × 60 × 30 / 110 × 55 × 42 cm",
+   "de": "79 × 43 × 37 / 70 × 51 × 36 / 70 × 60 × 30 / 110 × 55 × 42 cm",
+   "it": "79 × 43 × 37 / 70 × 51 × 36 / 70 × 60 × 30 / 110 × 55 × 42 cm"
   },
   "days": "11–21",
   "link": "",
@@ -889,18 +958,18 @@ window.PS_PRODUCTS = [
   },
   "fr": {
    "name": "Canapé en rotin tressé main",
-   "short": "Fait main",
-   "desc": "Un canapé pour animaux en rotin tressé à la main (79 × 43 × 37 cm), qui ressemble à un vrai meuble de salon. Ajoutez votre coussin et ce sera leur place préférée."
+   "short": "Fait main, quatre modèles",
+   "desc": "Un canapé pour animaux en rotin tressé à la main, qui ressemble à un vrai meuble de salon, en quatre modèles : petit, carré, rond et grand. Chaque photo montre son modèle ; ajoutez votre coussin et ce sera leur place préférée."
   },
   "de": {
    "name": "Handgeflochtenes Rattan-Hundesofa",
-   "short": "Handgemacht",
-   "desc": "Ein handgeflochtenes Rattansofa für Haustiere (79 × 43 × 37 cm), das wie ein echtes Wohnzimmermöbel aussieht. Mit einem eigenen Kissen wird es zu ihrem Lieblingsplatz."
+   "short": "Handgemacht, vier Modelle",
+   "desc": "Ein handgeflochtenes Rattansofa für Haustiere, das wie ein echtes Wohnzimmermöbel aussieht, in vier Modellen: klein, eckig, rund und groß. Jedes Foto zeigt sein Modell; mit einem eigenen Kissen wird es zu ihrem Lieblingsplatz."
   },
   "it": {
    "name": "Divanetto in rattan intrecciato a mano",
-   "short": "Fatto a mano",
-   "desc": "Un divanetto per animali in rattan intrecciato a mano (79 × 43 × 37 cm) che sembra un vero mobile da salotto. Aggiungi un cuscino e diventerà il loro posto preferito."
+   "short": "Fatto a mano, quattro modelli",
+   "desc": "Un divanetto per animali in rattan intrecciato a mano che sembra un vero mobile da salotto, in quattro modelli: piccolo, quadrato, rotondo e grande. Ogni foto mostra il suo modello; aggiungi un cuscino e diventerà il loro posto preferito."
   }
  },
  {

@@ -57,9 +57,9 @@ I18N = {
   "it": ("Cuccia tunnel con giochi", "Due tunnel, lavabile", "Un tunnel accogliente unito a un letto imbottito, con giochi pendenti. Lavabile."),
 },
 "382336": {
-  "fr": ("Canapé en rotin tressé main", "Fait main, 79 × 43 cm", "Un canapé pour animaux en rotin tressé à la main (79 × 43 × 37 cm), qui ressemble à un vrai meuble de salon. Ajoutez votre coussin et ce sera leur place préférée."),
-  "de": ("Handgeflochtenes Rattan-Hundesofa", "Handgemacht, 79 × 43 cm", "Ein handgeflochtenes Rattansofa für Haustiere (79 × 43 × 37 cm), das wie ein echtes Wohnzimmermöbel aussieht. Mit einem eigenen Kissen wird es zu ihrem Lieblingsplatz."),
-  "it": ("Divanetto in rattan intrecciato a mano", "Fatto a mano, 79 × 43 cm", "Un divanetto per animali in rattan intrecciato a mano (79 × 43 × 37 cm) che sembra un vero mobile da salotto. Aggiungi un cuscino e diventerà il loro posto preferito."),
+  "fr": ("Canapé en rotin tressé main", "Fait main, quatre modèles", "Un canapé pour animaux en rotin tressé à la main, qui ressemble à un vrai meuble de salon, en quatre modèles : petit, carré, rond et grand. Chaque photo montre son modèle ; ajoutez votre coussin et ce sera leur place préférée."),
+  "de": ("Handgeflochtenes Rattan-Hundesofa", "Handgemacht, vier Modelle", "Ein handgeflochtenes Rattansofa für Haustiere, das wie ein echtes Wohnzimmermöbel aussieht, in vier Modellen: klein, eckig, rund und groß. Jedes Foto zeigt sein Modell; mit einem eigenen Kissen wird es zu ihrem Lieblingsplatz."),
+  "it": ("Divanetto in rattan intrecciato a mano", "Fatto a mano, quattro modelli", "Un divanetto per animali in rattan intrecciato a mano che sembra un vero mobile da salotto, in quattro modelli: piccolo, quadrato, rotondo e grande. Ogni foto mostra il suo modello; aggiungi un cuscino e diventerà il loro posto preferito."),
 },
 "622720": {
   "fr": ("Tipi en toile et pin", "Pin massif, toile lavable", "Un petit tipi en pin massif avec housse en toile de coton amovible et lavable et un coussin moelleux, environ 60 × 55 × 63 cm. Un refuge calme pour chats et petits chiens qui trouve sa place dans toutes les pièces."),
@@ -170,6 +170,8 @@ I18N = {
 
 # Variant labels: English word -> (fr, de, it). Applied word by word to the English label.
 VARIANT_WORDS = {
+  "Small": ("Petit", "Klein", "Piccolo"), "Medium": ("Moyen", "Mittel", "Medio"), "Large": ("Grand", "Groß", "Grande"),
+  "Round": ("Rond", "Rund", "Rotondo"), "Square": ("Carré", "Eckig", "Quadrato"),
   "Light Grey": ("Gris clair", "Hellgrau", "Grigio chiaro"), "Dark Grey": ("Gris foncé", "Dunkelgrau", "Grigio scuro"),
   "Sky Blue": ("Bleu ciel", "Himmelblau", "Azzurro"), "Natural wood": ("Bois naturel", "Naturholz", "Legno naturale"),
   "Grey & blush": ("Gris et rose poudré", "Grau und Puderrosa", "Grigio e rosa cipria"),

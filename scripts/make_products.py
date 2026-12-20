@@ -64,7 +64,8 @@ DIMS = {
     "257089": {"all": "68 × 52 × 40 / 82 × 63 × 41 / 114 × 88 × 52 cm",
                "v": {"White-S": "68 × 52 × 40 cm", "White-M": "82 × 63 × 41 cm", "White-L": "114 × 88 × 52 cm"}},
     "368960": {"all": "45 × 30 → 80 × 60 cm", "v": {"-S": "45 × 30 × 6 cm", "-M": "55 × 40 × 7 cm", "-L": "65 × 50 × 8 cm", "-XL": "80 × 60 × 9 cm"}},
-    "382336": "79 × 43 × 37 cm",
+    "382336": {"all": "79 × 43 × 37 / 70 × 51 × 36 / 70 × 60 × 30 / 110 × 55 × 42 cm",
+               "v": {"Trumpet": "79 × 43 × 37 cm", "Square": "70 × 51 × 36 cm", "Circle": "70 × 60 × 30 cm", "Large": "110 × 55 × 42 cm"}},
     "622720": "60 × 55 × 63 cm",
     "610500": "Ø 40 × 42.5 cm",
     "095936": "55 × 52.5 × 72 cm",
@@ -144,7 +145,10 @@ VARIANTS = {
     "435584": {"keep": ["Small jumping platform"]},
     "229504": {"keep": ["110cm finished"]},
     "602900": {"keep": ["5XL"], "names": {"Dark Gray": ("Dark grey", "Gris oscuro"), "Light Gray": ("Light grey", "Gris claro"), "Khaki": ("Khaki", "Caqui")}},
-    "382336": {"keep": ["Trumpet"]},
+    "382336": {"base": "Trumpet", "keep": ["Trumpet", "Square", "Circle", "Large size"], "anyprice": True, "rawprice": True,
+               "sort": ["Trumpet", "Square", "Circle", "Large size"], "vfile": {"Trumpet": 2, "Large": 4, "Circle": 6, "Square": 5},
+               "names": {"Trumpet": ("Small · 79 × 43 cm", "Pequeño · 79 × 43 cm"), "Square": ("Square · 70 × 51 cm", "Cuadrado · 70 × 51 cm"),
+                         "Circle": ("Round · 70 × 60 cm", "Redondo · 70 × 60 cm"), "Large": ("Large · 110 × 55 cm", "Grande · 110 × 55 cm")}},
     "353920": {"keep": ["OPP"], "names": {"Deep Sea Blue": ("Deep blue", "Azul"), "Mint Green": ("Mint", "Menta"), "Sweet Orange Pink": ("Peach", "Melocotón"), "Taro Purple": ("Lilac", "Lila"), "Budding Green": ("Green", "Verde")}},
     "604300": {"names": {"Sparrow": ("Sparrow", "Gorrión"), "Pygmy Flying Squ": ("Flying squirrel", "Ardilla voladora"), "Blue Bird": ("Bluebird", "Pájaro azul"), "Cuckoo": ("Cuckoo", "Cuco")}},
     "503744": {"names": {"Orange": ("Orange", "Naranja"), "Blue": ("Blue", "Azul")}},
@@ -221,7 +225,7 @@ FEATURED = {"home": ["125952", "613300", "908416", "146240"],
 
 # Hand-picked photos per product (file numbers in assets/p/<pid>/): only clean, on-brand shots.
 # Overrides the image order in store_copy.py.
-IMAGES = {"226816": [2, 1, 3], "157824": [4, 2], "604000": [3, 2, 4, 5], "257089": [3, 4, 2, 6], "368960": [2, 3, 4], "576896": [1, 5, 2, 3], "382336": [1, 2, 3, 4, 5], "5CAE33": [1, 2, 3], "864384": [1, 2], "378176": [2, 4], "520896": [2, 3, 4], "610500": [2, 3], "998464": [2, 3, 5], "427776": [1, 2, 4], "202816": [1, 2, 3, 4], "125952": [1, 5], "908416": [1, 4], "146240": [4, 5], "46A51E": [3, 4], "602400": [2, 3, 4], "508992": [2, 3], "628600": [3, 4, 5], "627800": [1, 2, 3, 4, 5], "622720": [1, 2, 4, 5], "554688": [1, 2, 3, 4], "057728": [2, 3, 5], "570624": [3], "016192": [3, 5], "095936": [1, 3, 5], "491712": [2, 1, 4], "613300": [4], "452096": [1, 4], "601700": [2, 3], "899136": [5, 1]}
+IMAGES = {"226816": [2, 1, 3], "157824": [4, 2], "604000": [3, 2, 4, 5], "257089": [3, 4, 2, 6], "368960": [2, 3, 4], "576896": [1, 5, 2, 3], "382336": [2, 4, 6, 5, 7], "5CAE33": [1, 2, 3], "864384": [1, 2], "378176": [2, 4], "520896": [2, 3, 4], "610500": [2, 3], "998464": [2, 3, 5], "427776": [1, 2, 4], "202816": [1, 2, 3, 4], "125952": [1, 5], "908416": [1, 4], "146240": [4, 5], "46A51E": [3, 4], "602400": [2, 3, 4], "508992": [2, 3], "628600": [3, 4, 5], "627800": [1, 2, 3, 4, 5], "622720": [1, 2, 4, 5], "554688": [1, 2, 3, 4], "057728": [2, 3, 5], "570624": [3], "016192": [3, 5], "095936": [1, 3, 5], "491712": [2, 1, 4], "613300": [4], "452096": [1, 4], "601700": [2, 3], "899136": [5, 1]}
 
 HERO = "382336"
 
@@ -280,7 +284,7 @@ def main():
                         vimg = f"assets/p/{p['pid']}/{n}.webp"
                 variants.append({"vid": v["vid"], "en": en, "es": es, "price": price_of(cost), "size": dims_of(key, raw),
                                  "image": vimg if vimg != "-" and os.path.exists(os.path.join(ROOT, vimg)) else ""})
-            if rule.get("anyprice") and len(variants) > 1:
+            if rule.get("anyprice") and not rule.get("rawprice") and len(variants) > 1:
                 # Same size costs the same in every colour; a smaller size never costs more than a bigger one.
                 sz = lambda v: v["en"].split(" · ")[-1]
                 top = {}
