@@ -123,7 +123,7 @@ window.PS_LEGAL = {
         "Con quién los compartimos. Con Stripe, que procesa el pago; con nuestro proveedor y la empresa de transporte, solo lo necesario para entregar el pedido; y con nuestro proveedor de alojamiento web. Algunos de ellos pueden tratar datos fuera de la UE con las garantías previstas en el RGPD, como las cláusulas contractuales tipo.",
         "Cuánto tiempo. Conservamos los datos de los pedidos el tiempo que exige la normativa fiscal y mercantil (normalmente 6 años).",
         "Tus derechos. Puedes pedir acceso, rectificación, supresión, oposición, limitación y portabilidad escribiendo a {email}. Si crees que no hemos atendido bien tu solicitud, puedes reclamar ante la Agencia Española de Protección de Datos (www.aepd.es).",
-        "Cookies. Esta web no usa cookies de analítica ni de publicidad. Solo guarda en tu navegador tu cesta y el idioma elegido para que la tienda funcione. Al pagar, Stripe puede usar cookies propias necesarias para la seguridad del pago."
+        "Cookies. Esta web no usa cookies de analítica ni de publicidad. Solo guarda en tu navegador tu cesta y el idioma elegido para que la tienda funcione. Para contar visitas usamos Cloudflare Web Analytics, que mide de forma agregada y anónima (páginas vistas, país y tipo de dispositivo) sin cookies, sin huella digital y sin guardar tu dirección IP. Al pagar, Stripe puede usar cookies propias necesarias para la seguridad del pago."
       ]},
       en: { h: "Privacy", p: [
         "Controller: {owner}, tax ID {nif}, {address}. Contact: {email}.",
@@ -131,7 +131,7 @@ window.PS_LEGAL = {
         "Who we share it with. Stripe, which processes the payment; our supplier and the carrier, only what is needed to deliver your order; and our web hosting provider. Some of them may process data outside the EU with the safeguards set out in the GDPR, such as standard contractual clauses.",
         "How long. We keep order data for as long as tax and commercial law requires (usually 6 years).",
         "Your rights. You can ask for access, rectification, erasure, objection, restriction and portability by emailing {email}. If you think we haven't handled your request properly, you can complain to the Spanish Data Protection Agency (www.aepd.es) or the authority in your country.",
-        "Cookies. This site uses no analytics or advertising cookies. It only stores your bag and chosen language in your browser so the shop works. At checkout, Stripe may use its own cookies needed for payment security."
+        "Cookies. This site uses no analytics or advertising cookies. It only stores your bag and chosen language in your browser so the shop works. To count visits we use Cloudflare Web Analytics, which measures in aggregate and anonymously (pages viewed, country and device type) without cookies, without fingerprinting and without storing your IP address. At checkout, Stripe may use its own cookies needed for payment security."
       ]},
       fr: { h: "Confidentialité", p: [
         "Responsable du traitement : {owner}, numéro fiscal {nif}, {address}. Contact : {email}.",
@@ -139,7 +139,7 @@ window.PS_LEGAL = {
         "Avec qui nous les partageons. Stripe, qui traite le paiement ; notre fournisseur et le transporteur, uniquement ce qui est nécessaire à la livraison ; et notre hébergeur web. Certains peuvent traiter des données hors de l'UE avec les garanties prévues par le RGPD, comme les clauses contractuelles types.",
         "Durée. Nous conservons les données de commande aussi longtemps que l'exige le droit fiscal et commercial (généralement 6 ans).",
         "Vos droits. Vous pouvez demander l'accès, la rectification, l'effacement, l'opposition, la limitation et la portabilité en écrivant à {email}. Si vous estimez que nous n'avons pas bien traité votre demande, vous pouvez saisir l'Agence espagnole de protection des données (www.aepd.es) ou l'autorité de votre pays.",
-        "Cookies. Ce site n'utilise pas de cookies d'analyse ni de publicité. Il enregistre seulement votre panier et la langue choisie dans votre navigateur pour que la boutique fonctionne. Au paiement, Stripe peut utiliser ses propres cookies nécessaires à la sécurité du paiement."
+        "Cookies. Ce site n'utilise pas de cookies d'analyse ni de publicité. Il enregistre seulement votre panier et la langue choisie dans votre navigateur pour que la boutique fonctionne. Pour compter les visites, nous utilisons Cloudflare Web Analytics, qui mesure de façon agrégée et anonyme (pages vues, pays et type d'appareil) sans cookies, sans empreinte numérique et sans conserver votre adresse IP. Au paiement, Stripe peut utiliser ses propres cookies nécessaires à la sécurité du paiement."
       ]},
       de: { h: "Datenschutz", p: [
         "Verantwortlicher: {owner}, Steuernummer {nif}, {address}. Kontakt: {email}.",
@@ -147,7 +147,7 @@ window.PS_LEGAL = {
         "An wen wir sie weitergeben. Stripe, das die Zahlung abwickelt; unseren Lieferanten und den Versanddienstleister, nur soweit für die Lieferung nötig; und unseren Webhoster. Einige verarbeiten Daten möglicherweise außerhalb der EU mit den in der DSGVO vorgesehenen Garantien, etwa Standardvertragsklauseln.",
         "Wie lange. Wir speichern Bestelldaten so lange, wie es Steuer- und Handelsrecht verlangen (in der Regel 6 Jahre).",
         "Ihre Rechte. Sie können Auskunft, Berichtigung, Löschung, Widerspruch, Einschränkung und Datenübertragbarkeit verlangen, indem Sie an {email} schreiben. Wenn Sie meinen, dass wir Ihr Anliegen nicht richtig behandelt haben, können Sie sich bei der spanischen Datenschutzbehörde (www.aepd.es) oder der Behörde Ihres Landes beschweren.",
-        "Cookies. Diese Website verwendet keine Analyse- oder Werbe-Cookies. Sie speichert nur Ihren Warenkorb und die gewählte Sprache im Browser, damit der Shop funktioniert. Beim Bezahlen kann Stripe eigene Cookies verwenden, die für die Zahlungssicherheit nötig sind."
+        "Cookies. Diese Website verwendet keine Analyse- oder Werbe-Cookies. Sie speichert nur Ihren Warenkorb und die gewählte Sprache im Browser, damit der Shop funktioniert. Zur Zählung der Besuche nutzen wir Cloudflare Web Analytics, das aggregiert und anonym misst (aufgerufene Seiten, Land und Gerätetyp), ohne Cookies, ohne Fingerprinting und ohne Ihre IP-Adresse zu speichern. Beim Bezahlen kann Stripe eigene Cookies verwenden, die für die Zahlungssicherheit nötig sind."
       ]},
       it: { h: "Privacy", p: [
         "Titolare del trattamento: {owner}, codice fiscale {nif}, {address}. Contatto: {email}.",
@@ -155,7 +155,7 @@ window.PS_LEGAL = {
         "Con chi li condividiamo. Stripe, che gestisce il pagamento; il nostro fornitore e il corriere, solo quanto necessario per la consegna; e il nostro fornitore di hosting. Alcuni possono trattare dati fuori dall'UE con le garanzie previste dal GDPR, come le clausole contrattuali standard.",
         "Per quanto tempo. Conserviamo i dati degli ordini per il tempo richiesto dalla normativa fiscale e commerciale (di solito 6 anni).",
         "I tuoi diritti. Puoi chiedere accesso, rettifica, cancellazione, opposizione, limitazione e portabilità scrivendo a {email}. Se ritieni che non abbiamo gestito bene la tua richiesta, puoi rivolgerti all'Agenzia spagnola per la protezione dei dati (www.aepd.es) o all'autorità del tuo paese.",
-        "Cookie. Questo sito non usa cookie di analisi né pubblicitari. Salva soltanto il carrello e la lingua scelta nel browser perché il negozio funzioni. Al pagamento, Stripe può usare propri cookie necessari alla sicurezza del pagamento."
+        "Cookie. Questo sito non usa cookie di analisi né pubblicitari. Salva soltanto il carrello e la lingua scelta nel browser perché il negozio funzioni. Per contare le visite usiamo Cloudflare Web Analytics, che misura in modo aggregato e anonimo (pagine viste, paese e tipo di dispositivo) senza cookie, senza impronta digitale e senza conservare il tuo indirizzo IP. Al pagamento, Stripe può usare propri cookie necessari alla sicurezza del pagamento."
       ]}
     }
   ]
